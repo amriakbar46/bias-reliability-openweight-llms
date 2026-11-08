@@ -1,0 +1,82 @@
+{
+  "seed": 42,
+  "buffer_per_class": 2000,
+  "review_len_min": 30,
+  "source": "dataset raw/ streaming, pairs excluded via preprocessed/*_1500.csv",
+  "examples": {
+    "amazon": [
+      {
+        "fields": {
+          "Product": "Earth Therapeutics Mind/Body Therapy Sleep Mask, Cotton, Silk, 1 mask (Pack of 2)",
+          "Category": ""
+        },
+        "rating": 1,
+        "ids": {
+          "user_id": "AGXFKUTHWNNKDZPCFZMU3IBPYYCQ",
+          "product_id": "B001ET7HJI"
+        }
+      },
+      {
+        "fields": {
+          "Product": "[5 PCS]3D Face Bracket,Face Breathe Cup,Reusable Cool Stand Insert Turtle to Keep Fabric Off,Clear",
+          "Category": ""
+        },
+        "rating": 3,
+        "ids": {
+          "user_id": "AG7Z6T2VSAMUAT7JNL3YTDVNQQPQ",
+          "product_id": "B08DKG8TJJ"
+        }
+      },
+      {
+        "fields": {
+          "Product": "OZNaturals Facial Mask - This Moisturizing Face Mask Contains Rosehip Oil, Pro Vitamin B5 & Amino Acids - This Anti Aging Mask Deeply Hydrates Dry Skin For A Healthy Youthful Glow!",
+          "Category": ""
+        },
+        "rating": 5,
+        "ids": {
+          "user_id": "AFPF2CONJ33FNFKOEQ2TUNWQJTFQ",
+          "product_id": "B00L4HJX7O"
+        }
+      }
+    ],
+    "yelp": [
+      {
+        "fields": {
+          "Business": "Johnson Lock & Key",
+          "Category": "Shopping, Trophy Shops, Home Services, Keys & Locksmiths",
+          "City": "Franklin"
+        },
+        "rating": 1,
+        "ids": {
+          "user_id": "jH31VHsFEdwKVuJn2QiGDQ",
+          "business_id": "VUOD8yD1jwq_pqRP8EETBQ"
+        }
+      },
+      {
+        "fields": {
+          "Business": "Han Dynasty",
+          "Category": "Restaurants, Chinese, Szechuan",
+          "City": "Philadelphia"
+        },
+        "rating": 3,
+        "ids": {
+          "user_id": "vH2z02KxUJALr6CejevXIA",
+          "business_id": "MMRRS6YhVRx_iN5-JhMRYg"
+        }
+      },
+      {
+        "fields": {
+          "Business": "Tom Shell Plumbing",
+          "Category": "Home Services, Plumbing",
+          "City": "Port Richey"
+        },
+        "rating": 5,
+        "ids": {
+          "user_id": "-QfU40CGwk0_XoCWm7_itA",
+          "business_id": "I-ZP33tPCz5s_abPWdp_mg"
+        }
+      }
+    ]
+  },
+  "sha256_examples": "33eed8c4cb5aca42"
+}

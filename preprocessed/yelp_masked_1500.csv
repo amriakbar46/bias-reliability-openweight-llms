@@ -1,0 +1,1501 @@
+user_id,business_id,rating,category,business_name,city,dataset,input_type
+VSbEoijczwreOgv9UjBXVA,1Hdw6WIUYkF3UjKpfBqgRg,1,Home Services,McNulty and Co,Cherry Hill,yelp_masked,metadata_only
+a0r9PJsyWjmM529y-PnB3w,JNOk-TOHWdi_UsSbfiB9Pw,1,Home Services,Extended Stay America - Indianapolis - Airport,Indianapolis,yelp_masked,metadata_only
+0dIts2P5LNT9-MORYA5suw,0bkqvtzinsxnGF9F6SpkNA,2,Restaurants,Hap's Hungry House,Edmonton,yelp_masked,metadata_only
+N1ZCuhN0EFevaIfn6uRTNQ,17Y8circEnkMMXKfLo8Ztg,4,Restaurants,Bitar's,Philadelphia,yelp_masked,metadata_only
+lwJbvZBIQJiMfxO-TobaSA,GPe-7Tvr_of8-JirusJ6hw,1,Restaurants,Boston Pizza,Edmonton,yelp_masked,metadata_only
+IHyRefMQI0oiG_9vrxGKQQ,VUmtqHLmrcBQiAFMQgX92w,5,Shopping,La Belle Mariee Bridal,Langhorne,yelp_masked,metadata_only
+KRgPnP9XSY2BF5zH6bk5BA,lB4AqsNLIvM6bCij9S16-g,5,Home Services,Williams Precision Plumbing,Haddon Heights,yelp_masked,metadata_only
+j813akP75F3ut59sYWqYOQ,VVLVTMvYipT6S6sJtuxJVw,5,Shopping,Amani Med Spa,Valrico,yelp_masked,metadata_only
+xvISXj6K9SUkUZxDHpAPCA,NNPqwhG424QT0HURVKiB0g,1,Home Services,1st Lake Properties,Metairie,yelp_masked,metadata_only
+AWERva8McWsATUH56e6l2Q,Fs4T7lKpXVtD5Pz7jWSJeg,5,Restaurants,Coquette,New Orleans,yelp_masked,metadata_only
+WH7bt-nBS1N_TIKbZ5pF9Q,yChy5PZZOAPf4WhUUpaZ1g,1,Shopping,Save Mart,Reno,yelp_masked,metadata_only
+Pj7oG3izwwQrTQi07PBkyw,F7Fyet5WhsgIjOYCFUm_nA,4,Home Services,Dickson Realty - Damonte Ranch,Reno,yelp_masked,metadata_only
+JeuLU6RDylm06so_NvtS1A,kczxjw-xnN-Yg4XU2ELvHg,1,Shopping,More Fun Comics,New Orleans,yelp_masked,metadata_only
+oMoc1SJzve51r3AZp87fYg,VSmSX8w9xd2zCoLEgxZGQg,5,Home Services,Riley Concrete,Sparks,yelp_masked,metadata_only
+xBLeO0-D5yYVTK4ZUv0Qjw,ADalAxPlNmVEsvvoYmuESA,5,Restaurants,Jax Kitchen,Tucson,yelp_masked,metadata_only
+0Lm_TaPefsLrCdotCV6K1w,gUDAIp6H5a97IZdvGR6Hjw,1,Home Services,Best Movers of America,Tampa,yelp_masked,metadata_only
+vF6btS9Nxe9OetDRvAbYdw,cr10TLeUehsYbi9uNMeuPQ,1,Home Services,JB Factory Flooring,Clearwater,yelp_masked,metadata_only
+vYKi1_XGzii4qXODun7_ew,ITuKqd1pv7tfRJ4nVTI3sA,5,Shopping,Wegmans,Warrington,yelp_masked,metadata_only
+Fs4ne7mLHXJElFat2IqzpQ,Gb5nFcTgOBWeMrmCIbxqJA,3,Restaurants,Two Chicks,Reno,yelp_masked,metadata_only
+06uieGKONKVVkSZNepUhyw,6GXMHrB8u-3nq87zE1Av0w,5,Restaurants,Baby Blues BBQ Philly,Philadelphia,yelp_masked,metadata_only
+JvVD_GsOPzbblvxLfo4MQA,X6LG3spqmxFeYXyjNBh7iQ,5,Home Services,J & J Superior Garage Door Service,Tucson,yelp_masked,metadata_only
+T70k0F9dkgF4GzufXmbNwA,WEd45VLjJOPBtn1_NS-wXg,4,Home Services,AGS Electric & Residential Services,Indianapolis,yelp_masked,metadata_only
+qGOjoqhHRuJHY5Jp_KH80Q,4Xf9wHAwB7C2Tnfn5oDp0g,1,Home Services,ForeverLawn of Tampa Bay,Tampa,yelp_masked,metadata_only
+9gKr5z_acF9g_F1-vpbAyw,o8bN7PZAyIZB6BWLZ0kL4w,5,Home Services,G and G Yard Care,Tucson,yelp_masked,metadata_only
+gXYa1rOIij30UYy0700nHA,6fn7t3x8W6z2hesZpcEfVw,1,Home Services,Real Property Management Pinnacle,Tucson,yelp_masked,metadata_only
+Cif4H77P0T__eBB-B5_K1w,MNwTcsnjhe22ShOLYbxm2A,4,Restaurants,CC's Coffee House,New Orleans,yelp_masked,metadata_only
+a2DGFEIov1L7X9rKdVmN6A,JiBmoJNOIIgOu4jqprQHYg,5,Home Services,Bedrosians Tile & Stone,Tucson,yelp_masked,metadata_only
+elSLAHgqrap0e6VowZaYzQ,mZlz6wq17Vl0wEokdpPdWg,5,Home Services,Banko Overhead Doors,Tampa,yelp_masked,metadata_only
+pF8lPxqiHdGbV2iGfJqRww,u1xuioP1YDoywEshxWLWZw,5,Home Services,Lakeview Weed Whackers,New Orleans,yelp_masked,metadata_only
+FYqD0N0kOe7590VyV96ECA,3M26JcwqTukj5NxvO7z18A,1,Home Services,Dura-Guard Paver Sealing,Spring Hill,yelp_masked,metadata_only
+xoMsY62P5iSwkFCokjFsvA,1IJxjsKiUx-jM4UNJ-elIw,5,Home Services,Vista Germantown,Nashville,yelp_masked,metadata_only
+a6GR4Pc97IWbrHbLEUUT2w,9zDQTvQ-Sd-23k31pAiyQQ,5,Shopping,The White Closet Bridal,Tampa,yelp_masked,metadata_only
+9eqbReJ1IiREdhld9qrW4A,1jN_eY6URlycPk9kL09OhQ,1,Home Services,Salter Spiral Stair,Collegeville,yelp_masked,metadata_only
+DYGxlvTcOEC59BZCN8vqwA,672wsQubs91vGXCel1E6Fg,5,Home Services,The Trails at Pioneer Meadows,Sparks,yelp_masked,metadata_only
+Dd6ElS2Cng3Qag_h4IQC-Q,n0Z10UAJO187H8Zp8gl-rw,4,Restaurants,Arlington Tavern,Santa Barbara,yelp_masked,metadata_only
+5lHuNVN2w4ukp66UUN6xog,XrikSy0DQ_fhVCaRRBJI-g,5,Restaurants,Kayne Prime,Nashville,yelp_masked,metadata_only
+ES9KIGaRkhYpNj1aHphtzA,0VzZyzrWQZ9KAW1vejEVkg,5,Restaurants,Eastland Cafe,Nashville,yelp_masked,metadata_only
+lParwO_K2meoDXvVFczP8w,hE6YsHHV0fCz_UrGS4o6VA,3,Restaurants,Salt Shack on the Bay,Tampa,yelp_masked,metadata_only
+e-wtR4H3fpoQDu-unrXFSg,IRsSA1CAr-GFRr_80h0hBQ,5,Home Services,Rittenhouse Hill Apartments,Philadelphia,yelp_masked,metadata_only
+geUaIBtISfwtW3uXa5BH2Q,RLlOK2fL6xU1sfIPiP2QBw,5,Restaurants,Deanie's Seafood,New Orleans,yelp_masked,metadata_only
+wFeIIL0a_WwAdT-R1cZxIg,81ris6rTE7OVGmdvvxSWHQ,5,Home Services,Ambry Design,Largo,yelp_masked,metadata_only
+VHtB9pjUN2uDkgQukKtJrQ,dWWOryYimQs3EzmejrVt7w,5,Restaurants,Boulevard Pizza,Sparks,yelp_masked,metadata_only
+kKPeDuEufT9C_n-mMQcxYg,Jnz_U59g2H1MvVRi1-nzdQ,5,Home Services,Black Tie Moving,Brentwood,yelp_masked,metadata_only
+8BKHNRN5RMOdXR41-TNjpg,1fLyoP0UD8-rxuJ7qcROgg,5,Shopping,Sierra Adventures,Reno,yelp_masked,metadata_only
+8YenxwXDzN9UBENbNvFJ1w,bi-NKcwhpoxWGRWsgnzTFw,1,Home Services,Wild West Painting,Tucson,yelp_masked,metadata_only
+xEMgzDDolRWhj9kuz_xCyg,PJjkH_VZeQwxEJvlQ-v7wA,5,Restaurants,Pho 75,Philadelphia,yelp_masked,metadata_only
+nymbF7KCbvmLPB-8zixqVg,TP9gMhBP8J2B8qJggvkZ8Q,2,Restaurants,Diner At the Plaza,Philadelphia,yelp_masked,metadata_only
+nWx_B85SytKIaXdMt_LX4g,ZYxGiEyHD17kd80zUzaOQA,3,Restaurants,China Szechwan,Tucson,yelp_masked,metadata_only
+F-p_i2DWusGpp3Op_4hYng,F1ud6lEu2IPwOMii86L2WA,5,Shopping,Best Buy - Nashville,Nashville,yelp_masked,metadata_only
+SbpGncVoxFIi_J2xOelJYQ,VJCTCCSFDSQAINSdRHQ-3A,4,Shopping,Black and Gold Sports Shop,Metairie,yelp_masked,metadata_only
+IDe5IX-mAus85lD5ScFsgg,gRWkRC4Xo2_l7U0DWDj-9w,1,Shopping,Two Men and a Truck,Franklin,yelp_masked,metadata_only
+B7zLhkXGrsAEvp6uevEanQ,YA944yzY3kAjU0UTkZPw0w,5,Shopping,Repo Records,Philadelphia,yelp_masked,metadata_only
+HxnILnTF3-t5VQi2xiKWnQ,PR-Ivhv2RthigpSta0Z9wg,5,Home Services,Swift & Gentle Moving + Storage,Tucson,yelp_masked,metadata_only
+Ftd9hbEq-xkdUPoxTEUNLg,6R0QGzn38gJvdJ-2aeJTGQ,5,Home Services,Victory Gardens,Warminster,yelp_masked,metadata_only
+UPOBbt8ZQh4Dd39HybiyGQ,3PtXF_Kzq6v_WMqlJ1OaBQ,5,Shopping,Margene's Bridal,Boise,yelp_masked,metadata_only
+utMpkA8K5QMHE02VLHFO9Q,gTC8IQ_i8zXytWSly3Ttvg,4,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+pM17jFQpYjslUIMjLeah7w,oe-iacnzvyHV8zxaNqCf7A,2,Restaurants,Coterie Restaurant & Oyster Bar,New Orleans,yelp_masked,metadata_only
+Ft_SPxGi-9dNmruRH4ujhQ,j99PtxlKTW_u5alE4jiqHQ,3,Restaurants,Ralphs Italian Restaurant,Philadelphia,yelp_masked,metadata_only
+RKGTfi-PkNQYNJvw2nRlzQ,H8Jp8WidE99di2Xapgbe-A,5,Restaurants,Kleo's Baklava Cafe,Hatboro,yelp_masked,metadata_only
+XCKQ8qKldkkujwLJv7O6Ig,4i4AA184MUz3wobkhdAA3A,1,Shopping,Rite Aid,Philadelphia,yelp_masked,metadata_only
+uaZlJXx-XjtSyx2ljjJHMA,YA944yzY3kAjU0UTkZPw0w,1,Shopping,Repo Records,Philadelphia,yelp_masked,metadata_only
+de4xQzhitIkzOBBqHydrBA,vOXm5gX7V-vBbpmMnGgH6A,3,Shopping,ALDI,Nashville,yelp_masked,metadata_only
+F2uFmJesHwWXCjHd44FD7A,_393npnr0Dw1aGKy83x_0A,1,Restaurants,Paladar 511,New Orleans,yelp_masked,metadata_only
+nZzfFwxalMntqhWedY7sWA,KmZuIc9o_PL2BW8j_7gy7w,3,Restaurants,Reforma Modern Mexican Mezcal + Tequila,Tucson,yelp_masked,metadata_only
+vjaPnYxFcaFTHnTNy5HKVg,CGijrmxQjVj1sLJfTFtm4Q,4,Shopping,The Shops at Wiregrass,Wesley Chapel,yelp_masked,metadata_only
+vYwHnSkoRIEcuqcqJT43rA,SYCGlb0WFyyVxD2K9Z-YuA,5,Restaurants,Boswell's Jamaican Grill,New Orleans,yelp_masked,metadata_only
+aPgEJDhIXDsx80ZeCuwkGg,ye_NPsD6rRX84zm1SkAO2A,5,Restaurants,Taco Bell,Norristown,yelp_masked,metadata_only
+FQP9RG_upFDqS172WTMLJA,rbJEhV8jN00NQuqXOJcWuw,4,Home Services,The Artessa Apartments,Franklin,yelp_masked,metadata_only
+cyG34nARgJa_HWSQzgUgUQ,GXo5j35Bd98agVteHK1AvA,5,Home Services,Toiyabe Tree Care,Reno,yelp_masked,metadata_only
+cyNFvinEV_Wc4R6svxzIdA,8BhNur6_XKLjCDvbhX2CNg,5,Restaurants,The Old Coffee Pot Restaurant,New Orleans,yelp_masked,metadata_only
+aDTGObHJBkzk8QPMO9tOjg,vXQLdqB-stL2JTP5AsPVaA,5,Restaurants,Samurai Blue Sushi & Sake Bar,Tampa,yelp_masked,metadata_only
+30mUxuOF6SMV59mE3gB2cg,G6_zdYOVXUtEuW50ymodcA,4,Shopping,Apple International Plaza,Tampa,yelp_masked,metadata_only
+zb_kdUKv5q-zHwtt2pOOuQ,4wX_7wJGjWb10IMJAUJ8gA,5,Shopping,The Wardrobe - Philadelphia,Philadelphia,yelp_masked,metadata_only
+1_Oc_w2U7dKw8tu8_cfjsQ,N9t30QvKlMyknBdSnxCPbw,3,Restaurants,Rum Runners Bar and Grille,St. Petersburg,yelp_masked,metadata_only
+lzzn1-HYH-YDJ0ay9ZwPkA,CDHm3mPJfAZdw2U8TTGzuQ,1,Shopping,Angel Custom Tailor,Tampa,yelp_masked,metadata_only
+2mYMHRGNqbYt3ZozZXNCgQ,B436Fl8-AKQStuTOA5xlPA,4,Home Services,The Wayland,St. Petersburg,yelp_masked,metadata_only
+oX2M6hu9Sq9nvxDQK8PHyQ,Pavj1v9qDs9HGwO2IhIsxw,3,Shopping,MacXprts - Illinois,Edwardsville,yelp_masked,metadata_only
+8Akq8sh1LSmJbqa6Jjxxqg,CyGVQVUf9NVbBKK9V0pxUg,4,Shopping,Costco,Indianapolis,yelp_masked,metadata_only
+WuiEYopWZOWOuWQD87fVSw,0RuvlgTnKFbX3IK0ZOOocA,2,Restaurants,Green Eggs Café,Philadelphia,yelp_masked,metadata_only
+tgsU2AYnlpa2mSYpD44OPQ,9K14PjzzYMu4n8my-PM5Fg,5,Shopping,Lucky 97 Supermarket,Edmonton,yelp_masked,metadata_only
+1eOO3ofgChH_nKbXCzBrjg,e-BKsUHcbsD9Wmby8cQ5qg,1,Home Services,Richmond Exteriors,Indianapolis,yelp_masked,metadata_only
+ByrJCMSDlS4U9-sFlulYvg,J0joPXxmN-_9Lzafspqdbw,4,Restaurants,Peg's Glorified Ham N Eggs,Reno,yelp_masked,metadata_only
+jMUP_N1YgmnobN09ZjGtsw,OZcl2HOUXAHuICrh5d2WjQ,5,Restaurants,Half & Half,Clayton,yelp_masked,metadata_only
+IJJETLhfEVvuUF_UfA7Hug,LAfBjmgtmIE0FqedMIyy1A,3,Shopping,Ulta Beauty,Brandon,yelp_masked,metadata_only
+Xw7ZjaGfr0WNVt6s_5KZfA,9ygfM7TKMT8LB-M4zkzniw,5,Shopping,Red White & Blue Thrift Store,Gretna,yelp_masked,metadata_only
+vffKQc_WQMYFGY4JS5VAOw,slO-qEE0z8-BLRTvMYW6HA,5,Restaurants,The Mediterranean Chickpea,Tampa,yelp_masked,metadata_only
+S2l3BDMSvFHm_bbYTbJPcA,pS6Jg31NbVVlRvFWz39j8A,3,Shopping,Michaels,Springfield,yelp_masked,metadata_only
+lG5dwa2Ppu4C_pTpNIwDgg,QzckTmHgprJaTLd3nDwA8g,5,Shopping,Goorin Bros.,New Orleans,yelp_masked,metadata_only
+Hy_ko_2hkLTxvO7G0pIGsw,t03mAErURyb_wsZuy7lo5Q,5,Shopping,St. Philip’s Plaza,Tucson,yelp_masked,metadata_only
+bMBU0tqSUq4guLi5-6IQWA,N93tq55qJa_axpunBiq8aw,1,Shopping,Ladue Pharmacy,Saint Louis,yelp_masked,metadata_only
+En5JmGfbMRhy6jJHu6MPXg,TfYOT4wH4bea7ePE6gQT-Q,3,Home Services,Idaho Roofing Contractors,Meridian,yelp_masked,metadata_only
+o-L9iE-fQSlNu1KlF28LhA,YK9kcUVwuI9j00g6o1k7mg,4,Restaurants,Coffee X Change,Tucson,yelp_masked,metadata_only
+bgGcpB7YK71kGVtD-SAB8A,W_SQ6CfxAZFx6liHLPyajg,3,Restaurants,Blue Monkey Tavern,Merchantville,yelp_masked,metadata_only
+Wfcte37e-xX1nxvHhnugBQ,PhVNI9kpvCo1p7shawL4Fg,1,Home Services,UniGroup,Fenton,yelp_masked,metadata_only
+pOfvbsZkpgsapr2NSbAC1Q,aJX0yC1NasUpOMa9CkSekg,5,Home Services,Bekins,Indianapolis,yelp_masked,metadata_only
+QhR0rfITDFECQFgvvFu3ZA,p6LTmQY2-y3jWGARBKfaSQ,4,Restaurants,Vernon's Bbq & Catering,Saint Louis,yelp_masked,metadata_only
+XYDJ-NUaJjlu_fmxZV5vLw,HiGSwE3dV_u5OnLok3jfKw,4,Restaurants,La Tejana Taqueria,Bridgeton,yelp_masked,metadata_only
+tvbB1pJJ885BSl2JGd_LRQ,Wk21f0DAM7uj3DaJ_rMI-Q,5,Restaurants,Brunchies - Lutz,Lutz,yelp_masked,metadata_only
+whekQ1BkUI9bFoZxvbiphQ,IEw7jd_JtiXAucwzpGwXwA,1,Home Services,Hutchinson,Cherry Hill,yelp_masked,metadata_only
+CVBZU6UoB80rf5YwCkD4cw,Ee-V8jWifZDvRyFrSW5LIw,5,Restaurants,The Daily Bagel,Reno,yelp_masked,metadata_only
+JJukPirZtTwglZ79vHbhpg,V5ra-uk1avqHn4TJHs2vmw,1,Shopping,Gus Mayer,Nashville,yelp_masked,metadata_only
+Ylh8AKRFk29jQI0SPtNFEA,-4YFpu0_j69JJ6tXIwVLQw,5,Shopping,AT&T Store,Reno,yelp_masked,metadata_only
+FhGg3Qcp64PccUnajp149g,OlObggjRSlwv73Ured8DZg,1,Home Services,The Wireless Center,Philadelphia,yelp_masked,metadata_only
+1ysdJWzQwbb4q1bnNYsZUw,2FT1YF5MUFpP3PkSJTkhmw,1,Home Services,ACS Home Services,Tampa,yelp_masked,metadata_only
+vuX3MFfBnV2t2ujIa13ouQ,lgH-Lpg4jRN_jIWrZOd_7w,2,Restaurants,Ho Choi Chinese Restaurant,Trenton,yelp_masked,metadata_only
+DJe5TpgrBacHlXH9LzaO4A,lQkFokea7UKZ_MJz6RwQOg,4,Restaurants,El Paso Restaurant,Gretna,yelp_masked,metadata_only
+TIlbuLIsGLISCoI9pWlwyQ,14QP5lOdrTAVVCDDuHIAUg,5,Restaurants,Tucson Tamale Company,Tucson,yelp_masked,metadata_only
+z5a-TwIXaZKTcg8fZa_kgA,NSnnjXXqv6QOYqwlGmRfdw,5,Home Services,Premier Glass Tinting,Boise,yelp_masked,metadata_only
+ayM_69RBLSci6VSYyZtUAQ,QPRCLck-1QPxyW-ekSZKhg,5,Restaurants,Bandana's Bar-B Q - Fenton,Fenton,yelp_masked,metadata_only
+gREdn-aSnfrKapkgC-J3dw,gTC8IQ_i8zXytWSly3Ttvg,4,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+wkl3H_FKfpGHT3_uznMIYA,vOXoM9W8-CpHbZUiGbL3dw,5,Restaurants,Pho Queen,Clearwater,yelp_masked,metadata_only
+eWh5uuH3kMuU8DRHl588vQ,N1a7z4ID9K0Hqz-Zf3V3yw,5,Home Services,US Inspect,Philadelphia,yelp_masked,metadata_only
+3-xbvtPiy-Ffgm0JfyrLlA,dt7JNJqoHTik8jBT8PvxEA,5,Shopping,Reno Watch & Clock Repair,Reno,yelp_masked,metadata_only
+g49m33kMqpqAR0FibEIH-Q,pCk-cNKxge5fSIiIiSyicg,1,Restaurants,Hibachi Express,Plant City,yelp_masked,metadata_only
+VcvtcjSyh3R79lMW9tgvHw,20gJLt2-gr8MNQG84-K-4g,2,Restaurants,Sonata Restaurant,Philadelphia,yelp_masked,metadata_only
+Bc-N2AW6xaCE0yBgZCBbTg,nlVLzktT0RfgSw-ZL4qPRA,5,Restaurants,Walt'z Fish Shak,Madeira Beach,yelp_masked,metadata_only
+x7WW4ZB_ql0ImSeb8JXyMA,jq1sW8Exy-RMG0Pgv1b7PQ,5,Shopping,Music City Indian Motorcycle,Nashville,yelp_masked,metadata_only
+m0UxagN9K80ZvXqp3GBa9A,xhAzk9qYpHR-nu_0sZIcWg,4,Restaurants,The Halal Guys,Philadelphia,yelp_masked,metadata_only
+AgXOG3AvuN-j96s61k0Qow,sF3mLyRkVV6aQKPCnzy0rA,2,Restaurants,Wholly Chow,Nashville,yelp_masked,metadata_only
+4Vc-z8TZOY7ZHFss1Rb_YA,ZhMB6H4B9nHVFwSbCbSfMA,5,Home Services,Music City Cats,Nashville,yelp_masked,metadata_only
+FwVHRz5wiHDjuvFZU9Biuw,TJ8MW2vXFgdUcEv02r1pqg,5,Shopping,Beautiful World Syndicate,Philadelphia,yelp_masked,metadata_only
+sJFYc-ahxj9OkoYb5qhl-A,r78W951xzc2Z9F6fD8UiNA,1,Home Services,Charles Diliberto Plumbing and Heating,Norristown,yelp_masked,metadata_only
+mIWFmAceGw6wO7i7gHzplg,c_Mm8DoXCZJzLXB1LcrU7Q,4,Home Services,Theater Leaders,Franklin,yelp_masked,metadata_only
+QhFYgHbrhOa7G6ErqWdTqQ,xoG-zabIUFngEhic1PEajA,5,Restaurants,Upperline,New Orleans,yelp_masked,metadata_only
+9_owpqyzI7M-rJUteJFrTA,ahUKZp4zUSZ_PEbqd786SQ,5,Restaurants,Bakers Dozen,Jefferson,yelp_masked,metadata_only
+qUouD4yBtVP_OtYFRSLLZw,p9hTISqPZrULTkdbsvMuyg,4,Home Services,Fusion 1560 - RAM Partners,St. Petersburg,yelp_masked,metadata_only
+-Q5iJePpk1-2FLeMdkCv_w,8mGXDcJZEAQtXDwO44YbUw,1,Home Services,Cabinets To Go,Tampa,yelp_masked,metadata_only
+iU5k9SzAUo1ixoAa7rChIQ,mfXnvm5TWmKXn4JtU45hMg,4,Shopping,Costco Wholesale,Sparks,yelp_masked,metadata_only
+pnk0YNTrmXpDgtjVyO0aXw,q8vpOeAxq-lRUBWFTvG5dA,5,Home Services,Crystal Clear Window Cleaning,Reno,yelp_masked,metadata_only
+fmxbjfWneHCU-O5kpHF5WQ,qF8jkN4q4SajC4p4nKwjgQ,5,Restaurants,Mona Lisa Restaurant,New Orleans,yelp_masked,metadata_only
+pIswJrA25PJ2_J4-XcCfzQ,KDcHC6Es_jv4tloj0NP6gA,5,Home Services,Family Air,Tucson,yelp_masked,metadata_only
+mJEytGEr1OlXrXQtSN_jLw,TcNZXteosegb1RO4O5hREw,4,Restaurants,Parkway Bakery & Tavern,New Orleans,yelp_masked,metadata_only
+LGFbM2dN6vpsI7AxOMqccg,8fh3rfN7Uoy6m2CDNViY_A,1,Home Services,Stan Perkoski's Home Services,Wilmington,yelp_masked,metadata_only
+4RNKdwrB5Lhql5kGBObmDQ,PDe-LIzN5XF1yOGIQsQwLw,3,Home Services,The Franklin at Ten Mile,Meridian,yelp_masked,metadata_only
+vtOs_NXdH5Gn9cz6RKW5BA,872zKh1REhw54CUiIbCqHw,5,Shopping,Mostardi Nursery,Newtown Square,yelp_masked,metadata_only
+t78KcjrB0MyOjuILr4yJwQ,4bJYpCUNy2EPLHujB74tUQ,4,Restaurants,Gio's Pizza Rustica,Maple Glen,yelp_masked,metadata_only
+EosEZsijycfPHfxgaWwdAw,26jYcdFR5oLqKDKpTH0JIQ,2,Restaurants,Drago's Seafood Restaurant,Metairie,yelp_masked,metadata_only
+bnU4tfrK0oXoW1xJZVlvqw,DJYWYpHtknjb4W0NTs42xg,5,Restaurants,Burger Monger,Wesley Chapel,yelp_masked,metadata_only
+NcXfU_jM9a3mhRnZwI5uGA,bYtaoey6jsSv8qBBe4LtXg,5,Shopping,Ace Hardware Donelson,Nashville,yelp_masked,metadata_only
+op6v0-x22gXj6zST_QNuPg,LIOHE2PV6BXbEPpQe7wJeg,4,Restaurants,Panera Bread,Indianapolis,yelp_masked,metadata_only
+eiFx_VSdpIcWk4MYyn5HXQ,93ghxFO1KUqb86j84v5XwA,5,Home Services,Olympus Pools,Tampa,yelp_masked,metadata_only
+SEMZEvyMv7jn6joJHKi8Nw,8L6t8H1zIHBftAmkPAIzEQ,4,Restaurants,Rumbi Island Grill,Meridian,yelp_masked,metadata_only
+r_8zcCstysILryYKdM4VUA,akNpPdFsHk0mvbqkmPrXWg,5,Home Services,SK Heating and Air Conditioning,Philadelphia,yelp_masked,metadata_only
+8ybqiIIq9AWe4AmrQEq8qA,pOCjLcWQskQjRPi6zdLvAw,4,Restaurants,Centreville Cafe,Wilmington,yelp_masked,metadata_only
+pqLppV2qFC732_b_hRqdkg,afVTWjv-Q-u8JXm4Ap3qIg,1,Shopping,Bicycle Garage Indy & BGI Fitness,Indianapolis,yelp_masked,metadata_only
+qttzRx5tNhl5oJD9PrLxgw,ocMMd7tM7CNW8dwBB6Ta2A,5,Home Services,Scott's Air Duct & Dryer Vent Cleaning,Huntingdon Valley,yelp_masked,metadata_only
+3bMLcNiR1xOXSY9DkIFGKg,sqPVNzFKLs6bkGnbISAxVw,1,Shopping,Bassett Furniture,Tucson,yelp_masked,metadata_only
+ZJVSuq5ZFmU6MXtuJr9B9g,WtmotguZ1kzZjUGYTAEtpw,5,Home Services,NaturaLawn of America,Wilmington,yelp_masked,metadata_only
+5jBcQpVXISYIq3FJNEk8_A,ehPAxQzRMQos2L1zRqF3GQ,5,Restaurants,Hardee's,Indianapolis,yelp_masked,metadata_only
+zTCbtPieh8U2HDKWaBM3BQ,gmYMOcIFsfUnlP_5HMaHpw,5,Shopping,Oberer's Flowers,Carmel,yelp_masked,metadata_only
+V8WODWbYOWXEeY7TuZiang,V9jYxp0t3cQ4GKBR0zynTw,5,Home Services,Garcia Properties,St. Louis,yelp_masked,metadata_only
+gdGRPd8HxJfYSZS_7c8Dkw,e1dbq9vFcJtib25bD9JgAg,1,Home Services,Piggy Back Moving,Tampa,yelp_masked,metadata_only
+MtLV1fXi7Ye6lPDUUoiQHA,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+_bl5PELSGtYjrh0hi8X2ag,wjcAkDptYSR5sQpVBF9a8w,5,Home Services,Boxes and Blessings,Nashville,yelp_masked,metadata_only
+_rWCX5E8R_3Ufv9JetOtHw,q542fY8AV1VjiP7A7z6S_A,5,Shopping,Cumberland Hardware,Nashville,yelp_masked,metadata_only
+o8UvuDGHuVvuhIDXpAgi5A,EeNluQ4kMZffE2bg3FyOVw,5,Home Services,Dielman Moving & Storage,Saint Louis,yelp_masked,metadata_only
+PqfdX6iFiK3cXa9WQLqWBA,egDTVGLfZVWf8-rmFWmwrQ,5,Home Services,Quality Plumbing Pros,Tucson,yelp_masked,metadata_only
+PUcXZiXYqbuGPqnY-wM5Dw,aeIWVa6G54UUo6yloJkyJg,3,Restaurants,Lebanon's Cafe,New Orleans,yelp_masked,metadata_only
+PLD5BXvhq-yDVPUDvjZA_g,85e8Uyn8tIyEZCqBP80rqA,5,Restaurants,Lolita,Philadelphia,yelp_masked,metadata_only
+-8DyiqRi8kdiqIZfAabQCA,BDue9WNaX46-oNbEMBYUUQ,4,Restaurants,SoBro Cafe,Indianapolis,yelp_masked,metadata_only
+EDkw5b7NrW8u7D2WnffWLA,ZB61gANpKABguPC7kG6bzA,5,Restaurants,Vallarta's Mexican Resturant,Lutz,yelp_masked,metadata_only
+pHogW6hxV5iByaB0rmWKjA,Fz4mzQjAxyrN6tQLcZ73Bw,5,Restaurants,Not Your Average Joe's,Glen Mills,yelp_masked,metadata_only
+9wsIadQxyBcRxSc-koHuKQ,bvEUl7fRuShNr_befCDUNg,1,Home Services,Storage Squad,Nashville,yelp_masked,metadata_only
+j_HaUjxFUsVAL3InZpuipA,meSg75qZ4pLtDlNBN5a7MA,2,Home Services,Sierra Tree Care,Reno,yelp_masked,metadata_only
+KO7g0Ef9HMmOQb-3C0W4Kg,e3Y3hDpwHc9RmQlJtIgHuw,5,Restaurants,Lacroix Restaurant at The Rittenhouse,Philadelphia,yelp_masked,metadata_only
+o-Ov-16OZ1R_LOfE8d1FwQ,xoG-zabIUFngEhic1PEajA,5,Restaurants,Upperline,New Orleans,yelp_masked,metadata_only
+fVH4tU8pYMGxiq8lz1U0zA,lsu5xsiW5XaVWohUGAf9nA,5,Home Services,Godby Heating Plumbing Electrical,Indianapolis,yelp_masked,metadata_only
+ww1cMcHOrcEqSUYLzOEneQ,7BQObhEOYhw5HUcmpNlFoQ,1,Home Services,Horizon Services,Audubon,yelp_masked,metadata_only
+uveorrW-ErWOZPRb91F3pw,yChy5PZZOAPf4WhUUpaZ1g,4,Shopping,Save Mart,Reno,yelp_masked,metadata_only
+HOwjjf2smQtXWK18LIfZow,eFtQDmNER9pRB9YdPxMMXA,1,Restaurants,Jung's Golden Dragon II,New Orleans,yelp_masked,metadata_only
+G0Ntfh8CH_5Zc5UFpdSksQ,22fzAJbot9r6iA394ZEKxA,5,Restaurants,Geist,Nashville,yelp_masked,metadata_only
+ihKpy71QWuSvil0XZlCuiw,GQS7buzEXm5hUqvvXy3NyA,5,Home Services,Roto-Rooter Plumbing & Water Cleanup,New Orleans,yelp_masked,metadata_only
+DSeM4NV7-mOeP45-YXYJYQ,xCVkoZYpQPpa6zamCsEG8w,5,Shopping,Hair World Beauty Supply,Nashville,yelp_masked,metadata_only
+-dMKLBCTx0bCXPb9kFke-A,RBCA3uPjC9MKqqbnmPGoqw,4,Shopping,Walmart,Burlington,yelp_masked,metadata_only
+dGni31SIdODnpG2RHG8qDQ,4_VDvhKpKSsj7jZYdocZYA,3,Restaurants,La Viola,Philadelphia,yelp_masked,metadata_only
+__pn4yFlA3thJ0imdfAgyQ,Ye3-MAFCUFrJcnnARErOuQ,5,Restaurants,Pepe's Cuban Cafe,Lutz,yelp_masked,metadata_only
+YRC5ski2EfPtU86oNA_hnQ,KiCkkfR1etXifbvjfDUVzA,1,Home Services,Amerifence,Indianapolis,yelp_masked,metadata_only
+CV8aQ9nTu4_1yKtd2D38hA,c-HsxOPwWjxc4a6Fduj0wQ,5,Shopping,Micro Center,St. Davids,yelp_masked,metadata_only
+Oi1qbcz2m2SnwUeztGYcnQ,fuXrwJhfEsvMlrBGbigLJA,4,Restaurants,Springfield Diner,Springfield,yelp_masked,metadata_only
+Thk0LZWCnaEyJYu9gdYe-Q,t6LVOgW_NB4ZNSnDZoJgxg,5,Home Services,AJ Electric LLC,Reno,yelp_masked,metadata_only
+csuqF4LYj4fB_3GTMPVA4Q,byDF67_RYSmIOuQlwAD5KA,5,Restaurants,Thai Cuisine,Boise,yelp_masked,metadata_only
+8sOXCodk33OKuqU7ytA2lQ,V1IIOP4BK9GSe_6E0hALKg,2,Shopping,Delaware Valley Plumbing Supply and West End Hardware,King of Prussia,yelp_masked,metadata_only
+ojyWQJtQ_ESVDvqL-69tLA,GUMVStVaJfWmCIpQA4TtHg,5,Restaurants,Crazy Sushi,Philadelphia,yelp_masked,metadata_only
+cZkWe1LP7qD5ae5s3LDEhA,xSn2d1RTvK7e4KM0bI2NLg,1,Restaurants,Nachomamas Tex-Mex,Saint Louis,yelp_masked,metadata_only
+DuOGsbjp-syJGkkZEMtckg,FJDvhCGIwKuohPOK7JfLuA,5,Home Services,Key One,Tucson,yelp_masked,metadata_only
+1ATKZZhRioXVrkorfzfScw,OXCeHwlSOHD1u2oVQ5dsdg,5,Shopping,Casa de Montecristo by Tampa Humidor - Soho,Tampa,yelp_masked,metadata_only
+IyiIZ14HRckvELwjctgj-g,6XKK18L0gci5QreLea-JFQ,5,Shopping,Red Soul Salon,Saint Louis,yelp_masked,metadata_only
+D6x2QaRi95J-ZacBjVKrNw,SJEtfe8kL60bh3D40KTRMw,2,Restaurants,Frazer's Restaurant & Lounge,Saint Louis,yelp_masked,metadata_only
+kgctqgDus_xUTh-R8fK1kQ,mZlz6wq17Vl0wEokdpPdWg,5,Home Services,Banko Overhead Doors,Tampa,yelp_masked,metadata_only
+RGZKszFs5n0UUhnj9uRlDA,nLMWAEwS6M-Ah2TUlpd6sA,3,Home Services,The View At Montgomery,Philadelphia,yelp_masked,metadata_only
+9pnfb5oNFoonDFZMv3J72Q,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+Sp2GV7D-_JLZMPQmDanzPQ,fmoVDgenGdRcm_qTeWkRPQ,3,Shopping,Publix Super Markets,Tampa,yelp_masked,metadata_only
+Cz__1j8ImOxMu0ily8OaUg,GMjmrbksSxabPHYmhjsOEw,2,Home Services,Shoot Straight,Tampa,yelp_masked,metadata_only
+Du4X8aUyLC39rNWvTFdOUg,rINpXiuagN1EV6QjDMQPVQ,1,Home Services,Avilla Preserve,Tucson,yelp_masked,metadata_only
+-2gPFbBtLalhpGTuhOZ7yw,Kdp7FV0Pl5kHIGivo2sRbw,5,Shopping,Madison K,Philadelphia,yelp_masked,metadata_only
+EAHCCgMFoJxlOPcCPQ91SQ,DrA9rCWBzm4CSZFZCzDhHg,3,Restaurants,Fronimo's Greek Cafe,Tucson,yelp_masked,metadata_only
+b73Gvjir1P0Di2FGLcxN5Q,_YYU5-qA3osYvZCB2UeYtA,4,Shopping,ARBICO Organics,Oro Valley,yelp_masked,metadata_only
+Q_NGFSr0I-cl5KARYzQuqg,Jr21pIDVhb4pCYtYANZKTw,5,Restaurants,Malt & Mortar,Edmonton,yelp_masked,metadata_only
+AdLkbeIC38sMbqSoakTRAQ,vE4L6JGZttDC3q1bsNW-KA,5,Shopping,Image Optical,Nashville,yelp_masked,metadata_only
+rLqzi27iiyNUUYUe43B9lQ,9DJhhBqQSu-gTBwaqdhgpQ,4,Restaurants,Hiroba Sushi,Reno,yelp_masked,metadata_only
+Tcl2YUsZ4VLp9B16sXsE8Q,gyPf4G_ek_h8vtkkeSiNIQ,2,Shopping,U-Haul at Oddie Blvd,Reno,yelp_masked,metadata_only
+8rzqG5NLuDlnqE49USzvTw,XMVisAVDwO23nj9u9onTOQ,5,Shopping,Devonwoods,Reno,yelp_masked,metadata_only
+gDdECXOA9BcKu8T2znv9iw,9EjyRhfrjqdDQfCxjT73qg,1,Restaurants,Pit Boss Bar-B-Q,New Port Richey,yelp_masked,metadata_only
+tMslMAZvLpB2uI3pIoDQqA,QWF_PoD4PthsYsq2Tk0GEQ,4,Restaurants,Eastern Dragon Chinese & Japanese Restaurant,North Wales,yelp_masked,metadata_only
+qveT7mU48E8ItenE2cgkMg,EZNs18I_Jr7acvNkw-zXHQ,1,Home Services,Appliance Repair Masters,Affton,yelp_masked,metadata_only
+UB8TnUnRSCOVglqBDgQkoQ,TLb9E0Vd41t5F1Kez99eLg,4,Shopping,Westlake Ace Hardware,Saint Louis,yelp_masked,metadata_only
+_g4DtWaxklBtCtKOI5nBpg,qBwOLby0sOJd3QG1o76W2w,5,Restaurants,Veda - Modern Indian Bistro,Philadelphia,yelp_masked,metadata_only
+8NLJOmPqzOqLjfVle4Mwpg,GWvpBU-8m0-a4QJuQU4W0w,5,Shopping,Paradise Trading Post,Santa Barbara,yelp_masked,metadata_only
+UkiyYNjnEsfGF-ltrbahyg,rXA6s5JChbYlyqSbbkZboQ,5,Restaurants,Corky's Ribs & BBQ,Brentwood,yelp_masked,metadata_only
+mV5JbMJQ_lN3Ypza9sgHxg,7HmugAKyAkeZlUORRMtXEQ,4,Shopping,Ashe Cultural Arts Center,New Orleans,yelp_masked,metadata_only
+vLxpEHKZFzv8LYY5eeGjTg,XwElaqpvIW70qJVCqpVubw,3,Restaurants,Matt the Miller's Tavern,Carmel,yelp_masked,metadata_only
+oBgqZxcM_UiQmk66fD24hQ,CJ0RcyEsJ21LX02AhpcVWg,1,Home Services,Sierra Repair,Reno,yelp_masked,metadata_only
+QyaNl9hvMrHpQCXQrLvDaw,vkkFnCWQ3FRMfGpg2jP1OA,1,Shopping,Kmart,Wilmington,yelp_masked,metadata_only
+1AH-WR6g4CM1xbMFMYVkLg,rQ-FhAaDoO2ou29-Jqzweg,1,Home Services,Maid Brigade of Tampa,Tampa,yelp_masked,metadata_only
+X_jrZ_wYlIVpOACItWX9EA,T8-IqBGDARm7Ry0DKTdT_g,4,Restaurants,Red Robin Gourmet Burgers and Brews,Hendersonville,yelp_masked,metadata_only
+l71syHCVl_3zNUvm-G8PtQ,IKF8XeK93NsQxrXQvdGZmA,5,Restaurants,Rocco's,Newtown,yelp_masked,metadata_only
+3nQk11aHduSXt1VNgzvTqA,-vgO5lwbbxAp_7bHl1_1Hg,1,Home Services,Spectrum,Clearwater,yelp_masked,metadata_only
+H7ES2otaPW7-KfGpjiJDpw,nDpgdmULZKgRgOypj-jWuA,1,Restaurants,Pizzeria Gregario,Safety Harbor,yelp_masked,metadata_only
+QDiS4Ik0UalsMZve4NFasw,BrfLyVDLDuWXwqFlo8KORg,5,Home Services,Move On,Nashville,yelp_masked,metadata_only
+gvzWwTxU3NbV1jXfR2BK0g,0RuvlgTnKFbX3IK0ZOOocA,5,Restaurants,Green Eggs Café,Philadelphia,yelp_masked,metadata_only
+tmsHu3v6Ot6emPzHxBgsrw,2KZPwOJLXNuPmo4lqmSEMw,5,Home Services,Magic Rain Gutters,Reno,yelp_masked,metadata_only
+KRqVd6-s4VYsAQKCDBthZA,xw_uV1L_f0_w1IUsOkBLcA,5,Shopping,Dorsey Music,Boise,yelp_masked,metadata_only
+ZgxLfR_npBQlOSDWa-a9NQ,G6_zdYOVXUtEuW50ymodcA,1,Shopping,Apple International Plaza,Tampa,yelp_masked,metadata_only
+sk1nSSRvmJ9tGdkOvwgSbw,PRMD-xnN2WnGvTE3pc-gng,1,Shopping,Sam's Club,Harvey,yelp_masked,metadata_only
+kgIi5kCY3Z8bAk9gVg6uEQ,JD5IDaxTX5gyIiHMdLD_Bw,1,Restaurants,Wok Chi Stir Fry Kitchen,Wesley Chapel,yelp_masked,metadata_only
+9wPTHEsPNY0faHX0NAc8Hw,ecI3FBTM0f99Fnml3kNKfg,3,Restaurants,Arnaud's Restaurant,New Orleans,yelp_masked,metadata_only
+II0Hug9ulkWaI5u3J5xiTQ,evINVq20ZeMfEp1Ppi1lfQ,2,Restaurants,El Rodeo,Greenwood,yelp_masked,metadata_only
+RE5ytdq_ugQZ_PaOcz_dLA,Has3V-uMpMwkGWOyN2H12Q,5,Restaurants,Mario's NY Pizza,Saint Petersburg,yelp_masked,metadata_only
+8gMVNNjt4b95ROzfoxHI0g,zTHNgXpJ765RFDMnGA3ZuA,5,Home Services,Family Fence Company,Mulberry,yelp_masked,metadata_only
+8U55pW8TZDcv5Tp7UT22iA,l1T55nI-zc1GbRktNZ3S5w,5,Home Services,Academy Air,Hazelwood,yelp_masked,metadata_only
+lmk7i73uhiR2P03npsuiqA,16fcOvfKbtRFQAgBZwc7Ag,5,Home Services,Stay Dry Roofing,Indianapolis,yelp_masked,metadata_only
+sLufGXBFTliz8WNSfsFZNA,6K63iSQIqzDCSZ7wBsXCQQ,5,Restaurants,Precious Kitchen,Trenton,yelp_masked,metadata_only
+Ur3_ifoKjnsTbP-uyuMHgg,yyo-YHOORIDSAQ7joQBPWw,5,Shopping,In the News,Tampa,yelp_masked,metadata_only
+VLpppfSayKjcmVeVXPenkA,-S-ZUeDZW6_2If773VrNOw,5,Home Services,Sherwin-Williams Commercial Paint Store,Reno,yelp_masked,metadata_only
+8m-2VAFbpKWG558eL6Lw-w,G88XT8uTAFEKLJJHvkyEww,2,Home Services,Devon Tile & Design Studio,Devon,yelp_masked,metadata_only
+R0Xm0w2yYaFntWhyGyJA7A,CrAacvWdxpceGofy_AFIFA,5,Home Services,Prosser's Moving & Storage,Saint Louis,yelp_masked,metadata_only
+SwUDBnH3h1rgXeKttcvH-g,8C2whAiBromuprsIyNvxLA,1,Home Services,M South by Matrix Residential,Tampa,yelp_masked,metadata_only
+c93b-vcrNI_LXDtACgwGKg,zR5SBuGo7-Tc1OD2VgJZXw,5,Home Services,Red Cap Plumbing & Air,Tampa,yelp_masked,metadata_only
+cPh9BntnoJsmaIMYyjBQZw,g8eicDcbfVlS7XE_aWwiuA,5,Home Services,ERA YOUNG,Glassboro,yelp_masked,metadata_only
+aHEi6cdgAb5zFvB-D6H2uQ,wPcspvYuIWBihFGOupEuLg,5,Home Services,Air Rescue,Tampa,yelp_masked,metadata_only
+OJ4rNOIlQXkApon0sVcOTA,Fjb_kGO9jc9vkp3l4YbpZA,4,Shopping,A-1 Appliance Sales & Service Center,Delran,yelp_masked,metadata_only
+wlgX2dRSg6e4EUtzzqrQQw,32Mpqd6u-TGxTNShjAF6Rg,1,Home Services,Czyz's Appliance,Reno,yelp_masked,metadata_only
+6g5kOPzzIT7T0fZFbawklg,EtpbC7JKanvrdBc5kjWfPg,5,Shopping,Studio Be,New Orleans,yelp_masked,metadata_only
+ij8CYh1Ya_lrL59PfeEloA,D2zdlEHEO5aG-gUbIt_qTQ,1,Restaurants,18 Bagels Co.,Tampa,yelp_masked,metadata_only
+tiQNkolYCciozofG3keYkQ,gyPf4G_ek_h8vtkkeSiNIQ,1,Shopping,U-Haul at Oddie Blvd,Reno,yelp_masked,metadata_only
+mSyMR4Rx40aJB9iqyFLeHA,KiKIfqx3Ey-rrm4N4-h-kw,5,Shopping,Painting with a Twist,Trinity,yelp_masked,metadata_only
+KW9NIdATL6-xgTtgWIBIag,aJF0GTo0nV_rbQg05N8CnQ,1,Home Services,ProCore Property Solutions,Meridian,yelp_masked,metadata_only
+lhcHAk8HX5zpsLXE3ByxTQ,zR5SBuGo7-Tc1OD2VgJZXw,1,Home Services,Red Cap Plumbing & Air,Tampa,yelp_masked,metadata_only
+FY-vC-7EWVPAFDiGDyIw6w,DQzUuHFlz9Z9W-Y4HqghEA,5,Home Services,Jared's Moving Services,Santa Barbara,yelp_masked,metadata_only
+8aMGyZsi6-VWwOgUqR9Ibg,r7XeSeWXMR7ANauvaEY7AA,5,Shopping,The Dark Lady of New Orleans,New Orleans,yelp_masked,metadata_only
+MR39Vmbfr3StG-Atok3tHA,aqdoynddLcBTSmI7uJVBiw,1,Home Services,Miles: The Auto Spa,Franklin,yelp_masked,metadata_only
+loDGZnPOPPWJNInPE6KAAg,q9JGf4DBh2mN5Qo6XPXBeQ,5,Restaurants,Pho 1,Largo,yelp_masked,metadata_only
+ydzCDLbxE1GJY269nnaniA,lmaDsKfFoILbzNTh4SczZw,1,Home Services,Strobert Tree Services,Wilmington,yelp_masked,metadata_only
+fbd6v3RO6erQI8Az1Xpx4g,5uheDJY2gpu7HngQqrLHIw,5,Shopping,Cycle Fit of Delaware County,Wallingford,yelp_masked,metadata_only
+hW3E93pm7-AXiKnbURoPQQ,WclWuDHOPZl7i8xf8dulcQ,2,Home Services,Lynnewood Gardens,Elkins Park,yelp_masked,metadata_only
+sY_bxJgB4O5McKckyk3OAA,FbuQkR42LQ-8AZINSD7FQQ,1,Shopping,Atlantic Tactical,Philadelphia,yelp_masked,metadata_only
+llK9Y3Pq2JS359cFh3SwYQ,8ZuIR-ucyRo3nNLato2gwA,5,Restaurants,Jai Ho Indian Cuisine,Tampa,yelp_masked,metadata_only
+FQ-zmWPEG_pjSQx6pt3Efw,8yXzNnRUzZ0r-947fpZL7A,3,Shopping,Gary's Gem Garden,Mount Laurel,yelp_masked,metadata_only
+lAW03ccfMEuRZiDqvVgc0w,m6bOeo4RbdNOjlUaUC0hsQ,4,Shopping,Real Canadian Superstore,Edmonton,yelp_masked,metadata_only
+h-F8RTzLIlLAX2f2ug5EuQ,dC6F4Bqybj6DG8Z248IqSQ,2,Home Services,John Beal Roofing,Maryland Heights,yelp_masked,metadata_only
+aVf0G0fgbpfBu_hbIOuXhQ,ekUYuuFYSNhzXYTfbOCUJg,5,Home Services,Snowflake Air,Boise,yelp_masked,metadata_only
+EMMKdK1cGrLSo08wgSYHJQ,f96nmEyl3mNec9HrMZSSVQ,4,Restaurants,Mom's Bake At Home Pizza,Philadelphia,yelp_masked,metadata_only
+pN7NtuPz2kXGjMCgn4Xong,OuyBJ_94d_-JNJvE4jWPwQ,3,Shopping,Mynt Cannabis Dispensary,Reno,yelp_masked,metadata_only
+1n9cOLhGrZYae6kfHkNQRw,82hgTx1EnXJNj05rqbg2qQ,5,Shopping,Gamestop,Tucson,yelp_masked,metadata_only
+JqS4ELuBKODnri-ChoMCDg,CXETs4ve8F60wC7idydrCw,5,Home Services,The Home Depot,Tucson,yelp_masked,metadata_only
+QoTTXSMVkoZErZIJcKXLgQ,d2X72jm7Vir0WMKLPhsuAw,1,Home Services,RCI Flooring,Palm Harbor,yelp_masked,metadata_only
+JMMQQ5BSVHQX_ER1I4cpzw,Wgw8cYZ8Xkkl5Y7p_4JIPw,5,Shopping,Walmart Vision & Glasses,Tucson,yelp_masked,metadata_only
+qpFCY_wj8_G-HOV8MxIaHw,Q1EQeIR0Ypv49JL55DogRw,4,Restaurants,Liborio's Cuban Restaurant,New Orleans,yelp_masked,metadata_only
+S41ZqqGLqShsB4ad8ppgaw,ZhMB6H4B9nHVFwSbCbSfMA,5,Home Services,Music City Cats,Nashville,yelp_masked,metadata_only
+USrM9POHutH9QIifiYAfzQ,DxF2FrrO1ala6gDKXFWCaQ,5,Shopping,Terrance Osborne Gallery,New Orleans,yelp_masked,metadata_only
+yVducopJiM8gJSIK5TXRWg,Uky0DD3LU4C7eyNDhpmOXg,3,Restaurants,Day By Day,Philadelphia,yelp_masked,metadata_only
+c3lQjul2iZkdSxbWJc2QQg,D91xlg9PchzEqz0baDKfkw,5,Restaurants,Lee Roy Selmon's,Brandon,yelp_masked,metadata_only
+y9HcUtyG3N8eowqwHCf6zw,cRqaTrYHI0RXK6p2qjGnkw,5,Restaurants,MOD Pizza,Sahuarita,yelp_masked,metadata_only
+uhvy1irZZ9ZNpDfoibE_QA,vTqbVO1toEOHpkJKIaHfeA,5,Home Services,Sharp Electric,Tucson,yelp_masked,metadata_only
+EVF5iCH0whN9uL-aB3Uh5Q,Kd2ldlgqcWP7drZ-ChG4Kw,5,Shopping,Santa Barbara Botanic Garden,Santa Barbara,yelp_masked,metadata_only
+J5I-Z53KiXWsmnXzG0HHpg,xgChi1G5nEgibkEd_NBZFA,5,Home Services,Painting Power,Sewell,yelp_masked,metadata_only
+-0KosxqqMBYNfJ7VuvBYDQ,sMY2fMfYbAR175ki45LFng,5,Home Services,McCreesh Tree Service,Huntingdon Valley,yelp_masked,metadata_only
+17LtCphHYdwSihhBSL72Fw,d_F83K80HxAD-XW00fE4oA,1,Home Services,Kulp Roofing & Construction,Quakertown,yelp_masked,metadata_only
+8M4_nA8e9VacrirvCwrl8Q,0k6YlQ4C_WhfgS1Ht16mOA,3,Restaurants,275 Hill,Reno,yelp_masked,metadata_only
+0W3GeLJBExysLei55GTgSQ,8xZhJKLoV4TAYKpgYYB6nA,5,Home Services,Duncheon's Nursery,Land O Lakes,yelp_masked,metadata_only
+CXJNh7DdUsaXU6PY3MuMsg,31SiCMlOzoEXj03BrOIDkg,1,Home Services,Tri-County Inspection,Morrisville,yelp_masked,metadata_only
+WJR8f_QNG1kuPq5V6RxeFA,GQS7buzEXm5hUqvvXy3NyA,3,Home Services,Roto-Rooter Plumbing & Water Cleanup,New Orleans,yelp_masked,metadata_only
+FVyZby9LQGqtXaN8AxjAVA,peRjYctb_8tAZ9tpf70AdQ,5,Home Services,Kniese's Plumbing,Doylestown,yelp_masked,metadata_only
+ftiitD4ua2PbMsKfs43LRg,9rFGWOJNK01qdJgxv6rYOg,5,Shopping,Mayors Jewelers,Tampa,yelp_masked,metadata_only
+jz5tbdribnBaimPQwlpluQ,WroosnY3U0t_Lg1U_3s8AQ,1,Restaurants,IHOP,Wilmington,yelp_masked,metadata_only
+8DQ5T8pBTCBEztjMzlnj5A,0V4E29KT42USRi9-1Mf69w,3,Shopping,Uptown Cheapskate,Tampa,yelp_masked,metadata_only
+xK3bqtnuq1IPAPfMzCoRJA,mwZNtMYxbubcBq2nc9XG2A,4,Restaurants,Mandarin House Restaurant,University City,yelp_masked,metadata_only
+fctsRfiG9RMVxqKy9GKyvA,XIKopt9Q1NLNFqCNSJ5iTQ,5,Home Services,The Bungalows At Sky Vista,Reno,yelp_masked,metadata_only
+bgzpPfdXsvcr-xG8K6xOmw,HcEOK1WiOpHvhZtp7PkRmg,5,Restaurants,Salsa,Nashville,yelp_masked,metadata_only
+GJytFa9T97vdu03LHDVuZw,yTP24A4KaFKW2FhGPOgncQ,1,Home Services,Complete Landscaping,Tucson,yelp_masked,metadata_only
+r46afoK-fLA8kCKasDT_qA,ZUzsuIiKrFOfDif-iVeNaw,5,Shopping,Half Price Books,St. Louis,yelp_masked,metadata_only
+vMJyTdwfFEvgdq2e7WgK3g,qKJxuU13ViDAJ2CYR2irSg,1,Home Services,Gladiator Sod,New Port Richey,yelp_masked,metadata_only
+LHwJaLz8WDwkq87nz0iz8w,oThWInL6gUCt2d98fSIAfA,2,Restaurants,Chatham Tap Fishers,Fishers,yelp_masked,metadata_only
+LtkdnpAOMVzKA2Wgo1jSFg,Oxqz2_Or_KERUzAGWkZPLw,5,Home Services,JSC Painting,Reno,yelp_masked,metadata_only
+q5-TgAf3ThjCqeuKDRj9rQ,Te2A9F_dnea5MCEVgnVKfg,3,Shopping,Canadian Tire,Edmonton,yelp_masked,metadata_only
+NBhBECdmKXspNMQXrowLxg,cgRxl7043nw1d1KYSnljxA,5,Shopping,Dollar Tree,Goleta,yelp_masked,metadata_only
+zngO6iM6xR9FXGqEn5-PoQ,o5-eQTlvaNks6ccbk6pmsg,5,Shopping,Tuff Shed,Tampa,yelp_masked,metadata_only
+nJAJG1uPmwNcNURYIqUykA,OBVMRVpa8RPRmZGdbwTEAQ,5,Home Services,Ken Morton & Sons,Sewell,yelp_masked,metadata_only
+TscOke_gDljfsKggQRHUgw,F2mQdLA6l8QlEfSLk7G_eg,5,Home Services,Top Flite Financial,Richmond Heights,yelp_masked,metadata_only
+VbAnRR8WWn2JXDQzELp1YQ,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+xZfEOkrATTHQKVhrF0cPQQ,J0joPXxmN-_9Lzafspqdbw,4,Restaurants,Peg's Glorified Ham N Eggs,Reno,yelp_masked,metadata_only
+-TdnnNdi7xAW-xR7lcEXXQ,X_wnubXcxQNB0n9gvrYCJQ,5,Shopping,Vaping Me Crazy,New Hope,yelp_masked,metadata_only
+aoYuIUWl79KEC8Fkwxb6Eg,ZHHH5FCOBefZjeJYN4rUDw,5,Home Services,Tony LaMartina Plumbing,St. Louis,yelp_masked,metadata_only
+8ca1tARRHNCS6Zm6J_PRRw,dcgxzIb8M6dxjXtPCQ0P6w,1,Home Services,The Flats at Taylor Place,Nashville,yelp_masked,metadata_only
+5qLBn7zeX3iLmWJmi1C_9A,NHUKQ8XbbVt4Nhy7oUeGpA,1,Restaurants,Radisson Suites Tucson,Tucson,yelp_masked,metadata_only
+Bb-w1iy4Qxpse-p42w9tzw,Slg6Ec2D7vEBRmgVUfwkzQ,5,Restaurants,Angel Oak,Santa Barbara,yelp_masked,metadata_only
+nUdbhh3Vow4pikPk5Os8-Q,KntmAwvmM0nxl9HBMyMbpQ,2,Home Services,Olympus Harbour Island Apartments - Tampa,Tampa,yelp_masked,metadata_only
+3-FBAHf23MrTQ14cdY-pjQ,wYmcbp47Ew90Gn4ny9jfYA,5,Home Services,Nehlig's Furniture,Stratford,yelp_masked,metadata_only
+GSZXSGHUPz38TyH0LWtNJQ,-5jh7Rgm_jP2SclLrZG80A,5,Shopping,CeCe Boutique - Suburban Station,Philadelphia,yelp_masked,metadata_only
+KsEKekz-yWohV9AZpyyBbA,BJeM2i8sJ_ulULeIAuNq0g,3,Restaurants,Caffe Galleria Restaurant Market,Lambertville,yelp_masked,metadata_only
+ffdUdnOBiL0w-Bl8hHVMJg,dLzOsIWpejQD4gVHoVcRGg,1,Restaurants,Domino's Pizza,Kirkwood,yelp_masked,metadata_only
+9vxkl_ZDju6zRerT1MDDnQ,7BQObhEOYhw5HUcmpNlFoQ,1,Home Services,Horizon Services,Audubon,yelp_masked,metadata_only
+ss3bpQ_NzX4I3mUCifbB-Q,j2YLhPQg-3TDUAy6mWoBtQ,5,Restaurants,Thai Hot,Brandon,yelp_masked,metadata_only
+qn5zM5RodQadWFY88MFONg,b-hnQjGxzLQ4JuGATgf8TA,4,Shopping,Avenging Art Tattoo,Nashville,yelp_masked,metadata_only
+dYoxLV8QlHuKw-MHazArrA,hu8kV0MHWKBJrWbzFzfsWA,5,Home Services,Branching Out Tree Service,Tucson,yelp_masked,metadata_only
+SenzuvRWGhYXpvxnocj_qw,ds1ZbH019urJzYHYSGS48A,5,Shopping,Icon East,Nashville,yelp_masked,metadata_only
+NGvhOmJlVgLnGMtbOtU_8Q,fhO8Tcql9zGIjL6gEXlBQQ,5,Shopping,Je Suis Jolie,Philadelphia,yelp_masked,metadata_only
+JXNI9rLDSzSvK4ZaRKfmTQ,-jCOh_v7ShDfAX7lgWezvQ,5,Shopping,Deadwood Framing,Tucson,yelp_masked,metadata_only
+ndBtX4I_fkKYhFpTlofXLg,g7uktmMlUr-fNfXeTfd2MA,4,Restaurants,Jersey Mike's Subs,Oro Valley,yelp_masked,metadata_only
+B6ljStiDSqLDIQXM01ZsNQ,Jc-y852Fq1_6VB5kPUjxfA,5,Home Services,City Planter,Philadelphia,yelp_masked,metadata_only
+1GeNjHuMVKgjJ2VB6QQInA,ctEVfw1IuAtxwqOOYy_z7A,4,Shopping,Vintage Vinyl,University City,yelp_masked,metadata_only
+29xJOHPaL8ZgJz9L5mHnOQ,svO2RNzysqSdR_wB16M5hg,1,Home Services,Toll Brothers,Meridian,yelp_masked,metadata_only
+A_tAdc4aw8-f51ALwzWehQ,gAy-a8dCIEpqJ0ruAfN_Hw,1,Shopping,K & J Magnetics,Pipersville,yelp_masked,metadata_only
+fp5aD__lMuS5G3LWUGC-sA,zAF8l3cnuUa92GpPmmSHdA,1,Shopping,Louis Vuitton St. Louis Plaza Frontenac,Saint Louis,yelp_masked,metadata_only
+0XyoFmUaZxcaGQwqcji2Wg,HjUEtv66Cqy2EWNIuqJXvw,3,Shopping,Supercuts,Fishers,yelp_masked,metadata_only
+NTY6c5HYwhhYDajKHQb6fw,arp-UJ5f0kMN47oKuMak3w,1,Home Services,Prestige Property Management,Tucson,yelp_masked,metadata_only
+RaSq7WPbxH7Dm5yfVBAgYw,6GXMHrB8u-3nq87zE1Av0w,2,Restaurants,Baby Blues BBQ Philly,Philadelphia,yelp_masked,metadata_only
+-cLbfhs9Mbfki_xAsH59JQ,r-Sk0Zgd_nfaOex6tSu7lg,5,Home Services,Tankless Plumber,Boise,yelp_masked,metadata_only
+ic65syJ4uhzhmTpR9GLTSA,OoayT7uhubQzeU1OHCjHgg,4,Restaurants,Chicken Salad Chick,Seminole,yelp_masked,metadata_only
+s020kkoYL7FszY5RC7xGFA,JblVl9Y2ZGqCDNWbPP_1VQ,5,Restaurants,Squeeze In,Sparks,yelp_masked,metadata_only
+58ph92nHw4Gc9ndHBDoj_w,qWxW41eUYVOO79YP708ORg,5,Home Services,Bell Channelside,Tampa,yelp_masked,metadata_only
+IIFsTrVUBjgjujSHIRyTiA,Um8eHrByq8yiBJPgeik9Xg,4,Shopping,Manny Randazzo King Cakes,Metairie,yelp_masked,metadata_only
+2tGsr2okmVELY0nwBbT7ZQ,E1Ip-KoFvwRPjTslL2pDpg,1,Home Services,Invitation Homes Tampa,Tampa,yelp_masked,metadata_only
+o01dupQl-h-x-zcdtFenqg,vK0QmA0cYZ6-_4YMc_lg0w,5,Shopping,Ecowater Systems,Plant City,yelp_masked,metadata_only
+JbnKK6eSvmjJhI8odSdJSQ,Sf6I1wpzVAZFxCQSAUkbZA,5,Shopping,United Family Association Thrift Shoppe,Santa Barbara,yelp_masked,metadata_only
+nJHVQYjZkS--ItZs0tGTzA,EmSq_H2XSB0PvOdcUMGMvA,1,Home Services,"Hiller Plumbing, Heating, Cooling & Electrical",Nashville,yelp_masked,metadata_only
+JHCQPWHsWOa3qWBeqExlHQ,QrNIfXs-krBk8ZEsGh4gHw,5,Restaurants,Silvio's Deli & Bakery,Hatboro,yelp_masked,metadata_only
+DhgLqHQ-xeGxiGht9KKWug,jH1AttbdbqczQNpHorYH3g,5,Restaurants,LaScala's Pronto - Mt. Laurel,Mount Laurel,yelp_masked,metadata_only
+hm29WYNG05g0rA7lCAjdpw,jrev629orqutl4DwZbox-Q,1,Shopping,Costco Wholesale,Wesley Chapel,yelp_masked,metadata_only
+EZyWulE9ZyJe2vG6mE1MdQ,05UGAUzE88mcPxQ7WnCxQA,5,Shopping,Sweet Sage Cafe & Boutique,North Redington Beach,yelp_masked,metadata_only
+BvBVrfjEChZp-idelYr-ng,fcGexL5VH5G2Xw0tRj9uOQ,4,Restaurants,Slice,Philadelphia,yelp_masked,metadata_only
+bv2tRt7waAorIZR6IZuQwg,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+3zswktD_lsDjZjubYzgFDw,ssdsuIfSgW-OlP5vnum_vw,4,Home Services,251 Dekalb - by J. Turner Research,King of Prussia,yelp_masked,metadata_only
+DaarwA31ltaAJtDQmikMog,Y7AGX6WknRhtD3rLymYj6A,5,Home Services,We Move,Manayunk,yelp_masked,metadata_only
+1p8Pu1pvAsuNtuZDtn2OkQ,sgqu4UTI-f6bukTOMoLWkQ,1,Home Services,Handyman Connection,Nashville,yelp_masked,metadata_only
+v7GTy3xXjXwhnKxYmxbhrg,uhZX1UXYhtpw3CKn7Tl_6A,2,Shopping,Westfield Brandon,Brandon,yelp_masked,metadata_only
+F2hMEOM8JhK7Q6wvdW9ORA,FJjJM6eM94yY5kExmBpbuQ,5,Restaurants,El Maguey Mexican Restaurant,Saint Louis,yelp_masked,metadata_only
+Dt4Vjrzw8eefmbRX5znHNw,Xd47kawRddyUiWxlEFLHWw,5,Shopping,American Home Design,Goodlettsville,yelp_masked,metadata_only
+acmUzUWgRcLS8VSCaeltgg,WENbCl6Z11qLfmolyOfaeg,3,Restaurants,Warehouse Grille,New Orleans,yelp_masked,metadata_only
+Fpd_ModE5_QRrLFB8pRE3w,K5iDEmYP3mc_uwZqHMSR2g,1,Home Services,i MADE a MESS,Philadelphia,yelp_masked,metadata_only
+l-a4zX8CYuQi65zAOPlQ9g,BuQGsltd3B4L_HRCP2jpTQ,4,Restaurants,Joey K's Restaurant & Bar,New Orleans,yelp_masked,metadata_only
+_lqFhbkl5C2WHTAIm8HmpA,9U5fv2Iur8ibckTcC0KeZQ,5,Shopping,Mita's Kitchen,Tampa,yelp_masked,metadata_only
+6z7XQhd3VsKI1kKuwozIuQ,Wk21f0DAM7uj3DaJ_rMI-Q,4,Restaurants,Brunchies - Lutz,Lutz,yelp_masked,metadata_only
+E3i4dzF_8TNQ-v8JZTTz-g,CL78cgwnDPys9KzgJUfIBQ,5,Home Services,Verizon,Mount Laurel,yelp_masked,metadata_only
+vXJ7qdNJY4Rjv0zcKkdKYg,tfcEEWKTZkc7WoK9QuAzEQ,3,Shopping,Sposabella,Feasterville,yelp_masked,metadata_only
+Xw7ZjaGfr0WNVt6s_5KZfA,RMcCIXJeeLf1CzCfNDSH0g,4,Shopping,Maiya Boutique,Metairie,yelp_masked,metadata_only
+Gu5XlwGnsqj0HnRrstsc4Q,VzmP1_IoypDfoNEQGGaQTw,1,Shopping,Wind Mobile,Edmonton,yelp_masked,metadata_only
+UI22qrdULOccVyWGhYDI8A,qVoI0sbroLdN-FHgCRf71A,2,Shopping,Kmart,Tucson,yelp_masked,metadata_only
+an6AvA5g-ysd-3RAWQ9VLw,uI5k9lJkWlKi6OUW5yYIpQ,5,Shopping,Benjamin Lovell Shoes,Philadelphia,yelp_masked,metadata_only
+6G1dbf8gYrPD_hta9Qds_A,7hzMziJEmZ0O6s9RtQxdBw,4,Restaurants,Stove and Tap,Lansdale,yelp_masked,metadata_only
+GbxgL8o8UJaeV0xfUuqYWA,B5oNUm67V1GjyQbGKNyhJg,1,Shopping,Painted Zebra,Saint Louis,yelp_masked,metadata_only
+0FFkkTZak9EFh22-qPB8OQ,o0D4VXTqtPcL0Srj7b6jDg,2,Shopping,LensCrafters,Metarie,yelp_masked,metadata_only
+veSmiqN7pVB_BObR415qHw,SPGphSRjtEzs9rEEudW7nQ,1,Home Services,Roto-Rooter Plumbing & Drain Service,Saint Louis,yelp_masked,metadata_only
+NulU6NpuT7gRvhdaVorofw,9Iu0AHkZGIqcf3pN0QVUqg,5,Home Services,Discount Door Service,Tucson,yelp_masked,metadata_only
+4mH3cO547HJXoWdORFOfaA,7UXkPJZykP-EEsIfw8DH_Q,1,Home Services,Pell Tree Company,Norristown,yelp_masked,metadata_only
+kQauldq1PcaT8pNK_oLC0g,EUKat7qVmzw6F1_XueJl3g,5,Shopping,Hudson's Furniture,Tampa,yelp_masked,metadata_only
+Alszmwo6aHmVJlPXEdbBTA,6OF9yoo-eAQEh5-9WQVi_w,1,Restaurants,Grand Sushi Hibachi Buffet,Port Richey,yelp_masked,metadata_only
+S-gn07vdS1TqsJXWEDPbng,oa1U82IJ_Y8wf6-Ko5Tnew,5,Shopping,Midland Arts & Antiques Market,Indianapolis,yelp_masked,metadata_only
+Naw7olMAzO6BMWi5Ctaikw,Mfyqn9bYNL7jVsXjXH_ymg,4,Restaurants,Tavern On the Hill,Philadelphia,yelp_masked,metadata_only
+P7Aar8nIIwRqiL6KLcrgUg,0sXhs8zHxOQEGTSdCtcECQ,5,Home Services,Fairy Dust Services,Saint Petersburg,yelp_masked,metadata_only
+PB80rkH2cd1384gR_TXv4A,ZKfRC21YEH3GGqCVVN8qEg,5,Restaurants,Verducci's Trattoria Pizzeria,St Pete Beach,yelp_masked,metadata_only
+9CpLC1wgxxx7gNFtfvaWVQ,BAnzjX28qN4qqXlDTekp5Q,4,Home Services,The Anson,Nashville,yelp_masked,metadata_only
+kKPbWlBjpSL3Qzvtn_AaPw,iH4FdvyAK0PBd0tYSJFZEQ,5,Home Services,Two Men and a Truck New Orleans,New Orleans,yelp_masked,metadata_only
+I7d7TnWkBEjr5_sKN6Atrw,zJC60SYIRH7wacmhFHqUVQ,5,Shopping,Sierra Water Gardens,Reno,yelp_masked,metadata_only
+6G881R2WejR2JFAUPkjeLg,ojoXcHU06M-W9GqDU8VlFQ,5,Home Services,Comcast Service Center,Cherry Hill,yelp_masked,metadata_only
+29UVLm0IyB9X6Mo8gvssow,A5oUzpbPmIIxKvxx7Kz7dw,5,Shopping,The Smokey Cigar,Hendersonville,yelp_masked,metadata_only
+VNDDhFOdqF7DCPpz0GFMyA,FYuoVa09VV1MAGLtn9XlCg,4,Home Services,Roche Bobois,Philadelphia,yelp_masked,metadata_only
+w2DWEYx1J6oQVtiRE7kc4g,Q4vYTHejsVkm6cA8qOJXUg,5,Home Services,Rittenhouse Claridge,Philadelphia,yelp_masked,metadata_only
+cqxwtQKVvbrc20ddNj0xwg,QMTUw2T0HAbD9C3sR05Uqg,1,Home Services,Quality First Home Improvement,Reno,yelp_masked,metadata_only
+CZRI2SfuMrTSG9yC0cCCvw,1mD7RB0F4Opim5IKkSQXmg,5,Restaurants,Tejas Grill,Stratford,yelp_masked,metadata_only
+uNF37JHf4PzbB3JXBk1XDQ,5RXu-z4IRQFhkdB1R01yHA,5,Home Services,Brooms N Buckets,New Orleans,yelp_masked,metadata_only
+EjiI7_gg52XI--24TjZZ4w,V9jYxp0t3cQ4GKBR0zynTw,5,Home Services,Garcia Properties,St. Louis,yelp_masked,metadata_only
+7ArnX9zYRW0cH8lA8eWydg,2Y0XyJCu3JGGLUga-u0RjQ,5,Home Services,Allied Lock & Key,Tampa,yelp_masked,metadata_only
+h6gr1zTbrFeZi2YdZhdynA,cewjtDjGW9nHmUKa6WLhmg,5,Shopping,Weis Markets,Huntingdon Valley,yelp_masked,metadata_only
+JUT0U3HTSB3kz9Wh7N0GqA,aTzcH8G1-x0VVeQWJ9o6Vw,5,Shopping,Yikes Toys,Tucson,yelp_masked,metadata_only
+s5_eSpBSdn6-YEXElGKUbA,TiywUz1q7Yw8JL4daD4fKQ,4,Restaurants,Carrabba's Italian Grill,Bensalem,yelp_masked,metadata_only
+vHoEH7fOEaxZYqkwfLe_zQ,cZQ5mJGn3of6_5ihiTg38A,5,Home Services,Electrical Plus,West Chester,yelp_masked,metadata_only
+vG5TM9t5pEtW6SMA4krqRw,khli9YK5-9_3RA_SwFOiVA,2,Home Services,The Maxwell,Indianapolis,yelp_masked,metadata_only
+WOoa_buPaUEhcAtU5zC99w,pG3BViWKznBrEPlbV9wxPA,5,Restaurants,Bar Louie - Nashville,Nashville,yelp_masked,metadata_only
+07B8QuyA69L3Aezo5rUCtA,7Wuhhsdli2BLq5JmvdxktA,5,Home Services,Best Block Glass Block Serv,Saint Louis,yelp_masked,metadata_only
+O7mBJsOC0luebbr4O86XEw,ozD3Qhuiy0ki6IZ7_adDUw,5,Shopping,ZOË Boutique,Tucson,yelp_masked,metadata_only
+P-6_Ib_cKAy655dYOUcBkQ,Um8eHrByq8yiBJPgeik9Xg,4,Shopping,Manny Randazzo King Cakes,Metairie,yelp_masked,metadata_only
+KzhtboWeA86FTAMMNcPcpA,rJ_Dsog6rNA00QvoSqy7MQ,5,Home Services,Pioneer Floors,Santa Barbara,yelp_masked,metadata_only
+QyyNKNwaftGRpvXjyt_pyw,5uheDJY2gpu7HngQqrLHIw,5,Shopping,Cycle Fit of Delaware County,Wallingford,yelp_masked,metadata_only
+CKijkb_CnaEIx3lrEe_YdA,RREy_Y3WQ7CDRy2qHvra7Q,5,Home Services,Kingfish Pools,Elmwood,yelp_masked,metadata_only
+K_PqR7A0rf6i9BJsooyK5w,bA0vBB4ztXjzM4SVA8balQ,1,Shopping,CVS Pharmacy,Goleta,yelp_masked,metadata_only
+b5qVsLzmfb0xPk9xGIbXiw,F1UxFp_b7Gdi-OGERx1jow,4,Restaurants,Red Lobster,Brandon,yelp_masked,metadata_only
+XnAvnh8jSkdigC4R6OKulg,XGuN_qbkIySmmvL7mfGpLA,5,Home Services,EmeraldPro Painting of Nashville,Brentwood,yelp_masked,metadata_only
+O7K9bT7N5RBC_Q-Q76VM3Q,uHEpMZW4bric4RycY1jfzQ,1,Home Services,Abundant Home Inspection Services,Philadelphia,yelp_masked,metadata_only
+AGgIrIoqU3KJ5QoJNCbEYg,mxz6YKVNVZvL3h0QzTQlZg,1,Shopping,Schnucks -St Louis,St. Louis,yelp_masked,metadata_only
+9fv1YJZZK2Kc6egNFZZ61A,HoIhHogkjUREQ1BRLONVxg,5,Shopping,Artistry In Glass,Tucson,yelp_masked,metadata_only
+uoksucm3BI_Q2rOF7_x-vA,xwKYBPO0ByGlkvNcr8FdqQ,1,Restaurants,Le Rendez-vous,Tucson,yelp_masked,metadata_only
+G25kJjdwPnZG7nHFHzc6pQ,xswW7D1jVZWXFarZQmv8UQ,5,Home Services,Dreamstyle Remodeling,Tucson,yelp_masked,metadata_only
+oE93D0g7-VvlHvmLYxSUlA,1uzZ7vO5k7p8S5IciBF75g,5,Home Services,Coastal Shine Mobile Detail,St Petersburg,yelp_masked,metadata_only
+keKgcR5urFHKtkk_WVK8TQ,BiSdlIuOlf6MqyEZ6aWhfQ,1,Restaurants,Con Murphy's,Philadelphia,yelp_masked,metadata_only
+FKNXQgQmHokTZ4pUbjPpLQ,ITuKqd1pv7tfRJ4nVTI3sA,1,Shopping,Wegmans,Warrington,yelp_masked,metadata_only
+N-011DC3U_yyX_oTvC03Vw,0ByzGehS0T5muzZ2qYGq_Q,4,Restaurants,Ghot Wingz,Nashville,yelp_masked,metadata_only
+wOlzQCGZxbz0HqwWVapUhw,dpqDfbNpcIERkXVoE5S9Wg,4,Restaurants,Franks Restaurant,New Orleans,yelp_masked,metadata_only
+M4yYtAXehUzaHB1ghl6EXg,DcBLYSvOuWcNReolRVr12A,3,Restaurants,Drago's Seafood Restaurant,New Orleans,yelp_masked,metadata_only
+j_K8qq5WGM3IjV_hC6JIqw,9YUF-qE5c7ZlpzzRHvL5bw,1,Home Services,Ronny Snow's Pool Patrol,Tampa,yelp_masked,metadata_only
+ODcLBydc-eDgsA4GDOXI6Q,CEs775F1PZ3DVxeyU9OtGA,1,Home Services,Empire Today,Berwyn,yelp_masked,metadata_only
+4Pk295jW5RiHkfG9Mmx8PQ,VwADinB-DonoikE35VtkCA,4,Restaurants,Zemam's Too,Tucson,yelp_masked,metadata_only
+deUcWpbW2HzPiRigefaaVg,Y1O7pY_-mi6XJ-bOxY8aWQ,4,Shopping,Appliance Discounters,Maplewood,yelp_masked,metadata_only
+GFqlBQaHHmNyJaeeYS0MUw,zKrfv-y-lLq_GlvfXQaACQ,3,Restaurants,White Castle,Fairview Hts.,yelp_masked,metadata_only
+T1tAmiag98m2zkVuMo_KwQ,HRdeb1f2JYk13-VkXKeeww,5,Shopping,Yadain Cultural Solutions,Philadelphia,yelp_masked,metadata_only
+-r2-Ix_TvzvcDOuSTqMtGQ,n5WLHgbSdtyTXcwkrzaj9A,4,Shopping,Paradise Grille,Saint Pete Beach,yelp_masked,metadata_only
+_oy3ag6uCs41WZA74AVoaQ,iwmW2mgcn2YdirXUHCsgXQ,5,Restaurants,Bourbon House,New Orleans,yelp_masked,metadata_only
+wuXhlcJP7JIYqfNpPVXehg,mgXBizetYGDNIhGJBXcnhQ,1,Home Services,Marathon Property & Services,Indianapolis,yelp_masked,metadata_only
+_lW429A59tLl4e2U557x9g,PL7s5jbBK8_uuy7AdyccHA,3,Shopping,Plato's Closet,Deptford,yelp_masked,metadata_only
+4nTt6t5zeElOFCEXsmJeng,fG5iT-xaU8U63jg3Psm9VQ,5,Home Services,Sage Home Inspections,Saint Louis,yelp_masked,metadata_only
+pbUQl2DYgkdExHeMUab1yQ,5aylC28sgOxLa1OLF0BIRg,2,Restaurants,Johnny's Ristorante Italiano,Reno,yelp_masked,metadata_only
+hkvL0rMXU6YXtg08lGwmYg,WBHgKjHygl6ZhRZaNH9UvA,5,Shopping,The Cook & His Books,Doylestown,yelp_masked,metadata_only
+yb5coZxxqLeq3Aweu3ORdA,DT_ZjeS2ZvBuzZvt9h48fg,4,Restaurants,Wonton King,Saint Louis,yelp_masked,metadata_only
+mEGdxlp4knxr8fSFxrt6Mw,JM_U8wY0ijkuqt7jmIE-bA,5,Shopping,Integrity Treatment Solutions,Tucson,yelp_masked,metadata_only
+y8HmAi_X7KPTda-L4UMwRA,_Go8vDRuwqa2d8uIDsLnog,5,Shopping,Liberty Cannabis,Philadelphia,yelp_masked,metadata_only
+Fgb3HIwWlaR861aXbmHkeA,ZekA7gH2kq_KW6a-G11x8A,5,Home Services,Howie's Sun City Center Plumbing Services,Sun City Center,yelp_masked,metadata_only
+XTsuJJ4v6b_SN5bF3hhcvQ,GHbq2lZcy0uuiZLAleeS3A,5,Shopping,FreshDirect,Philadelphia,yelp_masked,metadata_only
+8ktLyldH9JwNpD70-Ho2Tg,ksFVaF5TatgsVGXk7Yyw9A,3,Restaurants,Pho 777 Vietnamese Noodle Restaurant,Reno,yelp_masked,metadata_only
+W04RUuzT-dPp7adcLXY--w,3w7NRntdQ9h0KwDsksIt5Q,3,Restaurants,McDonald's,Tucson,yelp_masked,metadata_only
+9z5mBRVBUUfvELm1ugKqGg,rINpXiuagN1EV6QjDMQPVQ,1,Home Services,Avilla Preserve,Tucson,yelp_masked,metadata_only
+b28vThFvEVEgPw7v9YUd3g,4fXgZzlr2ZRR_iddiM5yRQ,4,Shopping,Trolley House Emporium,Quakertown,yelp_masked,metadata_only
+6s-g2vFu12OemhiK3FJuOQ,rhB67245LKIRxeERHmocIQ,3,Restaurants,Roadhouse Grille,Skippack,yelp_masked,metadata_only
+KXDiP5LvmOIAH2M7rQyquw,Fomz7ROgl8qHLElkticMog,5,Restaurants,Embassy Suites by Hilton Nashville South Cool Springs,Franklin,yelp_masked,metadata_only
+f4mbT-nxg2AJhqxB6XgnlA,zC_2cSAkMKkSAykOk72LcA,5,Restaurants,Alésia Restaurant,Saint Petersburg,yelp_masked,metadata_only
+w5Svse8bGgRMx3puyoSJyg,HV4PGgfnn0FAJcvUgXoSfA,5,Shopping,The Nature Shop,Tampa,yelp_masked,metadata_only
+vXJ7qdNJY4Rjv0zcKkdKYg,29XaptDXAsBqbeYabooCQQ,4,Shopping,Shoe Factory,Philadelphia,yelp_masked,metadata_only
+vALpp2IgoeeyiRoH1qRMuQ,WYPr5438aP9axb-FDHyqEg,4,Shopping,Ebony Beauty Supply,Tampa,yelp_masked,metadata_only
+khYx7FUZPQ061E-x5S7q3w,ADalAxPlNmVEsvvoYmuESA,3,Restaurants,Jax Kitchen,Tucson,yelp_masked,metadata_only
+Gx5j0_QWUGMXl7aabWNYNA,NUVPGowRmfN1NkecJB6R2Q,1,Restaurants,Doan's Vietnamese Restaurant,Edmonton,yelp_masked,metadata_only
+iVkMWDTOJyvNv2-DkSDBPw,089BaC0_Z_iCnhYSa771MQ,5,Shopping,Posner's Art Store,Tucson,yelp_masked,metadata_only
+-0t4y8yxk_fGwsaickfQvQ,JNc5y17gG-e208GIrDIUlA,5,Home Services,"Mike Richardson, Realtors",Santa Barbara,yelp_masked,metadata_only
+c2fTfmKEdFDp82GIQqPYKA,juL8ovMlnjkXNACxZ8HLAQ,1,Shopping,Sam Levitz Furniture,Tucson,yelp_masked,metadata_only
+w9CAT79Nj1ofsHKZz9BEfw,1Vo4BLw75ntATAJHYsxO3g,2,Restaurants,Whiskey Joe's Bar & Grill - Tampa,Tampa,yelp_masked,metadata_only
+ObGL8vfqyIC0WMzwSHjZZg,Ye5ed_h1s3HYNcYg0PBJdQ,1,Home Services,Harbor Freight,Gretna,yelp_masked,metadata_only
+mpT2OidNkhPTvRcKHoaVeQ,mc9HDcUz4WxcWauiViLV-Q,5,Restaurants,Sahm's Tavern,Indianapolis,yelp_masked,metadata_only
+OpzVkLHkqilwXCmQeY5R_A,Z_VrtVAHVz2u2BT_OgT8bg,5,Home Services,Inmam Air,St Louis,yelp_masked,metadata_only
+xfyVcXgOYQV-RWIvnHQLPQ,a1BiUZfMVvOyLQ36T7JbZQ,5,Shopping,Nevada Tough Doors,Sparks,yelp_masked,metadata_only
+gWRrE0P0ROsU1ly8ubsYrA,nA5vE53q__84Jb0B_rnYxg,5,Shopping,Warfleigh Barber Shop,Indianapolis,yelp_masked,metadata_only
+v4VVEXQbNLYDyR5l5N6CJA,oe8gfIXFgwbzij35f-QfsQ,5,Home Services,Envirotech Heating and Cooling,Philadelphia,yelp_masked,metadata_only
+lkICKTKPmkRqMJJf8znq5A,S0A4VNm1RlajGpmJ1kKoQw,5,Home Services,Neighborhood Garage Door Services,Indianapolis,yelp_masked,metadata_only
+NuNRFAM09Tjr1Xqf04x53Q,9OG5YkX1g2GReZM0AskizA,1,Restaurants,Romano's Macaroni Grill,Reno,yelp_masked,metadata_only
+3W-lOOaIVQZONZP83kab6g,0F9JFISZW9ErjOrqK-mnIw,4,Shopping,Pied Piper Creamery,Nashville,yelp_masked,metadata_only
+8lRvUcN-NFPEyuzpWqm39A,mU-Hac9udz0s7pAIQ1L5BA,4,Restaurants,Anatolia Turkish Restaurant,Nashville,yelp_masked,metadata_only
+Q9kqLjcSdRsYeVrVcXxfIw,uJEUrK-OppE0xS9BjeRmZQ,5,Shopping,Raley's,Reno,yelp_masked,metadata_only
+2zUfJsjfosGieOU4ON8Jrw,Gv6O9kAwQQuMHuJok9BeoA,1,Shopping,FedEx Office Print & Ship Center,Tampa,yelp_masked,metadata_only
+8LXx-_qO1xrM_lStl1Q8xA,sOB_hMZmwh30JiwiwfpXpA,1,Home Services,Clark Pest Control,Sparks,yelp_masked,metadata_only
+ibRrf8Kv4Oo-pUsAH9wtjw,UgbyXGJsXIsaeaH8wm-a3Q,5,Home Services,Homewood Suites by Hilton Indianapolis-Keystone Crossing,Indianapolis,yelp_masked,metadata_only
+VYDbgZbibo6Zxp5qgE3kbg,aDEnWStFXh-pIdYfRxUHkg,5,Home Services,Morgan Exteriors,Lutz,yelp_masked,metadata_only
+swF_o9MtCT1MPZvWFgRzYg,iJgCaGhMXcHBSqLfjI0Mhw,4,Restaurants,Ali Baba Mediterranean Cuisine,Maple Shade,yelp_masked,metadata_only
+UYtSH3GP7-cWi4P_hpZvHw,-4x3pVUUsfWmKEilWKsOZQ,1,Restaurants,Dickey's Barbecue Pit,New Orleans,yelp_masked,metadata_only
+i8zM72KrM_2A9gsbbOvUXA,JsOAmdsB-bDEsG8v1Y9XYQ,4,Shopping,Target,Fishers,yelp_masked,metadata_only
+8YJ9YKVDohgfVY46ljjaig,0a9Miij7BFmKm83Iqni5sA,4,Restaurants,Capital Tacos,Wesley Chapel,yelp_masked,metadata_only
+BZqUwjtdhO8PHpiuTnPbPA,hRoAl3MoV3_D9W9Vi7x3ZA,3,Restaurants,Josephine,Nashville,yelp_masked,metadata_only
+tC4MUuP75qTFO3grLMcZDg,e_PR4PbBjU0TEeAbrM7RTA,5,Shopping,Michaels,Marlton,yelp_masked,metadata_only
+xqxBoHemkKYFamB_mJEMXA,2zscMai3s2qePfovwetPcg,5,Restaurants,MOD Pizza,Kirkwood,yelp_masked,metadata_only
+_3KlIcmZj0ufx0SnSSLK9A,gV-Dd5bQHd1ZUtYhsgiBmA,2,Shopping,Old Navy,Ladue,yelp_masked,metadata_only
+KY-2W2yxYWqBHHgPJMyhGg,xDEee0p41GueCDN0EAp-YA,1,Shopping,Phone Repair Philly - Center City,Philadelphia,yelp_masked,metadata_only
+cbxayz8U2BjcMTtrDHMyjw,F3f_EEY7gdivYvtDc__Hsw,5,Home Services,Cook's Heating and Cooling,Philadelphia,yelp_masked,metadata_only
+9McsX0mH2Mpln0gSgEhAOQ,OGd2l-ngsBy0409KbRETVw,1,Shopping,Sam's Club,Franklin,yelp_masked,metadata_only
+CnK9r0bXFM5gx8nQDBpkuw,1s8-cGRPosFmcDaP5Bm3gg,1,Home Services,Bellhop Moving,Indianapolis,yelp_masked,metadata_only
+Pj-AH5p87QoRylh-RGWioQ,i_kM6kP4u4Wxr3o3_9XN_A,5,Restaurants,Samurai Blue,Tampa,yelp_masked,metadata_only
+fBOp590GgwpKjvZdtgv4ug,AvZrvROwt5gRCLUlza4eLw,2,Home Services,Appfolio Property Manager,Goleta,yelp_masked,metadata_only
+Wy3Abcu_jWj5DJmmtjICNw,HKPoU2uUrHqo3_9pgEb4XQ,1,Restaurants,Salty Rim Grill,St. Pete Beach,yelp_masked,metadata_only
+tvaJ_Z72YAIW8AwFCqnM-A,RnURR_OfKGejCsEshpS0ww,5,Restaurants,Hula Bay Club,Tampa,yelp_masked,metadata_only
+3TyWJN42931s-cywjGTHXg,ciFxupz2xemypqY5D350Hg,1,Shopping,Family Leisure - Indianapolis,Indianapolis,yelp_masked,metadata_only
+r4LLypNqzcSN1Kx-MtpiDw,GHyDxIg0pTVsVY_soTxiow,1,Restaurants,Sage Diner,Boothwyn,yelp_masked,metadata_only
+_SH5XEr7NPlCh_UYJa63Jg,UpH2jlWSUoaTVgLzywEa7Q,1,Shopping,Best Buy Plymouth Meeting,Plymouth Meeting,yelp_masked,metadata_only
+LhKkJMVREvFfr-qeRKssbw,LVRRjPZZ2pRrOUbBN1rRCA,3,Restaurants,Noodle & Pie,New Orleans,yelp_masked,metadata_only
+YcSDGPRj-cmmadlaJLTyqw,fa28gO08tR9q7roKbSbgaw,4,Shopping,Cooter's Place - Nashville,Nashville,yelp_masked,metadata_only
+XKuclGTBeS38q0Sk49Uylg,YWXuoiduyZywa3tzrbZRYw,5,Shopping,Classic Frame & Mat,Gretna,yelp_masked,metadata_only
+0GOjaGk8SYjmEvIqZUncbw,rwNTs1Fw94lrHtkr5OFrkA,5,Home Services,AmSteam,Edmonton,yelp_masked,metadata_only
+Su81H48sVjCKXUCAtjIf5A,tWjQDKvTjupER5aF3j9hPQ,3,Restaurants,Jimmy John's,New Orleans,yelp_masked,metadata_only
+6uhoM2hll7gyW3zzi9Jr_Q,J7asMu-I0vTv_y6piDh1QA,5,Shopping,Dunseath Key,Reno,yelp_masked,metadata_only
+U2ElGPyyKcNwUZSUynfWeg,-W_xAFTRKKOg5PvulS0G8A,5,Home Services,Nashville Home Inspection,Nashville,yelp_masked,metadata_only
+TFWtU4CQU8l84Uj88DRcKw,dVxuoIFcSEzzKoUq2GBbHw,5,Shopping,Charlie Parker Pottery,St. Petersburg,yelp_masked,metadata_only
+kE5uZ3r8O7bAiYbzEkaCcQ,B-yQQlManpAN5iYiwUBd-Q,3,Shopping,Mattress Direct,Saint Louis,yelp_masked,metadata_only
+I9cpTP0WgaCRRSpP2FnuuA,aAdGIK9ewmiWtGzIcrQgNA,5,Restaurants,Gran Agave,Riverview,yelp_masked,metadata_only
+IKjEx_wx-yx1MG9cIdWhfQ,myksqxf1k8Z_3KA_7vzn3Q,1,Home Services,Apollo Assembly,Tampa,yelp_masked,metadata_only
+k2GWqGBDfJtocsDtFCS7wQ,lqZh59r3bPxTQCOC8FbcDQ,1,Home Services,Varela Westshore Apartments,Tampa,yelp_masked,metadata_only
+5DYNK1PoAjc05Zf5Z0iCFA,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+gTCDt3sk-1C3yMQqAmyyxw,Duf-k9b1xpuK33BGCLWQ6w,5,Restaurants,Quetzally,Philadelphia,yelp_masked,metadata_only
+wDdh7cLIFK08KtJhj5q9uA,lNhJ4U4utRovOpvpQreODQ,4,Shopping,The Home Depot,Frazer,yelp_masked,metadata_only
+r9mI0sU66-GUsYZI3P3tqw,53LiIYSyOiq_qWXHjkE8BQ,5,Home Services,Bearded Lady Painting,Philadelphia,yelp_masked,metadata_only
+77jNf1PsdDDxioV_aYgiCQ,YjaWGrzBWInxTjRynMZsoA,4,Home Services,Tidy Casa,Tucson,yelp_masked,metadata_only
+taWsmN6f5kyOI1lKGbF10Q,NEoWYFyYbAoH352NbHrq7w,1,Home Services,Best Choice Roofing,Hendersonville,yelp_masked,metadata_only
+z1f_u02QZ18wR30fl9dkyg,ReOFAV7pMsfPjQEx-Fw-jA,1,Shopping,Thompson Cigar Outlet,Tampa,yelp_masked,metadata_only
+baZtFH2Jp-W4XnTSzKamEw,YZ7Nl-OgCz8lSj0qIp5SJQ,1,Shopping,Sweetwater Kayaks,St Petersburg,yelp_masked,metadata_only
+pY40eX-DBeNw105xeBRJ4Q,s7_Vm9QVBqT7n0ffWG6jPA,4,Restaurants,Thai L' Elephant,Phoenixville,yelp_masked,metadata_only
+2DAKucXo7PcXnW0VE9bGSQ,1s8-cGRPosFmcDaP5Bm3gg,4,Home Services,Bellhop Moving,Indianapolis,yelp_masked,metadata_only
+4o_4ob_zk-yVj6w-AsW4hQ,sEbSN7AC2RSZBMtAWJXqIQ,1,Home Services,Filan & Conner Plumbing HVAC,West Berlin,yelp_masked,metadata_only
+weB8wGdi1A1SXh8CMCXDTw,j2so5qNbEWQtjNPqgE7bvw,5,Restaurants,Via Cibo,Sherwood Park,yelp_masked,metadata_only
+F1J7B_Vde66s1SxeCrVlqQ,NqMRyM39K87frumPIJDekg,1,Home Services,Sensible Home Warranty,Sparks,yelp_masked,metadata_only
+g0edbijm00k9cdGRoEHa6Q,TE64IAxANkdUu9OkRoq0JQ,4,Shopping,Marshalls,Reno,yelp_masked,metadata_only
+iUhVPCZCgTaXZ2x5iYlkRQ,hUmHwBQtGg0iH-PZakQJDw,5,Restaurants,Wm Mulherin's Sons,Philadelphia,yelp_masked,metadata_only
+VFqNVrzzaxZKMPck3KmNBg,i2UHT7yW8ZUuCAPmicaEpg,5,Shopping,Microsoft Store,Saint Louis,yelp_masked,metadata_only
+7Lie3aT1_my6O3DpEExP-A,1CgDi7lD68FCz8xJ5Nv5kA,2,Home Services,Views of Brentwood,Brentwood,yelp_masked,metadata_only
+3SvgGT3bISw-JuY3a3d9Rw,QaFbv7aLQBcfT4xMF1_WnQ,5,Restaurants,Rockfire Grill,Goleta,yelp_masked,metadata_only
+vBJ6YRLkZKzd1G9WQ56csg,iAP8eZ847uCHLS-r81jUFg,2,Restaurants,Chipotle Mexican Grill,Meridian,yelp_masked,metadata_only
+6s-g2vFu12OemhiK3FJuOQ,odqgXlLcuedUMyD8Aetwfg,3,Restaurants,California Pizza Kitchen - Cherry Hill,Cherry Hill,yelp_masked,metadata_only
+jLCIM-rcJhxb-ut-Cuwa8Q,ZfdRXySgxhP4bu0gd26QuA,5,Home Services,Closets by Design - Tampa,Pinellas Park,yelp_masked,metadata_only
+uYavT1pzUTCQclDWWNO3kg,VOcGcN0bvGU_nzxbJgR5jQ,5,Restaurants,Bettina,Santa Barbara,yelp_masked,metadata_only
+dExlSu5ILUpk50l8AFjFFQ,I6DCYks9lqZeoZiVzW7PmA,5,Shopping,Its Sold Here,Willow Grove,yelp_masked,metadata_only
+PmE9gizmEiXsI_u2x_59oA,aS3pKJrvJyQ6-MJ-wcFDXA,5,Home Services,Ira Hansen and Sons Plumbing,Sparks,yelp_masked,metadata_only
+-vSqphgDDPpgXYLUXg_SGQ,6jiH4h-LoafGkZFgTFBedA,5,Home Services,The Home Depot,Clearwater,yelp_masked,metadata_only
+a4jGzntZ_xrqRhkalcXVUw,l2yzlBsm0IQVuvPQaM5hJw,1,Home Services,Ralph Hays Roofing,Tucson,yelp_masked,metadata_only
+aPe_ky1MU7jkzGV2dGVFPA,UfNta35H6m-z2xN9XFI77g,5,Restaurants,House of Thai Cuisine,Philadelphia,yelp_masked,metadata_only
+J9KeownjDotRu5xeOgEiNA,UQZ4p6xb_7gY7UXHmBzceg,5,Restaurants,Tom's Dim Sum,Philadelphia,yelp_masked,metadata_only
+cg5ohEA3P-y7jfmauHIJuQ,tvGlen-jTl9alu0sU3bqgg,5,Restaurants,OHot Cajun Seafood,Abington,yelp_masked,metadata_only
+k2xyAjuEacwVM3LUJT44Uw,3yQCkHel9UnWBVHUkGyfzA,5,Home Services,Bayshore House Inspections,Tampa,yelp_masked,metadata_only
+K4_c-WskfWnt1F5nlJbROw,ubJHvpNHyLIhkGdthGOjpg,5,Home Services,Sinclair Moving & Storage,West Berlin,yelp_masked,metadata_only
+cUpRL7rZMKKa9uUCrg1nuQ,IrUf__HXSBmcq23jffu6Zw,1,Home Services,Invitation Homes - Tampa Clearwater,Clearwater,yelp_masked,metadata_only
+Ge_m9gXHemkxfPE2-WpgBA,fJx_AKJcUzPsUPQKYKrvJA,1,Home Services,Realty Boulevard,Reno,yelp_masked,metadata_only
+O5sp2rWrV5qeEl51vE7o3A,aJX0yC1NasUpOMa9CkSekg,1,Home Services,Bekins,Indianapolis,yelp_masked,metadata_only
+lacCf3DmGalsVIwkQO_OUA,ZiQiMlvgk19GrEEkN9kyRA,5,Shopping,The Blind Tiger Cafe - Ybor City,Tampa,yelp_masked,metadata_only
+i_5e-ADKx6kQEQr90UQ3UA,yzpjPNo6AT5DrmruWwOyuA,1,Shopping,Blue Garter Bridal & Tux,Sparks,yelp_masked,metadata_only
+13-VPFaVZPjRlHHwwozD_g,DkH8wLb_aIKz6oICawbFhw,1,Shopping,Visionworks,Tampa,yelp_masked,metadata_only
+FZnU-_b7y6ncJ10no7RZCA,Blzo6O-pardke_DWPPh6Lw,5,Shopping,William Furs,Reno,yelp_masked,metadata_only
+2T8cxl3Y_JhCE8o80BSp0A,zanpGF109_i59Xhh_fQJUQ,5,Shopping,The Tile Shop,Indianapolis,yelp_masked,metadata_only
+GnnAEm0XRcZZi4SZ91RXdA,6o2p5YMA3V0Dvm713mi2iw,4,Restaurants,Papa's Pizza,Sewell,yelp_masked,metadata_only
+6lt3UblBV4rBT1uNQXFyOg,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+eD7eVPeZ4gRl5G_fboxeVg,tNAdGAsMmsd1P4EeI7nkxQ,1,Home Services,Roto-Rooter Plumbing & Water Cleanup,Tampa,yelp_masked,metadata_only
+LhKkJMVREvFfr-qeRKssbw,TzkVUJab9Sh0CqDk2sCF-w,5,Restaurants,Bayona,New Orleans,yelp_masked,metadata_only
+Rxu7DxPhtJX1KHQLArw9YA,XrJ8vS0YnR3-PEUanL9oZQ,5,Home Services,Packhorse Moving,North Wales,yelp_masked,metadata_only
+BshT62u9y0k8ArVYOIyVeg,I-ZP33tPCz5s_abPWdp_mg,5,Home Services,Tom Shell Plumbing,Port Richey,yelp_masked,metadata_only
+XcXtZ8Y_4d982BK3CvL8xA,GX4eLybIPgyXffcxFufLKg,1,Shopping,Anne's Boutique,Newtown,yelp_masked,metadata_only
+QnSytT6O26kb64DrYNpC_g,rNyK_mOrxLeSktJzD7HkZQ,1,Shopping,Benari Jewelers,Newtown Square,yelp_masked,metadata_only
+oq76AIojFaIwMcpUCgzoKA,rO4u7fVvKi4s6c6pgtAs3g,1,Home Services,Evolve IP,Wayne,yelp_masked,metadata_only
+Ny7Szy9FZ_lXkutk1O0XMA,38MhMmHQ3-5hZ2FW3uS1LQ,5,Home Services,Loan Phan - OnQFinancial,Santa Barbara,yelp_masked,metadata_only
+AL7zEuwSS1mZS4tTfoOqJg,m2zJ80j6YGtEM0699KEvPQ,5,Shopping,Continental Jewelers,Wilmington,yelp_masked,metadata_only
+etaccLI3E55_mn3LQlis-A,QMLC0vHvioht4SqbAhoIbg,5,Restaurants,Smokin' J's BBQ,Gulfport,yelp_masked,metadata_only
+GVtX02uGPXPV4H-X5gyFkg,2FT1YF5MUFpP3PkSJTkhmw,5,Home Services,ACS Home Services,Tampa,yelp_masked,metadata_only
+fqfjoi4yw8QyBfoKhZp6zw,XcHo8geqbVYK0-y9k9wRtg,5,Home Services,Easy Mail,Sparks,yelp_masked,metadata_only
+Q0RbrYR2WK9rWzKrQWYmVg,_qvpjnhtIg7ClP_yiN6BpA,3,Restaurants,Mark Anthony Paisano's Pizza & Catering,Havertown,yelp_masked,metadata_only
+iHI_qXQ3CVHExqqQenwoxw,oe28dOb7tmxLD8voVXZ-jQ,5,Shopping,Guitar Center,Clearwater,yelp_masked,metadata_only
+lCi4hqLGIIIZH_tBS67RrA,jbCREMAQ9QyZ2SdbuJrkPQ,5,Home Services,3rd Street Flats,Reno,yelp_masked,metadata_only
+R5G2gBkO0gcoP8ttEXzdJA,I3jtLXX0p7RjVFDLTTDCyg,5,Home Services,Santa Barbara Home Inspector,Santa Barbara,yelp_masked,metadata_only
+12BtX656T6H6Ipaj-J9K5A,M1GH2As6vZ2lKDpqw13lNQ,3,Shopping,Circle Thrift,Philadelphia,yelp_masked,metadata_only
+TToOgyNOa9qzaUlHtGMf5g,Dv1SSVUWj1qmvAaSuRiCdg,4,Restaurants,Hamburger Mary's,Clearwater,yelp_masked,metadata_only
+qFnLaNI6_RAqU6JEdJzp1A,T0FXx6p-ZemjHHsYtGh2qA,4,Restaurants,The Hearth,New Hope,yelp_masked,metadata_only
+ikwjbTqDI0EvNRLkC_As6g,M5a9G4jkUCPoUbthTySOpQ,1,Restaurants,Jersey Diner,Cinnaminson,yelp_masked,metadata_only
+27HiIwKSKHroHDm5iQWwwA,Q-hU6x9NtX4wSc2Dl_rOWA,5,Shopping,Levi's Outlet Store - Paoli,Paoli,yelp_masked,metadata_only
+Kh0JdRT0HLrJzq6n2E2RRQ,LkfDZD2zSN70-bzYlJrAkg,1,Home Services,"Total Heating, Air & Fireplaces",Santa Barbara,yelp_masked,metadata_only
+rUtwr-5PiIMehGoZ32ZG0g,anQuEU1C62Y9O-e7jR27aQ,5,Shopping,H & W Produce,Edmonton,yelp_masked,metadata_only
+NZUT21w0JjIssOdvlSCJIg,5pRhY4nqfunoYWFXgE6wuQ,1,Home Services,Great Basin Termite & Pest Control,Reno,yelp_masked,metadata_only
+_BcWyKQL16ndpBdggh2kNA,Iyml-SRyWR_nY_r76wepRw,4,Shopping,Old City District,Philadelphia,yelp_masked,metadata_only
+gjaPagJDCP4hDF8du7mdHg,-lX4ufgPLYubI8rVxNM31w,4,Restaurants,New Orleans Creole Cookery,New Orleans,yelp_masked,metadata_only
+j9Z1dcoZrwn8Ul9JTnjjug,ooUI-JC2tu0J-vavmOHZYQ,5,Restaurants,VN Pho & Deli,Nashville,yelp_masked,metadata_only
+eJaFhFmqBxhWvsLGfJ9Maw,ntallnatfuOM1d6Tu-6jtA,1,Home Services,Timber Point Apartments,Indianapolis,yelp_masked,metadata_only
+_Fq8tikRS68eWTVzgcWK3Q,c9GeOFUFTTMN5o3oIbZ6jw,1,Shopping,America's Best Contacts & Eyeglasses,St Louis,yelp_masked,metadata_only
+Q2gyqUR2Hmjmp0kYbNmcYw,oFbwMxqaCJfIzAEmwaXD3Q,3,Restaurants,Johnny Sanchez,New Orleans,yelp_masked,metadata_only
+MENBv9LvAr72hBNq3GZm2w,26jYcdFR5oLqKDKpTH0JIQ,5,Restaurants,Drago's Seafood Restaurant,Metairie,yelp_masked,metadata_only
+wS9jfc2DnPKqy_HjfsplnQ,GRSS2xFmaiX6hw7QReoM_g,5,Restaurants,Shawarmageddon,Reno,yelp_masked,metadata_only
+nxNO7_6U2Nu90v0IdnEhIg,hZeUf1snAoUPiswtyciYOQ,3,Shopping,Primark,King of Prussia,yelp_masked,metadata_only
+o5g0qfh05LdqVf3oGf67Ng,fLewLJT8LCJ7xrdzP6zxcw,1,Home Services,Brinker's Energy,Doylestown,yelp_masked,metadata_only
+koODysPUjp9K5eqwut5bRQ,BFyrDNv7UZhL8rpQW594Qg,5,Shopping,LasikPlus,Indianapolis,yelp_masked,metadata_only
+g0iS1O1ufyH6HmPb7fQ-Ig,43MDfrU28FYjfpamNfL9GA,5,Restaurants,Zinburger,Tucson,yelp_masked,metadata_only
+emo_6IoEEBskZpICHVycDg,E52a-tWfAVUigt1ArF711w,4,Shopping,Joseph Fox Bookshop,Philadelphia,yelp_masked,metadata_only
+a01LsCP-IlWKCZ3P1VSy9w,t-glQoLtC57XTatIMzUDVA,5,Shopping,Frame Fixer,Tucson,yelp_masked,metadata_only
+S9vtNMvKK3B8V6dWaiS0Mg,OGd2l-ngsBy0409KbRETVw,5,Shopping,Sam's Club,Franklin,yelp_masked,metadata_only
+Pr367-u6vybE9IHv3sxvvA,Vqcj32-COy58Y_U86Uc_pA,2,Shopping,Target,Boise,yelp_masked,metadata_only
+49MQWKfo9fGq_ME98ApYjw,fhunAoOmLqSPZgZL67GAVg,5,Shopping,VaperTec,Boise,yelp_masked,metadata_only
+ANkWM3s937Y71aFNcTni9w,OqyaD0hEytrcfC_F-ugqMw,4,Restaurants,Noir Restaurant & Bar,Philadelphia,yelp_masked,metadata_only
+142QrknO8OKZqRYz1pdNQA,hpoP7oodMrrlO8ypcKqcFA,5,Home Services,Egret's Landing Apartments,Palm Harbor,yelp_masked,metadata_only
+lDANnSH3tXyjZCBcKXkCvg,AgZd3ravcebEjT970bAixA,5,Home Services,Mountain View Roofing,Boise,yelp_masked,metadata_only
+rHQwXOOwGTa1bb-yzgvqDg,46_2e1hnQ4csLrYnhn6bkw,5,Restaurants,Whetstone Tavern,Philadelphia,yelp_masked,metadata_only
+ynO2E2xuey8iT_q8y-Dy8Q,8K5x0R1bMOJSFEQh2tJWvg,5,Shopping,Smith Bros Drug,Maple Shade,yelp_masked,metadata_only
+yc5_M1QB3BKTjyVsHLQBkg,0IHBQ3G-E3IJFaDSXpLlBQ,3,Restaurants,Pollo Rey Mexican Rotisserie,Boise,yelp_masked,metadata_only
+VcRmsRJ4zcfQkILKQxGQbA,FaY_9x8ZtsuHe5wS2iJM1Q,5,Restaurants,Verti Marte,New Orleans,yelp_masked,metadata_only
+gBCGwqSBwM0VItHocjpzDg,eqLgpNj0DnRpMj63IfGVeA,4,Restaurants,McDonald's,Tucson,yelp_masked,metadata_only
+xb2ngmgnQt0yI3-wyRdddQ,kLW1e26tJgCbQntpklZiDw,1,Shopping,Apple The Fashion Mall at Keystone,Indianapolis,yelp_masked,metadata_only
+nzwRU-9XKAssINnUmkWCpQ,0WW-Yra3kSZlv98499D1lQ,2,Home Services,Horizons at South Meadows by Apartment Management Consultants,Reno,yelp_masked,metadata_only
+07_D9-BfL3fV6Gl5lfFO-A,ZZO_HIYbXMYNCinwvjcAWg,1,Shopping,The Brick,Edmonton,yelp_masked,metadata_only
+EwGpEw0VSbFo6apthwblCw,RiDBVLG7L64Q4FLxEQDP1w,5,Home Services,Brite Glass,Reno,yelp_masked,metadata_only
+_vTlZQAXacwHBu8tWh1csA,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+tAzvtIrylvqVqEnIMEnJKA,x4wFuc6_6M-mPdI_xhboJA,1,Home Services,Expedient Movers,Saint Petersburg,yelp_masked,metadata_only
+cHcQMe0Sg1JxXG6Dg63-AQ,HOP1w9W53B0gnRO7-iBwPA,5,Shopping,SHELLSHOP,Tarpon Springs,yelp_masked,metadata_only
+ml43nuoLUWwxX8bKcuWfpA,4ROchKBwSBww8ftqpGBY2A,5,Shopping,Verizon,Tucson,yelp_masked,metadata_only
+6cES1BcaAK6Dx9Yjb8mE0Q,6FRogdRVl2dZSx9FWUcmXA,5,Home Services,T&T Tree Service,Lambertville,yelp_masked,metadata_only
+YyKVOFhn3wHHFbAcx-HyDQ,bFIyk5wMY2WinvONbeVgeA,5,Restaurants,Big Daddy'z BBQ & Grill,Folsom,yelp_masked,metadata_only
+Fl5BVCI6L7U7NTqXzu6lZQ,irepqUJzl0OmeUpGu2vn7Q,1,Home Services,Lawn Love Lawn Care,New Orleans,yelp_masked,metadata_only
+tSeMJgHssNWPbWBRe-A35A,D2zdlEHEO5aG-gUbIt_qTQ,4,Restaurants,18 Bagels Co.,Tampa,yelp_masked,metadata_only
+YhNx5gTLbMzwbsCwnPeLUg,RuPk-ScXo4ycpdnAkpfoNg,5,Restaurants,Mr Sushi All You Can Eat,Cherry Hill,yelp_masked,metadata_only
+5rS4C7jMV3gWnaVpj5eDVA,Cd6Dfli4JBpHGgh0LVslpQ,1,Restaurants,Mama's House,Indianapolis,yelp_masked,metadata_only
+nc_4-8sVguwlOpHZDHocKQ,CbIn5Vaua0yoYjD4rt4ojQ,1,Shopping,Peaches Skin Care,Santa Barbara,yelp_masked,metadata_only
+qUgWLDqYHSxnHHaLfLBZgQ,coU-DS8VYEgAfkPRznlCTQ,4,Shopping,Trail Dust Town,Tucson,yelp_masked,metadata_only
+gxlvr7mWQaZEljYESDA-0A,hj_HG9mjRU89uUaLVmT9sA,5,Home Services,Thomas Hardwood Floors,Pennsauken,yelp_masked,metadata_only
+WNJzIJpVcHPFlbaOXKUFHw,8yR12PNSMo6FBYx1u5KPlw,5,Restaurants,Bru Burger Bar - Indianapolis,Indianapolis,yelp_masked,metadata_only
+3zVCY0lnHpNQ9Mg03D6GlA,gDg-stv1rn0I_AyELp2zNg,5,Shopping,University of Pennsylvania Bookstore,Philadelphia,yelp_masked,metadata_only
+Zsfyd8Hlg49MftQz69hc0w,hKAh9ngwQ4pLpn8KfP3G_g,2,Restaurants,Wahoo's Fish Taco,Philadelphia,yelp_masked,metadata_only
+CZKFWKU7QzfF5qGGUCI-uQ,V7-YzHrBVY8lLHaG_kS7AQ,2,Restaurants,Tei Too,Webster Groves,yelp_masked,metadata_only
+rCIEB6i1GlUjkCa3BmuLUA,8cdOG1T2aaj8ahEkcA79iQ,5,Shopping,Tampa Vapor,Tampa,yelp_masked,metadata_only
+4xZnMAJayFgE0ZS6uZNS_w,wsketdco1U4IyVjCjpfqRQ,4,Shopping,AT&T Store,Sparks,yelp_masked,metadata_only
+8wQIoFapkegkC5fcVYg_Iw,_5vE7CRfcUPHLIDixqtrMg,4,Shopping,Neshaminy Mall,Bensalem,yelp_masked,metadata_only
+58Euy2bvEkHFineHX66ELQ,uc8Y1EeYTgxxWm67zuWqSA,5,Home Services,Tom Toole Sales Group - RE/MAX Main Line,West Chester,yelp_masked,metadata_only
+bmDoKpRwC48uMftqA3m8eQ,XvFKxQj9lfLIUxRHrAodQA,5,Home Services,Atmalogy,Nashville,yelp_masked,metadata_only
+w7dWeK2SKc4AJH00pgm8qw,lGY7IY8r6Uo8cziwMv78YQ,5,Shopping,Nola Rock Co,New Orleans,yelp_masked,metadata_only
+9TeP8cQCnCFbfQEYFIECgA,G9SAxD8rWD_hp0YARDKK2w,5,Home Services,Sierra Outdoor Services,Sparks,yelp_masked,metadata_only
+EnB_ni3g_EEz3bF5k8WvHg,bYnqxyWli5EtRgccNu4Nkg,1,Shopping,HH Gregg,Woodbury,yelp_masked,metadata_only
+wEN4jfGW1bYc5tfZ6c2hog,bqmoIYvmMYKkVUmxm2Ngfg,5,Home Services,Irish Pride Hardwood Floors,Philadelphia,yelp_masked,metadata_only
+APB7OgxLasHDj4MoRu8XIQ,DSF1rt_4KRO0KQ2zusZtwg,1,Restaurants,Vincents Pizza,Merchantville,yelp_masked,metadata_only
+uwmA0YGX2qYsnlFOn_nfRg,NeAd48Rr2monn9af9vY-KQ,1,Restaurants,La Tapatia Restaurant,Boise,yelp_masked,metadata_only
+nqHmFx837BIlsYNX5LsR4w,zsjaCcjxA4e1H7AqXlxiPQ,5,Restaurants,Vinnie's Place,Media,yelp_masked,metadata_only
+xQ1tKIQZPEuIr33V_YXWyw,lVirNKheM7Ps8eVRt0IyOg,5,Restaurants,2 Fat Dogs,Abington,yelp_masked,metadata_only
+7QeQlwXSph_o9Az7k15T_g,eH5cN21FRAV6eUIU3c4pEQ,1,Home Services,Terraces at Metairie II,Metarie,yelp_masked,metadata_only
+4tfo9vKwPf344-LPJVty8g,in9yiMZ5BmE8zN9eTQdiPg,5,Shopping,Gamestop,Mount Laurel,yelp_masked,metadata_only
+h_sRIv7l4LqDGiB2cNyoyA,jals67o91gcrD4DC81Vk6w,1,Home Services,Idaho Central Credit Union,Boise,yelp_masked,metadata_only
+u6P_N0mWJSFukuMiFH6IDg,eX7o_-s5TmDT-DMfTV4cmw,5,Restaurants,Luckys Steakhouse,Montecito,yelp_masked,metadata_only
+ksqsL6f6wHptf9bBD9qJeg,Z3gKM8swf0Nn0jlby1M_mg,1,Shopping,Zales Jewelers,Brandon,yelp_masked,metadata_only
+PGTvFGpjMDLPtodoeNu7ag,aBgytOtn1wT4BePKwiW-3A,3,Shopping,DSW Designer Shoe Warehouse,Boise,yelp_masked,metadata_only
+xj3u-L1K5Dhq511eA2Z6Gw,ZiQiMlvgk19GrEEkN9kyRA,5,Shopping,The Blind Tiger Cafe - Ybor City,Tampa,yelp_masked,metadata_only
+DiLrKoFhHSzDiAypsz8eBQ,QktYpHYLMm_HEUvcNNE6Fw,1,Home Services,"Republic Services of Tucson, AZ",Tucson,yelp_masked,metadata_only
+54FlcBEOjZvoQtmOayW8Mw,FB6dzTG0GJjBWrsQxOVyaQ,5,Home Services,Indoor Comfort Team,Saint Louis,yelp_masked,metadata_only
+cTtvKnOsZX-6AYOGW4rKQg,iv2-IAR_ej7MnN2DZyU33Q,5,Home Services,Verizon,Philadelphia,yelp_masked,metadata_only
+MmjlvB8OW3aPFwb54u_b3Q,LRGbuufLJqxsDYsY7_Gx6A,1,Restaurants,Wendy's,Tampa,yelp_masked,metadata_only
+7HOodF2Ya_NyWJqiQdeZMQ,iIwnJPJJMVExGDwRE3UhUw,2,Shopping,Williams-Sonoma,Santa Barbara,yelp_masked,metadata_only
+_o5Z9YDSQZIHTQvrGq98lQ,_NwoMRY7GdP5mX7Lpwa-cQ,3,Shopping,Paige's Music,Indianapolis,yelp_masked,metadata_only
+6c9n0yqVNOKQOS4zVXPnbA,TJ8MW2vXFgdUcEv02r1pqg,5,Shopping,Beautiful World Syndicate,Philadelphia,yelp_masked,metadata_only
+5oHyIj5J-fZCfWPF01_8Sw,3Lamah1M-ISKKbmmqufrbQ,5,Home Services,SOCAL City Group,Santa Barbara,yelp_masked,metadata_only
+n0iFO9S6ZvOBh15pLeMwMw,lRbHFOIFuusN2WOR_ypQ_A,4,Restaurants,Ants Pants Café,Philadelphia,yelp_masked,metadata_only
+JntzAH2zhikhnATE4WuRAg,ORVWMFwF5qTWy9Cbahf0Pg,5,Restaurants,Café Adelaide,New Orleans,yelp_masked,metadata_only
+zkgcXdIrtRNhA1MuIw1BgA,Qfzi0SFz0ydCOxhCmAOIIw,3,Shopping,"Fit2Run, The Runner's Superstore",Tampa,yelp_masked,metadata_only
+nuLtZ_LG7EMuCdBmI4yYyQ,dOA3eO_2zqtjPtVvHzEw0w,5,Shopping,Apex Saw Works,Reno,yelp_masked,metadata_only
+1CtHlyOXikcWdcKUMjDMtQ,hyeo7JQr5uLp-St1MibYAA,5,Restaurants,Baja Cafe,Tucson,yelp_masked,metadata_only
+pSJHeaHRpaXxnbUm9EZCbw,aS3pKJrvJyQ6-MJ-wcFDXA,2,Home Services,Ira Hansen and Sons Plumbing,Sparks,yelp_masked,metadata_only
+jGfP37Ayh3WeaVHEBz1gKA,U26IUxAm7Z-HLSurGmVHCQ,1,Shopping,Lucky Brand Jeans,King of Prussia,yelp_masked,metadata_only
+l7mpS1-qU4q8dH4mnv9L7Q,Nvuesvi9UBTBdm6K-UdnWw,5,Shopping,Industrial Chemical of AZ,Tucson,yelp_masked,metadata_only
+fBvGMoG3JxSHBkOgHkzdJg,FFzsMIoi8D6xbxoHhP3lNA,1,Shopping,Rivertown Optical,Kenner,yelp_masked,metadata_only
+Z2ES-bKIcrpDiJve6j9v9w,l3Hr-Odk17Y3Nr-LsQKISA,4,Shopping,Raymour & Flanigan Furniture and Mattress Outlet,Langhorne,yelp_masked,metadata_only
+Za2EaK9q30ysNk0kZpaAng,e1WJ1qcgF2TBkoYzopeTgQ,5,Restaurants,Adolfo's,New Orleans,yelp_masked,metadata_only
+5YXy3YncWnJRCXfZ2ecLHQ,nvDowNzcqPpNkmt1Bc7xiA,1,Home Services,NRG Residential Solutions,Philadelphia,yelp_masked,metadata_only
+Vz9SZCLZiOqR6oRCigMVlQ,q7y38WnlJusimbwFs_MCzg,5,Home Services,Rick's Heating & Air Conditioning,Goleta,yelp_masked,metadata_only
+7Waviv5j8eOdC_UGLoa6_A,Kfsq8HxXpTEcUdV9Ha1JlQ,5,Shopping,Clearwater Cigar Company,Clearwater,yelp_masked,metadata_only
+FOliBPg82jUrAz5nUYzqLw,bpQR5LTSxjC0HYodDIx8WQ,1,Shopping,Darryl Widman's Television City,Santa Barbara,yelp_masked,metadata_only
+qOQc2WjqVQLj9flO35ouSA,KDcHC6Es_jv4tloj0NP6gA,2,Home Services,Family Air,Tucson,yelp_masked,metadata_only
+Xm30fip7k7zgVTdByrbG-A,ZJ96pg4hpVLKgwVDoHhAaQ,5,Shopping,Amy's Flowers,Sparks,yelp_masked,metadata_only
+dh1c6KVsxhqFQuuDSQwFUw,M8YboG9FCmfYkmistnsckw,5,Home Services,Superb Locksmith Service,Philadelphia,yelp_masked,metadata_only
+WOp-3eE6E2RLP5x-tIZt-Q,Umr5hzCsI_H7TDQd0-Utmw,5,Home Services,Frontpoint Home Security,Tucson,yelp_masked,metadata_only
+MMYlce0L_M65xeh8SwV3WA,4OnIsmWkjc7Adl1OmGqQdQ,5,Home Services,Drains R Us  Plumbing and Drain Cleaning,Philadelphia,yelp_masked,metadata_only
+HvZ76OHGhBi1ES8jZIvEtQ,B4L-bwwpsiScISM3_DieBA,3,Restaurants,Buona Ristorante,St Pete Beach,yelp_masked,metadata_only
+2Lza8xx2QQZeMAzanjPndQ,LqhBMAyBaea9ZSRyMPeVXg,5,Shopping,Lash Factor Studio,Tucson,yelp_masked,metadata_only
+AkhonDSMxMgFrx-xjica1A,_TBQz4cVw1WI_LVBrHqjpg,4,Restaurants,Creation Cafe,Indianapolis,yelp_masked,metadata_only
+rB50ofIHBNyikHy0jpidVA,n2fM9wcP6f4_-0zKUlwkPg,2,Shopping,Allure Window Treatments,Philadelphia,yelp_masked,metadata_only
+fIb1mVcexpBbU0H8Khyypg,uzKFNgfS31eTrnA-fclFEw,5,Restaurants,El Nopalito,Haddonfield,yelp_masked,metadata_only
+spiYyMbSW46wtOucORIZ-w,5XXFFeHDa-lb-OcXGDKXpg,5,Restaurants,Bartaco,King of Prussia,yelp_masked,metadata_only
+U665s7G7PVEUksEjBdrJHA,WN8wJ8PiBcfSPVWtZZhZfA,1,Restaurants,Daiva's Grille,Philadelphia,yelp_masked,metadata_only
+d0wNegV3dtek3wtuZ1N4zw,ZhMB6H4B9nHVFwSbCbSfMA,5,Home Services,Music City Cats,Nashville,yelp_masked,metadata_only
+L-3-X7feJvf0RD7yGwCeBA,UaOvTBaVfBAGeejW_7tzmw,1,Shopping,Honeycomb Hideout Smoke Shop,Reno,yelp_masked,metadata_only
+IHhiv0jHhk781s8N7EDutA,IXckJ0oOCnjAvYiiSAE9hQ,5,Home Services,Tucson Glass & Mirror,Tucson,yelp_masked,metadata_only
+WZ2LbivEAJFMtAjPvLcyJw,d4pz3Y_VoougYFxVcwvu7g,1,Restaurants,Outback Steakhouse,Hazelwood,yelp_masked,metadata_only
+dqb7A8malA-e_mb4nfWtpw,qolUn88MRJBZ2QHOSJFRYA,5,Home Services,ABC Lock & Key,Nashville,yelp_masked,metadata_only
+m_DdJDHBSgJGdZ8-dkF8Sg,BbnL_wJLB-EHvFx0dXuAjg,1,Restaurants,Olde Nola Cookery,New Orleans,yelp_masked,metadata_only
+-Ar5MgXTZD-r7K2-Ybaz5w,MqIfFhUKUjXl2Vi9VssK2Q,1,Home Services,Novus Westshore,Tampa,yelp_masked,metadata_only
+ajkmviCSjG43jaeHtO73Cw,6lAa0jSdWvGz4Xdo8T6XKA,5,Home Services,Mission Heating & Cooling,Tucson,yelp_masked,metadata_only
+m9b-nP0RcxURnbjD9zMk1A,ReOFAV7pMsfPjQEx-Fw-jA,1,Shopping,Thompson Cigar Outlet,Tampa,yelp_masked,metadata_only
+5kMlLxaSQ_V0M8TbKqwfVA,fnd4SoNNXP1guA5iKRJ0uw,1,Shopping,Solana Outdoor Living,Marana,yelp_masked,metadata_only
+NE4w4E1mgC5x64QZVvD53g,8mcZRZTBKp6T0OdGyo1jmA,4,Shopping,Bianca Amor's Liquidation Supercentre,Edmonton,yelp_masked,metadata_only
+L9vn5VegOCxN41cduU3POg,RSythXbU7phD6_Z84QEP1Q,4,Shopping,The Florist at Moana Nursery,Reno,yelp_masked,metadata_only
+fYB4nPD2Y0uXXpVo20ZrNg,NUXuQxDVIj2Amyjli5bBNg,4,Shopping,CVS Pharmacy,Philadelphia,yelp_masked,metadata_only
+Yuft4sEETegTzdgowsNmPg,CdRaRQzf1xsaH9lcjslWvg,5,Shopping,Star Clipper,Saint Louis,yelp_masked,metadata_only
+loYvUcSTzhZj3SOzxJuhGA,RuuGJoMm2Y3wbLbPPHTvqw,4,Restaurants,Phily Diner & Sports Bar,Runnemede,yelp_masked,metadata_only
+vTprcHGBn9asRfI349M1Fg,oGKmpLv-2uDbRJ_3SRVwqg,4,Restaurants,Firehouse Subs,Tuscon,yelp_masked,metadata_only
+asSi5u7m5Alde5Kd1Gx8og,YPTYOQO8Lg9BtHsRwYBY7g,5,Restaurants,Mai Lee,Saint Louis,yelp_masked,metadata_only
+BG0AFtCFKaB7XmF53VqYcw,wehr7sFnwFwNRFlMGTyPlA,1,Shopping,Craycroft Cycles,Tucson,yelp_masked,metadata_only
+2G4rgBCduGOd42CxHPU-Dg,2Y0L3Hf6U-76jGvviKy5pA,2,Restaurants,El Taco Grande,Carpinteria,yelp_masked,metadata_only
+FDfqlnMa1HqP--ZmeUNf7w,YCqc4n0-S0k5myHs2s7Aew,4,Restaurants,Holy Hog Barbecue,Tampa,yelp_masked,metadata_only
+bw8O1c9G79vGk87ajfqj-A,pm1bStJuol5XmxE_atZhCQ,3,Restaurants,Nom Nom Ramen,Philadelphia,yelp_masked,metadata_only
+UxSOw-HCJqGlz58DC1Db5A,ljxNT9p0y7YMPx0fcNBGig,5,Restaurants,Tony's Restaurant & 3rd Street Cafe,Alton,yelp_masked,metadata_only
+yzAZiTiQ_8hGl87OI_aFRw,lPFrZn_U4_QD2Jb-Uu4hwg,5,Shopping,Sur La Table,Marlton,yelp_masked,metadata_only
+69z4pyfJ9aa8zHTsOAwM-w,q0Q-ohZp8iV9OY-gkNPPwg,1,Restaurants,Allegria Italiana,Brandon,yelp_masked,metadata_only
+eAzEj3Qq6yvkbeTl4pGxcw,o7YE1WaFeQg_piECb9cgjQ,4,Restaurants,Ratchada Thai & Laos Cuisine,Philadelphia,yelp_masked,metadata_only
+rWQaJXlszSGjbpeOhc6MpA,8u2ADHwx1YDJdYS-g1ZrUg,5,Shopping,AT&T Store,Largo,yelp_masked,metadata_only
+XK6E0wRPILghAG2fQaSJEA,bMmC-2UzlcvkONENOvX05g,5,Shopping,Bookmans Entertainment Exchange,Tucson,yelp_masked,metadata_only
+c11NnfZEkPQg9khQWjtKWg,XHbaHX2uBGIn3uw37jl7Og,4,Restaurants,Hodak's,Saint Louis,yelp_masked,metadata_only
+JPSbHuNTQTEQsEOBSpH-GA,pXxDtT0Id4Y7HauvbpbGFw,5,Home Services,Denny's Plumbing,Clearwater,yelp_masked,metadata_only
+LD_KXTfX-bvV2hvK_Ihm9w,xG9oeXDZldT5_CZLLzABsw,5,Shopping,Sparks Florist,Sparks,yelp_masked,metadata_only
+tPtwPv-WkO2aE2sf2AiXuQ,_12864iQDcnAs317NlF0hQ,1,Restaurants,Studio Movie Grill,Tampa,yelp_masked,metadata_only
+A-92EFphRsyFz7yaU4d4rg,wQmfIOPFyyLdWVolPwSiqA,1,Home Services,Cox Store,Santa Barbara,yelp_masked,metadata_only
+MennncDf-L13DTz2GVKxUA,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+1yiqfwz04xTmbkBkWH8vcg,ktpBy4vHtMHwyfmghs1juA,5,Shopping,Ace Hardware,Tucson,yelp_masked,metadata_only
+8uYQIFsoJlvF-xwrDRUUoQ,Bco-5bivoEKnqVDjlDnoTQ,4,Home Services,Carmel Center Apartments,Carmel,yelp_masked,metadata_only
+StVGjWXk72U53vicyL9mSw,-kwg82fEDITHZjskRM5YAA,5,Home Services,Scotto's Plumbing,Clearwater,yelp_masked,metadata_only
+qNlXSoJwuE1qA8xooOXn7Q,7Kvwe7g9Xlqrjd6vIRkOCA,1,Shopping,America's Best Contacts & Eyeglasses,Marrero,yelp_masked,metadata_only
+7HowGU8oEguiQrpsDWpNAw,pqcqmCEzWOB6WSRg6bZskg,5,Shopping,About You Mastectomy Boutique,Tampa,yelp_masked,metadata_only
+2FmJkyyliHr7U2jcMI8XoA,iNvTqdn0eadcfTUaTlZqWw,4,Home Services,Cortland Bayport,Tampa,yelp_masked,metadata_only
+iCskKaDt2Di7N7U0S9wI7w,MFy3OwuMFdUhr29IIy_TdA,3,Shopping,Cabela's,Newark,yelp_masked,metadata_only
+IjmeX7t2h5gFAvyesW-0jg,YlaS_HO1KG7dHKqaBgeFoA,5,Restaurants,S & M Seafood,Philadelphia,yelp_masked,metadata_only
+cHM9MFz0FsbifbakZ7rm0Q,zxWeLWsv6Ebrkb-MDMbD-g,5,Home Services,Rabinovich Sokolov Law Group,Philadelphia,yelp_masked,metadata_only
+7qBfQ8Ew1NVIyaezSz4UkQ,GQS7buzEXm5hUqvvXy3NyA,4,Home Services,Roto-Rooter Plumbing & Water Cleanup,New Orleans,yelp_masked,metadata_only
+dXmMO8u9gJvO7O_Znezs2w,W4gV7soSZ62MopA8IUP_CA,1,Home Services,DIRECTV,Philadelphia,yelp_masked,metadata_only
+mhW074OxphpbX9AnF8ROFg,ReOFAV7pMsfPjQEx-Fw-jA,5,Shopping,Thompson Cigar Outlet,Tampa,yelp_masked,metadata_only
+XPfGaJ85QqmACbWsw0S-rg,EjOwW3Yt-ahx6Lt-H163Kw,5,Restaurants,The Saint James,Ardmore,yelp_masked,metadata_only
+4qB03JB91WPa7aeikNe4rA,41QlNQkkCVvmzOPSFFz1FA,3,Shopping,The Home Depot,Reno,yelp_masked,metadata_only
+G5BqTGHCur7SLQdjPPF5ow,ff0fdH-WKmY7WQgLtLkmKw,4,Restaurants,Sushi Maru,Brandon,yelp_masked,metadata_only
+OQIx1F9zqF3nvnaXH3QaFw,eWOFiCILPoctkbHv8DqzGw,5,Shopping,JAS Productions,Santa Barbara,yelp_masked,metadata_only
+IwaTXCUcnzrZQXn6a3THyQ,n57B4y1clYVK5O_DH9W-tg,5,Shopping,iRepair Works,Philadelphia,yelp_masked,metadata_only
+qzquNJ5YJiidnry19rdN0w,vHqJerp8iZN1Lje3dLa4Eg,4,Restaurants,Uptown Eats,St. Petersburg,yelp_masked,metadata_only
+-PY9iMcMeBpWJS5D0uhAAg,nIAbuktMEzVjT4P9pG89rQ,5,Restaurants,Buddakan,Philadelphia,yelp_masked,metadata_only
+lPKnriQN-H-OI_BnGVNxdw,Q906kc_DR6oECgnyYrI_lA,1,Shopping,Gerhard's Appliances,Doylestown,yelp_masked,metadata_only
+osr9vvByT9O9e6SCQroJjg,prZjGYZFtZ05e80cSEYyjg,5,Restaurants,White Dog Cafe - Wayne,Wayne,yelp_masked,metadata_only
+9Rhm45WtYdzc0YkGv2Hiug,cQVxIcD2qo_lJ6hNb-fItQ,1,Shopping,McCammons Irish Market,Greenwood,yelp_masked,metadata_only
+x7f4mm0aW1UnXx9rfef1uw,hqBBi4zZalo4r3xZNUHLXA,5,Shopping,Hobby Lobby,Harahan,yelp_masked,metadata_only
+cQ464K-eJZ2Xkuw0ucwLjw,JbWJqi9JpGDKbEpum8FZGw,4,Shopping,The Brass Monkey,New Orleans,yelp_masked,metadata_only
+aUmxXfCsy1CU-cEeP-8UaQ,dtU_DsHVOCi-2-mWe7gabw,5,Restaurants,Charlie Gitto's On the Hill,St. Louis,yelp_masked,metadata_only
+qNVJBZNkmUBGe_YrUrR2qQ,ZlXlmw0ThTUmO8g0ckhwRQ,5,Home Services,Paschall Plumbing Heating Cooling,Sparks,yelp_masked,metadata_only
+sED4SAzNohg1o_2E5diOYw,qvokdLdPoQJpjKTQS-gq7w,1,Restaurants,Popeyes Louisiana Kitchen,Pinellas Park,yelp_masked,metadata_only
+X8T0_Bm8C59UBdaJRvGV3A,_393npnr0Dw1aGKy83x_0A,5,Restaurants,Paladar 511,New Orleans,yelp_masked,metadata_only
+zI2wpH6_qurnLTwcPlNFeQ,JIf1KD2_DDkVQMllaUpX5Q,5,Home Services,Peridot Palms Apartments by Greystar,St Petersburg,yelp_masked,metadata_only
+-5jp_oaHXFn3fcZWgJgkqQ,E_ac8Q20OJD9L8cafCBKaQ,5,Restaurants,Milk & Honey Tapas,Santa Barbara,yelp_masked,metadata_only
+t_cJeeRLfX5uUxx6zNxLqw,_Go8vDRuwqa2d8uIDsLnog,1,Shopping,Liberty Cannabis,Philadelphia,yelp_masked,metadata_only
+WVqS85AUR20gbSFkuKH8Ig,FaY_9x8ZtsuHe5wS2iJM1Q,1,Restaurants,Verti Marte,New Orleans,yelp_masked,metadata_only
+CGLwvWOnKopI01k_md0oCQ,-OK57EcNq9qIaljdIDopHA,1,Shopping,Sierra Eye Associates,Reno,yelp_masked,metadata_only
+oqCbIApzQEj2EUxZ9bAnjA,1zRR_DS-2z0mn84SqsARiA,5,Home Services,AAD Inspection,Boise,yelp_masked,metadata_only
+2MgKdINtDDb1CLrEwO7QwA,iI2ZEeSHaPOhXdCauhYNMg,1,Home Services,Winchester Walk Apartments,Philadelphia,yelp_masked,metadata_only
+3zZQUPy10KDUu5-j_kk-wQ,iBtZh4BOCjW-ZH3rrbSWVA,1,Home Services,Oliver Heating & Cooling,Morton,yelp_masked,metadata_only
+t1Vq2jjkq7BrWPVu9L-kUw,tcluagKd2tP6jPNGRm8W8g,4,Shopping,Frolic Exchange,Tampa,yelp_masked,metadata_only
+qaiGkPSdaqkGXz6lFDh7wg,Sad6etx6kKYxrpvWcd11MA,1,Restaurants,New Orleans Hamburger & Seafood Co,New Orleans,yelp_masked,metadata_only
+icLYLzaoZXOKJ9WBeWqsfg,hQ8K-c56rdB-GBMIqgN45Q,3,Restaurants,Ivory Mandarin Bistro,Dunedin,yelp_masked,metadata_only
+eKu63I5HgJokjaHanrv43g,wQmfIOPFyyLdWVolPwSiqA,1,Home Services,Cox Store,Santa Barbara,yelp_masked,metadata_only
+_BGlY2sCj8EYGaKZarB7wQ,gOrJeoLDOiW7muWuoE-sMg,1,Restaurants,Morgan's Pier,Philadelphia,yelp_masked,metadata_only
+p0MhNWkwOPBfRo8qUb7faw,jW5QMeti20jNrdQ15eHHvQ,1,Home Services,Lakeridge Living,Reno,yelp_masked,metadata_only
+7ZZHg0fLzWrtCGO_qPSwMg,cqCrCniJ075C-0uCQur5XQ,5,Restaurants,Chihuahua's Mexican Restaurant,Maryland Heights,yelp_masked,metadata_only
+DR0fZHhzIAj9LUmAnM9upQ,BLfyu1eNGM4xVnrhgJaiCA,5,Shopping,CVS Pharmacy,Clearwater Beach,yelp_masked,metadata_only
+KEooANMv7h_td3XXHL-aqw,sXktkgA0rJixBSYmpZls_w,1,Home Services,Republic Services,Tampa,yelp_masked,metadata_only
+jrAKYC8NWuBNpRylWtXv3A,M9EMOYyem3oWU1VLl2NiKg,5,Restaurants,Pho Hoa,Harvey,yelp_masked,metadata_only
+xmfrNqU3P1SAsB4gRhaFXw,LVRRjPZZ2pRrOUbBN1rRCA,5,Restaurants,Noodle & Pie,New Orleans,yelp_masked,metadata_only
+kOyK07xNsnw6zKz4RRs7Lw,TdyHRkxn334JxtUSdGpIiw,4,Restaurants,biscuit & buns on banks,New Orleans,yelp_masked,metadata_only
+3YhG4h4Ok654iVfqdmkuRg,Ml3En7rz_WHanOAq0OPkMQ,5,Restaurants,Good Buddy Dim Sum Chinese Restaurant,Sherwood Park,yelp_masked,metadata_only
+5BIhkthDtf7Gt2QUd61Zpg,cXAKeC-EgVChIxhS7fscmw,5,Restaurants,Ghini's French Caffe,Tucson,yelp_masked,metadata_only
+KSuweQT_wvGqO2HCFodQ-Q,FbuQkR42LQ-8AZINSD7FQQ,5,Shopping,Atlantic Tactical,Philadelphia,yelp_masked,metadata_only
+SBLXtRTOaZ0hu8bwpz-alg,Aw9Tldxcg5ifodzn0R2O6g,3,Restaurants,Blackbird Pizzeria,Philadelphia,yelp_masked,metadata_only
+Gp49Kt6vZlErVkB4EusBYQ,oTyB5m3LE4jueRk9kg09IQ,1,Restaurants,Voorhees Diner,Voorhees Township,yelp_masked,metadata_only
+jDKaP7rF3rb3hAsoYGY20g,smKLreTouMRNVoa1ocP5TA,5,Shopping,Leather Surgeons,Doylestown,yelp_masked,metadata_only
+vHhTFUZKFHs7fijfVgwhsQ,vwXt7ABJ1o4e6vu57F9_0g,1,Shopping,Jackie's,New Orleans,yelp_masked,metadata_only
+1oYm8vwFL1shrLn8Crm-sA,O36P60uYyDgvqfoVLCpBYw,5,Shopping,Stout's Footwear,Indianapolis,yelp_masked,metadata_only
+KGsXzCklbaxW_GPJIRx0OQ,D1nXCMGAfY8M1LnrtdLe_A,2,Shopping,Gem Gallery,Reno,yelp_masked,metadata_only
+zbD-zwA8gE3n4DJ6xWRNAA,ac1AeYqs8Z4_e2X5M3if2A,5,Restaurants,Oceana Grill,New Orleans,yelp_masked,metadata_only
+cOa9mnrOJIDVNb5J6Ga2zg,iBBV8vesQ8fo2IQA7an1JA,5,Restaurants,Jane,Santa Barbara,yelp_masked,metadata_only
+8ybqiIIq9AWe4AmrQEq8qA,8uGGXNRQbWTplFCpwQe8cA,1,Restaurants,Grabbe's Seafood Restaurant & Crab House,Westville,yelp_masked,metadata_only
+GTUO5Sb3Bh1llXQzUNK9JA,7BXma8FFuj5B0Nj2B-4AlA,1,Home Services,Millennium Music Row,Nashville,yelp_masked,metadata_only
+GSAI2KsMK6qu0Eh624ze0A,x_teiEdMOErcpAmqisUD5g,5,Home Services,HDTV City,Tucson,yelp_masked,metadata_only
+7ZQQIJ1QpSaJBFR3RtrG5Q,MBL0gJ7YRECVpUO0ICAiXw,2,Home Services,PJ Fitzpatrick,New Castle,yelp_masked,metadata_only
+rTOLj63bMRn9ragmfMzOeA,hwcPLznPbsW8ghC20OluRQ,4,Restaurants,Casa Ramos,Tampa,yelp_masked,metadata_only
+cL8qPvOxoIXHuo7V5wRIzg,gn44fzqT4LSuBCnTU-J2Aw,3,Home Services,U.S. Bank Branch,Nashville,yelp_masked,metadata_only
+K1ZygSJlAQjyKxFVEAiliw,c1sZ3ZAeQS2ynHoNBjKpaA,5,Home Services,Cutting Edge Window Tinting,Sparks,yelp_masked,metadata_only
+0BSlj_fB7gmgoessoAH3_A,r0pr17fTlwAThRcoOAeY_Q,1,Shopping,Davidoff of Geneva,Tampa,yelp_masked,metadata_only
+-Oqfoc4KyhzYY0qvSkxkrg,fLfU-Gw7eWx-7kHQh2tH9A,3,Restaurants,The Barbecue Company,Carpinteria,yelp_masked,metadata_only
+F1V-YF-nHy1miIofqpwphA,lKU_kljhbEQKIPaM1Zbqiw,3,Restaurants,Little Nonna's,Philadelphia,yelp_masked,metadata_only
+Kwhl04jBjlTwzejWSi_YhA,ihlTw_LYDRH13hvO7CrpFw,5,Home Services,Johanna Dueren - Circa Properties,Saint Louis,yelp_masked,metadata_only
+CQe3-kNns5HGOxabNXuLbQ,HH9x7WcNQR3cnwkHo_YL0w,5,Restaurants,Mimi Blue Meatballs,Indianapolis,yelp_masked,metadata_only
+UP0ofHaxpQDPAVN1mTf7tA,wexGsdw5Wz85-hOBx9r2Tg,1,Restaurants,Ikkyu,Tucson,yelp_masked,metadata_only
+cuz1PDsc-nJBDWreV_MjBQ,v-wVkCLas3yapQ--sBSQ4Q,5,Restaurants,Dolce Vita Pizzeria,New Orleans,yelp_masked,metadata_only
+h-Txzc2FjAAsrfcxe-Zcwg,sKz5lo1TkXh298syQ87o7w,5,Home Services,Galmiche & Sons Heating & Cooling,St Louis,yelp_masked,metadata_only
+yAB89vOBgaR8S8L4E3dvgA,l6J7A4dw2_kcY9ktCyEolg,5,Shopping,CVS Pharmacy,Riverview,yelp_masked,metadata_only
+fex6j6h5znvMRkRTPN-6_w,GD_B761feELJb-qo5rWnQg,3,Restaurants,Zpizza - Oro Valley,Oro Valley,yelp_masked,metadata_only
+ctoMrT4Qb_NNdbmZiL7gag,2HHm8wKbX7p0OSxMURIFEg,1,Home Services,Impact Landscapes,Pitman,yelp_masked,metadata_only
+rURW2hN3s-F7TDJE7T1MHg,11UlLprcNLH7yxfB6TBygQ,1,Home Services,Centennial Crossing at Lenox Place,Goodlettsville,yelp_masked,metadata_only
+vQDL-RbL_ulWp8gppjo2Cg,oe-iacnzvyHV8zxaNqCf7A,5,Restaurants,Coterie Restaurant & Oyster Bar,New Orleans,yelp_masked,metadata_only
+E-3SQyjeUGWCoKZ9EjJ5tQ,e5fCI12X_GLCST668S4ROA,2,Restaurants,The Court of Two Sisters,New Orleans,yelp_masked,metadata_only
+QSUch-lDzkX7bvm9oLQuUA,uJEUrK-OppE0xS9BjeRmZQ,3,Shopping,Raley's,Reno,yelp_masked,metadata_only
+TLNI1VHqpKDz8W7xQhIbAA,g1phwUfq_-S8ZYTRqoG6iw,3,Restaurants,Il Fiore Restaurant,Collingswood,yelp_masked,metadata_only
+z0UcOv-TCmwuv_oiZkIMBw,A1BLBEVB9gf855MiSRBLiA,5,Home Services,Bella Ridge North,River Ridge,yelp_masked,metadata_only
+1wJ2fv2BfQLC4MoxQQiVAg,2y_CdkxEOJEJGyJApfCYpA,5,Restaurants,Rode's Fireside Restaurant & Tavern,Woolwich Twp,yelp_masked,metadata_only
+fOxZjZwd0PzY5Q-udvL7iA,NSpCTkw7IDGV2HKOFvQA4w,4,Restaurants,Pats Select Pizza & Grill,Marlton,yelp_masked,metadata_only
+pILwv96yeZsmUjglRsSuDw,VEbHYioBfoPiIOWntE_DBA,4,Shopping,Tienda Ho,Santa Barbara,yelp_masked,metadata_only
+2UJ0zbWnxiqGb8E3hfleLw,PwPn7jOoefHmWyeeuu4l5w,5,Shopping,Riley's Florists,Saint Louis,yelp_masked,metadata_only
+oIxXMVldYexUFYt51TOG3Q,_OkmuIOg-kJEBNAGsTjLhg,2,Shopping,Roses And More,Tucson,yelp_masked,metadata_only
+ihR-hu_l-6CxD0z4G7RqYA,_Nc779Dzh8S-uZy3RLPT-Q,5,Home Services,Tres Movers,Metairie,yelp_masked,metadata_only
+STuXm6eI_lKJmLqlWUDD3w,pXEzNp9xiyK62UuIxy-oIw,5,Shopping,Modern Eye,Philadelphia,yelp_masked,metadata_only
+lycIIqKjad6IqYL_J1yz4A,7BQObhEOYhw5HUcmpNlFoQ,1,Home Services,Horizon Services,Audubon,yelp_masked,metadata_only
+7HowGU8oEguiQrpsDWpNAw,igC3UWYb9RF5CXOQOVypMw,3,Restaurants,Besa Grill,Clearwater,yelp_masked,metadata_only
+SfuMbBRA4hb-b0ajnbUjuw,8iMubtt1hTafu5YhEzvZVg,3,Restaurants,Be Well Bakery & Cafe,Huntingdon Valley,yelp_masked,metadata_only
+6PKer_KZbXR__uIBIbIjQA,JaMZoosomwX7DDjkFOEo3g,2,Shopping,Schnucks Richmond Center,Clayton,yelp_masked,metadata_only
+QahA49btAJSNq32WaAHE-Q,MIjXkp8I_DWiCsC6lUeGdw,5,Restaurants,Keke's Breakfast Cafe,Tampa,yelp_masked,metadata_only
+5n_dkk0dEHFSNIJN5AMmvw,t-abv5g6bjbYwLerN_4VKw,4,Restaurants,Samurai,Tucson,yelp_masked,metadata_only
+THItYoQuSOTq4jnIahuRTw,XpUUkg8zI8PtaL5MF3KJDw,5,Shopping,Salt Pines,Tampa,yelp_masked,metadata_only
+jGUdsAMkurKYZCh6l84n7w,G4kmb7lGpbER5Jd2Al2TLw,4,Shopping,Mimi's In The Marigny,New Orleans,yelp_masked,metadata_only
+Mya647l0RjD_JoPrgdpoJQ,-Gvzq9_6pulzU5y0HFg7IA,5,Shopping,Tap & Bottle,Tucson,yelp_masked,metadata_only
+gx6SgMJrWAB2Hc63Gf-RLg,OKsKr7zQfU9qfEmKRZIZdw,5,Home Services,West Philadelphia Locksmith Co,Philadelphia,yelp_masked,metadata_only
+oyXIV-9GRBBZrFydPCaR2w,3NsTKp85H2FUjr1SURf0NQ,5,Restaurants,Greenstreet Coffee Co.,Philadelphia,yelp_masked,metadata_only
+qEINYnSsowS7x9WpIoOtcQ,8u2ADHwx1YDJdYS-g1ZrUg,4,Shopping,AT&T Store,Largo,yelp_masked,metadata_only
+lO9HjUVGeWaWYBJ02q7Svw,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+Cx_a5MGFSULPkYH9Q19M9w,lzRFYVbAtqgaObvzYoXqhg,1,Home Services,JetRoof,Cherry Hill,yelp_masked,metadata_only
+Mfe3o57v0i4v2jfDLNnG5g,2PTYNPji9ZsHzj9gUxjCcg,5,Shopping,RC Willey,Reno,yelp_masked,metadata_only
+ytOtCnpjsu8yK8uipLqfeA,Bi_fSu6J4xh1P0dqI3lAQw,1,Home Services,Bertom Moving,Bensalem,yelp_masked,metadata_only
+gQRWUg6jqqIj6FWmdSkCBg,WO5nr-4sjVs506BdCLL0aA,5,Restaurants,Kuchi Sushi & Hibachi,Tampa,yelp_masked,metadata_only
+lmthFMP_IVoLzGfBHxQpjA,xMif7WZBaHjHIttWuNX_0Q,1,Home Services,Acadian Remodeling,Metairie,yelp_masked,metadata_only
+Rd3bz39kS4vlM4sRQ7y-xQ,SIkww39hpjbOssnMfOn0ZA,1,Shopping,Bennett Medical,Boise,yelp_masked,metadata_only
+iFqI2jR2N-KryNZ4dwxWog,NpTJLiszMga9N9sxbzxNLg,5,Home Services,Casile Novelli General Contractor,Philadelphia,yelp_masked,metadata_only
+lWsQwVhJ9Cp0z5O2YeLkAg,vC2vhaJmX1RpExoHcPOb_A,1,Restaurants,IHOP,Tucson,yelp_masked,metadata_only
+QST9FdR0GSbl_rob7shZ2g,W0ByAXd9y6QW2wUA4PNwLA,3,Shopping,Discology,Reno,yelp_masked,metadata_only
+Zct7UuMCzK96tr4y-GspwQ,oLSD2gqZ6_LANC85f1C3Bg,1,Home Services,C & R Building Supply,Philadelphia,yelp_masked,metadata_only
+iddIKoef8gTNK96hrsxn2Q,-02xFuruu85XmDn2xiynJw,5,Shopping,Family Vision Center,Tucson,yelp_masked,metadata_only
+bllpIj0m1kAfDzGicvDGVA,V_Xste00HW7z0QPYWz-0dg,5,Shopping,Juggernaut Arms,Sparks,yelp_masked,metadata_only
+ZuDZESXtouFQf6ZwQ4AAhw,b-hnQjGxzLQ4JuGATgf8TA,5,Shopping,Avenging Art Tattoo,Nashville,yelp_masked,metadata_only
+DOFamdMaC_hjn9zg3Gs-0w,P0-DrcqRjYEVqWBf84WPZw,4,Restaurants,Senor Pique,Manchester,yelp_masked,metadata_only
+SjvAZQYnXDEE1gl2-JUJDg,UJ_WRq3rxi7s61-ZJJ1aGQ,1,Restaurants,Thai Star,Nashville,yelp_masked,metadata_only
+ko4b8uqiUvWEpBEIis0yUg,9bWGo9Ss1gIfciVeWVeSow,5,Shopping,Copper Country Antiques,Tucson,yelp_masked,metadata_only
+t7H0u_DccW74sAfH5Fn1SA,JL9BqMNHZmxa9omybAk4jA,1,Home Services,Coastal Hideaways,Santa Barbara,yelp_masked,metadata_only
+oYublkp6X1-pQ-oNeClQ1Q,MJzk9BpPkwio_BTFLytCDA,5,Restaurants,Taco Bar,Clearwater,yelp_masked,metadata_only
+GbufNpuh0DVCiiQNbgfXrQ,wMZAnrfwV-qHiV5zdTSrzw,5,Restaurants,The Creekside Restaurant & Bar,Santa Barbara,yelp_masked,metadata_only
+TFvhSVpxUgZWks1cZqpakA,lKU_kljhbEQKIPaM1Zbqiw,4,Restaurants,Little Nonna's,Philadelphia,yelp_masked,metadata_only
+fmb1826YnAIFOL886U2ztw,ZD0A1lFfPJbw_2WXif_u6g,5,Home Services,Barron's Air Conditioning & Heating,Palm Harbor,yelp_masked,metadata_only
+cXuaGoJ0MeKLfvt1RbK43Q,0RuvlgTnKFbX3IK0ZOOocA,4,Restaurants,Green Eggs Café,Philadelphia,yelp_masked,metadata_only
+EqkiA30_4tUUC34_u4-9xw,3Jo9rC_Dl8glBoM96uZTJA,5,Home Services,Real Property Management Leaders,Tampa,yelp_masked,metadata_only
+bylqouzRKDeGVYcIF07kwA,hyeo7JQr5uLp-St1MibYAA,5,Restaurants,Baja Cafe,Tucson,yelp_masked,metadata_only
+bNAkPS4fFxUq144EY6CuXg,MqIfFhUKUjXl2Vi9VssK2Q,5,Home Services,Novus Westshore,Tampa,yelp_masked,metadata_only
+V43W9fnQ-Mstgnb-WLOsJg,f88R41qxHK65RkDjn3TehA,5,Restaurants,I CE NY,Philadelphia,yelp_masked,metadata_only
+AcBHljMmO3WaRPMqxGXO_w,aqdoynddLcBTSmI7uJVBiw,1,Home Services,Miles: The Auto Spa,Franklin,yelp_masked,metadata_only
+TkUR_3d0YBttIaVVST5MRA,IQTg5CDR1oSsHHBgkL_X6A,1,Home Services,Coldwell Banker Preferred,Blue Bell,yelp_masked,metadata_only
+dfjVEcd1ePIBw_dR3T-5GA,ac1AeYqs8Z4_e2X5M3if2A,5,Restaurants,Oceana Grill,New Orleans,yelp_masked,metadata_only
+Nldz71WY97I3SdP1xw2Sug,vEoIs3OnOiPuhgeMQdjDtw,4,Restaurants,Fumaca Brazilian Steakhouse,Edmonton,yelp_masked,metadata_only
+wjb0jpEIl5SP7jnuuTCJ9A,lSMecM5sQNs4UOuP-5qraA,5,Shopping,Thrift City USA,Kenneth City,yelp_masked,metadata_only
+tI9q9WlRu-xusQJCi-FZjg,jhLOl7Z2fnYftTphwPi7Qg,5,Shopping,Waterhouse Gallery,Santa Barbara,yelp_masked,metadata_only
+fZeTrr6T9J0OpYlV7rCZPw,BB1eMpzcrS3ZPtXW5JfkAQ,1,Restaurants,Wendy's,Tampa,yelp_masked,metadata_only
+z-sssNIT7xMlTgoKsgxTWA,TGwltKhv-AHBDlbstSrGMQ,5,Shopping,Floor & Decor,St Petersburg,yelp_masked,metadata_only
+qSfFUWW0MJb1LOViw2rdEw,SlTprX2AfG8u8ClawmTxCA,4,Restaurants,Pho 813,Tampa,yelp_masked,metadata_only
+kl7EMyzTlf3qRHQzRWl6_Q,8lmdZSddQWe1DGyVHi9HtA,1,Home Services,Murtagh Bros,Newtown Square,yelp_masked,metadata_only
+xfVCa4NANfsA7boe6Q4smw,ZezrxeGcPEyC7QdYgffEoA,5,Home Services,Lansdale Lock Shop,Lansdale,yelp_masked,metadata_only
+UtY_xBPcIVYeKWDw9y7ljQ,ITuKqd1pv7tfRJ4nVTI3sA,5,Shopping,Wegmans,Warrington,yelp_masked,metadata_only
+iSZ8jrFqbyCUNYv71NFofw,e11oJit7qMOxUM14omSzyw,3,Home Services,Steve And Steven's Lawn Care Service,Spring Hill,yelp_masked,metadata_only
+Q6YWEHA6IjTRykN8L7tauw,ReOFAV7pMsfPjQEx-Fw-jA,5,Shopping,Thompson Cigar Outlet,Tampa,yelp_masked,metadata_only
+qQecSd0lynfB4g-LPa9JCw,yf8a1DOlqoqlKHuLSKEfxg,5,Restaurants,Dante's Kitchen,New Orleans,yelp_masked,metadata_only
+4Ce1EqrMKACTFDndnQEkGg,tfcEEWKTZkc7WoK9QuAzEQ,5,Shopping,Sposabella,Feasterville,yelp_masked,metadata_only
+emWdy8DFSjuKam7ygHsPng,La1QttPPJr0CjPgJvKE1Ww,1,Home Services,Henry on the Park Apartment Homes,Philadelphia,yelp_masked,metadata_only
+9LQTL4Ueu1PslRjsgRdf-g,KNT8GXwskxgJsUKAXy1HPA,3,Restaurants,Fresco Pizza Grill,Newtown Square,yelp_masked,metadata_only
+1qLyQfe2yil59Zz4Xqnb7w,05UGAUzE88mcPxQ7WnCxQA,5,Shopping,Sweet Sage Cafe & Boutique,North Redington Beach,yelp_masked,metadata_only
+42jEh1NX7OPXtiP3RU_HvA,7_Xw-DRHivrSNetCmgAcLQ,1,Home Services,Citrus Park Lawn Care,Tampa,yelp_masked,metadata_only
+dfwAWHO5O_oL1puVeML71w,m9Jm7cmYzPwBLg-lIT_qtg,5,Shopping,Anthropologie,New Orleans,yelp_masked,metadata_only
+5DG4gWgea05tEAAgOAu7Sg,RgVOzFPiB_EaBQgQ_bdwFQ,3,Home Services,LL Flooring - Oaks,Oaks,yelp_masked,metadata_only
+dft0gUT-LuH6dH2u82c08g,hZeUf1snAoUPiswtyciYOQ,4,Shopping,Primark,King of Prussia,yelp_masked,metadata_only
+K4l-QrTWeAjb5xOXd81iGw,SaDQMcMW_Tr0_IT8XaLfmg,4,Shopping,Peter Glenn Ski & Sport,Tampa,yelp_masked,metadata_only
+XMC4zfE8IU5wYYUPFfagDg,i1PNxXNO1zlEWJF-GvDuEQ,4,Restaurants,Coffee Beanery,Media,yelp_masked,metadata_only
+KY4JvIv_xqDXqdKRP8Ksmw,poY-dQRRmVP8yap-U_Bmzg,2,Home Services,International Granite and Stone,Odessa,yelp_masked,metadata_only
+nZ48MywWQfDU1CAlV5h8Tg,GmoIowX2qQ_3ZQ6WFVT8Sw,3,Shopping,Game Paradise,Indianapolis,yelp_masked,metadata_only
+8SJyiva41qstuqUzUnu1IQ,aub-6zHimFtqx7zQAtNEqA,4,Shopping,Sierra Sage Golf Course,Reno,yelp_masked,metadata_only
+nGZe5L1y48GyAn0XQR7oMA,E1Ip-KoFvwRPjTslL2pDpg,4,Home Services,Invitation Homes Tampa,Tampa,yelp_masked,metadata_only
+PWVGWd1rY1VCvvTB4J7zDg,ClD3hvS0EZXMPYV8onMJdA,5,Shopping,Carrollwood Florist,Tampa,yelp_masked,metadata_only
+vzs4el4U9I6AVvRrKBe5Og,EUKat7qVmzw6F1_XueJl3g,1,Shopping,Hudson's Furniture,Tampa,yelp_masked,metadata_only
+izqL9Bn9ggTpevLC0e-rmA,XHJYwXtF3DWMeYgZPMDWGQ,1,Home Services,Palma Ceia Apartments McKinley,Tampa,yelp_masked,metadata_only
+zUk_Ww2q1At1QSyRbUjIGQ,2VvIvL-Dyp6QTk0-KfYeDg,3,Restaurants,Chipotle Mexican Grill,Marlton,yelp_masked,metadata_only
+hUqMDp82n1WY1MDdpB0CkA,-BKUma4mz8uqH30nfOUiyQ,2,Shopping,Supercuts,Wesley Chapel,yelp_masked,metadata_only
+YtUkkmP4Y0NJwFL50PjfcA,q4G_M78pzR8ycGWvLfrY3w,5,Shopping,Performance Bicycle,Indianapolis,yelp_masked,metadata_only
+FHjp2zrbrDcYybvrt9MANw,c2vyGiKq2cmHqi6p7lDhOg,5,Home Services,Bent Nail Inspections,Boise,yelp_masked,metadata_only
+vQs7uSrq04otWXLALYVcsQ,xAwES1JxVnoLmRPGrVu30Q,5,Restaurants,L&L Hawaiian Grill - Nashville,Franklin,yelp_masked,metadata_only
+RH9-wAttZhRb7EcTgpcSPw,n57B4y1clYVK5O_DH9W-tg,5,Shopping,iRepair Works,Philadelphia,yelp_masked,metadata_only
+iVPiZxjVZkiQvOMmsrmbrw,0RFgosnz7_DfyTUASpVuFQ,2,Shopping,Brother's Fine Furniture,Philadelphia,yelp_masked,metadata_only
+8lpZlrZ_jks4b6Aio-oNIw,N2j1caPRBMk34IEKqtGLSA,5,Restaurants,Bar 210,Philadelphia,yelp_masked,metadata_only
+oQlQprKOcR-yvxTlnEeN6Q,26DoepdegwXsqY7hnTN9Ng,5,Home Services,Real Life Electric,Tampa,yelp_masked,metadata_only
+gi3J2w5Ei_XK9GenFw2Qmg,nZBHOg-38lEB0MPL532mUQ,5,Home Services,Gateway on 4th Apartments,St Petersburg,yelp_masked,metadata_only
+oVg2AgdnI_bKPoYf4na-bg,wEQjk26xrfqPuNrnjwkWQg,5,Home Services,Millennium Moving & Storage,Montgomeryville,yelp_masked,metadata_only
+N9KlcRHRATv3pdcteHeFZg,0a9Miij7BFmKm83Iqni5sA,5,Restaurants,Capital Tacos,Wesley Chapel,yelp_masked,metadata_only
+bdaLb8a-snUCvX6ENZzBZw,9gkvW0MP5ExTCoY37Rrlgw,1,Home Services,Hunter Door Service,Moorestown,yelp_masked,metadata_only
+gTrn6W67hkbPqM-4MdVn6g,WO_5ViN3KaeYZaAxTSRjdg,5,Restaurants,Le's Baguette Banh Mi Cafe,New Orleans,yelp_masked,metadata_only
+liWv7mZ7cFoy-Y_Vn1b0Wg,oJxPR1uRCbf6QDVqqYcqSA,1,Home Services,Power of Touch Massage,Tucson,yelp_masked,metadata_only
+nsmyHBblQudk1okyq5Iy0w,SNXubs4LNinblKcx-GcGwA,5,Shopping,Esoterica Occult Goods,New Orleans,yelp_masked,metadata_only
+CvCDjVguXIOa27xXDClrag,-FKVxYp6GWcQjG8t2DC7vw,1,Restaurants,St Louis Pizza & Wing,Saint Louis,yelp_masked,metadata_only
+omBXfSbH5v09i80waXkj0Q,VUOD8yD1jwq_pqRP8EETBQ,5,Shopping,Johnson Lock & Key,Franklin,yelp_masked,metadata_only
+OLL6Dqp154pmsRZH6xdKlA,pJrwr8WXv6HRbAhYazA9HA,5,Home Services,Car Pretty,Philadelphia,yelp_masked,metadata_only
+jVPehyVy7l-mZM5Peq5qgw,P_mVW4mvi1ZnnN2Rcw7e8Q,5,Home Services,Western Heating & Air Conditioning,Boise,yelp_masked,metadata_only
+bJZ9qvb-XOGXVuhPgqHG_A,sL-8Nys__d4BKrvD58UXVA,5,Home Services,SRB Painting,Saint Petersburg,yelp_masked,metadata_only
+OapN742CT5PVBjHCWDPnkw,kzprVzHgwySmrNZu7Ii8CA,5,Home Services,Dodd Electric,Nashville,yelp_masked,metadata_only
+Uk09jtGkAAlF7tuyfZczwQ,QKVX66UREuD6aQ0x_F17wA,1,Restaurants,Slice,Philadelphia,yelp_masked,metadata_only
+Jb2F3GuqF8Doa0TK7yXnGw,nlyoZfp2bvvSOTkvNqY6mA,5,Shopping,Samy's Camera,Santa Barbara,yelp_masked,metadata_only
+7OGZYwQXLJgA-Ydvy6t_EQ,26DoepdegwXsqY7hnTN9Ng,5,Home Services,Real Life Electric,Tampa,yelp_masked,metadata_only
+ivFR170hYEy6IdCkq3k5Mg,TwZnsqJCFncURCDQoEypSg,3,Restaurants,Joyful Garden,Wilmington,yelp_masked,metadata_only
+1G5SNmEKr2DJehL829OXhQ,21iAKJxAt04nIemJwMLejg,5,Home Services,Platinum Movers,Santa Barbara,yelp_masked,metadata_only
+QIwBxfoToaQOXTI811vz7w,7lwe7n-Yc-V9E_HfLAeylg,3,Restaurants,Pub & Kitchen,Philadelphia,yelp_masked,metadata_only
+2bW1fjXKpMhSFCuQxW0JNA,4EhDHmn_C947MhgogMKmqQ,1,Home Services,Precision Outdoor Power,Tucson,yelp_masked,metadata_only
+KlEhcfGmUhEwWxIRvVCvRA,prO0mlW6Aiw929PZwss5kA,1,Home Services,The Grand at Cherry Hill Apartment Homes,Cherry Hill,yelp_masked,metadata_only
+kkDoMGpsBFvAVIsedQHNdQ,S07dMpp8f9x7etbGW1L0QA,5,Restaurants,Southern,Saint Louis,yelp_masked,metadata_only
+hqwg7OQ3bmF0Hxq8yja2kw,oDKGXVSQfegQt1QU9KLiJA,1,Restaurants,McDonald's,Philadelphia,yelp_masked,metadata_only
+ItSKQOJQv8BnA3xPCD5O_A,yOb98TKNFfKLt5PCLJI8fQ,3,Restaurants,Island Treat,Burlington,yelp_masked,metadata_only
+OdMteO9i6dS4Up234vPryg,72RtdjlVLaVedeXvowj04w,5,Shopping,South Philly Dinette,Philadelphia,yelp_masked,metadata_only
+OumH57ps_-kwwBluRZj1cQ,oPH21WwkupYWZTxd3nRNxQ,1,Shopping,Ashley HomeStore,Indianapolis,yelp_masked,metadata_only
+2N9W6xOTXMqm9G8AjhVC0g,gknnQ0ARvRCdOjpIZ5UPpQ,5,Shopping,European Wax Center,Indianapolis,yelp_masked,metadata_only
+94k3LfozWRWXm30A79x0-A,Jci_xPpsvVqhBNJ9oHA31Q,3,Shopping,CineMug,Philadelphia,yelp_masked,metadata_only
+FDCW7urJSlMPt1iyFABoEg,qpSvx3vMJ8HoDc7t0MpkaQ,1,Home Services,Cantera,Tucson,yelp_masked,metadata_only
+aQHVv1L4In1C0HFTwVZviw,ebuycCvuqc3kn4wSBBOxVQ,1,Shopping,The Piazza,Philadelphia,yelp_masked,metadata_only
+nECdvdiQglULbwNbWMPTyQ,g6uyn3wjQ6TodzAHWoMNgA,5,Shopping,Tobacco Discount,Palm Harbor,yelp_masked,metadata_only
+UrhntsNQ7IV4j_c0l1EASQ,mYRnVRgvG0Btcj6Oo0UV3A,4,Restaurants,Jim 'N Nick's Bar-B-Q,Franklin,yelp_masked,metadata_only
+q6FDRkijo0Z2pHcnLI7Mpw,h3VhE1QpqppcNLb2tW34Xg,2,Home Services,Sunstone Palms by The RADCO Companies,Tampa,yelp_masked,metadata_only
+pgcLHY9bvj3HGci4p-z_mg,wbHo9N4fGNbdMYUlNWfKKA,1,Shopping,Rta Cabinet Store,King of Prussia,yelp_masked,metadata_only
+Y-5BPdmCHVfNaLvr2GW5Yg,qONvIS94nZhXYm-jccXyuw,5,Restaurants,Top Hog,Gallatin,yelp_masked,metadata_only
+DI4ImyQ0u_qyC6-31HDy_g,6n_WvJpcUn-IFJBSAwqHXg,1,Restaurants,Hot Dogs on Main,Dunedin,yelp_masked,metadata_only
+8DskwsdK505y_UD3pF4JmQ,wceQQDYSJ9f59ALaVJasWw,5,Shopping,Tampa Cigar Cave,Palm Harbor,yelp_masked,metadata_only
+dnm4hz0Rz3z2C1HV2TXw1g,Nv-jKbfdOfD1olQnXKCM-g,5,Home Services,Lowe's Home Improvement,Sparks,yelp_masked,metadata_only
+08RE369QHZg5Z8nLcHooOA,GsBDSxvX4VcvmdVODoJ_lQ,5,Shopping,Primex Garden Center,Glenside,yelp_masked,metadata_only
+WkVl_rsLh10R4tI7qmZcJA,3spilY-i_7S3bQzgLJ1SZA,5,Home Services,On-time Movers,New Orleans,yelp_masked,metadata_only
+6MtDC9mUhq7j12BS5ib_9w,nhhFL8ERMa7r6euA9DyQjg,1,Restaurants,Marcos On Main,Belleville,yelp_masked,metadata_only
+f6PaH8VbciQdPI82jr7Mzw,j8NhrBzy1op0BfVGdSOiXQ,5,Restaurants,The Creperie Cafe,Boise,yelp_masked,metadata_only
+9fAQkG8MqYhbxU5sVD1ccQ,IWHdx0NhDKADkGOgXgOFKQ,2,Restaurants,Tommy DiNic's,Philadelphia,yelp_masked,metadata_only
+gL62aI1V5f0GMHjAFZj_eQ,j-qtdD55OLfSqfsWuQTDJg,5,Restaurants,Parc,Philadelphia,yelp_masked,metadata_only
+sG9dTFp2WwWbRJVjj5gH2w,fa28gO08tR9q7roKbSbgaw,3,Shopping,Cooter's Place - Nashville,Nashville,yelp_masked,metadata_only
+NLByJZaxZ0qe4vFpLRuL4Q,vK0QmA0cYZ6-_4YMc_lg0w,1,Shopping,Ecowater Systems,Plant City,yelp_masked,metadata_only
+SvmbnOYNc9jrjSjDbvz6ZA,7fS_oxDn92iY0szgvFDVHw,5,Home Services,"Andrew Ryan Outdoor Design, ""The Fence Guy""",Seminole,yelp_masked,metadata_only
+bFM-rPSgZte2YbRI6j4SLQ,8voMje9Zf6Li_FKVha4dLg,5,Restaurants,Villa Barone,Collingswood,yelp_masked,metadata_only
+0tDOu8nDRCQWxbCWHolJpg,hDddfgdkvqXtzXIJaEc-xg,5,Home Services,Urban Woodland Tree Care,Reno,yelp_masked,metadata_only
+zPzTMV9MP67va0SqkYpo8A,VHWCzIZXpWPyeFe2lkIutQ,5,Restaurants,Johnson Hall Coffee House,Hulmeville,yelp_masked,metadata_only
+2Stmj9rfsF2NQLf_-zHcAw,-KIa-aYOOLWNZ1_AKWaeBw,5,Shopping,Brock Kryton Photography,Edmonton,yelp_masked,metadata_only
+cwyC3VJlP8VeTCOjfIK--w,q6v6-C55kYN0HKh8GXfnYQ,5,Home Services,Kaiser Garage Doors & Gates,Tucson,yelp_masked,metadata_only
+9GLNvvf2ebTyF6zU9Dkiiw,zR5SBuGo7-Tc1OD2VgJZXw,4,Home Services,Red Cap Plumbing & Air,Tampa,yelp_masked,metadata_only
+evpxCuttUzPnZZU9QkSzvw,93ghxFO1KUqb86j84v5XwA,1,Home Services,Olympus Pools,Tampa,yelp_masked,metadata_only
+vIEvL4p3MXmPH2oXtqCNhQ,8hfqmWINjfdqP-cd7oiBzw,5,Restaurants,St. Pete Bagel,Dunedin,yelp_masked,metadata_only
+R0--iuUlN4YU2fCW3AorUA,vWjME92WddneF98IqzaNfQ,5,Restaurants,Sugarfire Smoke House,Saint Louis,yelp_masked,metadata_only
+wG4x-frJ-bHj3FCVR5QwJw,lWBBSxkvozGBXk0gC2SgCA,5,Restaurants,Yen Ching Restaurant,Saint Louis,yelp_masked,metadata_only
+Yjbk20GAdLc-0O_meR6y_Q,ty-U3L3b2ovOTt5JOilSkg,5,Home Services,Benefit Title Services LLC,Tampa,yelp_masked,metadata_only
+aYdbVNPGqQLqOMN-ONP_SQ,6KiqjCP8iyErH9CsPR6dDQ,1,Shopping,Trail West,Nashville,yelp_masked,metadata_only
+hfszokK3lPVa9hC-Gay0UA,DI91i-CosaVY8h_fXgJDFQ,4,Shopping,Visionworks Doctors of Optometry,Madison,yelp_masked,metadata_only
+s4sRAmeBvpcMpJxOk9rZNg,0_JXA7K1OxZv0I8ZZ59H9Q,1,Shopping,Beauty Brands,Tucson,yelp_masked,metadata_only
+rOORJcsC_TafGz53NzyK8w,YHlZCtNLplWoXK_eoOs9-g,5,Restaurants,Florida Avenue Brewing Co.,Wesley Chapel,yelp_masked,metadata_only
+4zGhTkHMPSiW-Ajq-WlNUg,mZlz6wq17Vl0wEokdpPdWg,5,Home Services,Banko Overhead Doors,Tampa,yelp_masked,metadata_only
+CX7NbJ-yfaptqcnoHMTndQ,c7ZxVUJVjEOe9hLhvKGnDA,5,Restaurants,Noble Rice,Tampa,yelp_masked,metadata_only
+MWLQEpkjLqjst7dO8TeEwQ,sV22U6poI2ru77UXDhH8kg,3,Shopping,The Summit Shopping Center,Reno,yelp_masked,metadata_only
+3BrisLueuyKvWZiDhSQ0mg,prO0mlW6Aiw929PZwss5kA,1,Home Services,The Grand at Cherry Hill Apartment Homes,Cherry Hill,yelp_masked,metadata_only
+n7ihPTbqqInh5R_naUkkDA,dKyzQ9pJcyfPOEzkWNCEjQ,4,Shopping,Mass Ave Toys,Indianapolis,yelp_masked,metadata_only
+4sR9lQx8Dv7zwB7wO03sdg,1RUStfReoIm_8NzWXKSbCA,5,Restaurants,Lou Bird's,Philadelphia,yelp_masked,metadata_only
+U-7huH-aHC4QSPSD9llScQ,j-qtdD55OLfSqfsWuQTDJg,5,Restaurants,Parc,Philadelphia,yelp_masked,metadata_only
+wRvGJ0PQ_I4ICJzCcVP2uw,h0z6-ExVdz-FkU02Dd4APw,5,Restaurants,A2Z Cafe,Indianapolis,yelp_masked,metadata_only
+g3t2AQQVT2tWD64Huu7xVA,MlIDhD3Yxkqt8x9TREoxZw,1,Shopping,Liberty Ministries Thrift,Pottstown,yelp_masked,metadata_only
+RWid7iBMCYbfv7x0ZlwGtA,Ug4NowBgKzrB6LFCQSOVjA,5,Restaurants,Dolce Vita Pizza,Nashville,yelp_masked,metadata_only
+DrtLYpHy7wLQU-p7TKJyvA,yRm3Xt90drxSKXegohsPGQ,3,Restaurants,The Fish House,Ruskin,yelp_masked,metadata_only
+4r0ZfedB5z6fDSohqUbyDA,GdU2_p4x4-1ql0CU-E6eIA,1,Home Services,Chestnut Hill Village Apartment by AIMCO Property Management,Philadelphia,yelp_masked,metadata_only
+BfWNe9ijuguuznV8s5OWjQ,ApZoKDMHiY6sm3urIcqfxg,3,Restaurants,The Broken Yolk Cafe,Tampa,yelp_masked,metadata_only
+wO8HEDHGX3vfyHV17tP5Bg,VgnCY71KPWfBkNln99Gnjg,1,Home Services,Fred's HVAC,Nashville,yelp_masked,metadata_only
+JGtbeUuPm58LqvE8O1zh1w,lrk121ZNCNgIy8oiap4zOg,1,Home Services,Max Home,New Orleans,yelp_masked,metadata_only
+FvVzbwovEsWh9ZynNx5C4w,NT5S6JV5wPwKOd3s3Yh1zQ,4,Restaurants,Burger Up,Nashville,yelp_masked,metadata_only
+S_y3qzojD6cUHzS69hG-lA,usCSCwbgwZrxJSiuJgxBwg,5,Home Services,Fence Outlet,Port Richey,yelp_masked,metadata_only
+tlIkuzwGaZefnUb9GGSI7A,otRPMUp8wdxFf5KRRvDgfA,5,Shopping,Willow Grove Park Mall,Willow Grove,yelp_masked,metadata_only
+GON0SRunYJnOjppJTZTKbg,L264ryISA13SRLasBDXmHg,4,Restaurants,Nicos,Tucson,yelp_masked,metadata_only
+AOH_1X15gP7oYpj837u8aA,AlH5V97JSAu7AL_xdibMIg,2,Restaurants,Bahama Breeze,Tampa,yelp_masked,metadata_only
+At8kn8pN5FpOH-2ZgvT-fQ,h5nsh79_-KgStYPXFOFf2g,1,Home Services,College Hunks Hauling Junk & Moving - Bucks County,Hatfield,yelp_masked,metadata_only
+1ow7qdJ_CHcn7EoEu6dzmw,G1280tTnHsioeQHTaWyK3w,4,Restaurants,Rock Bottom Restaurant & Brewery,Indianapolis,yelp_masked,metadata_only
+o3-Qf8KphdN6H5I6F_6x0w,ac1AeYqs8Z4_e2X5M3if2A,5,Restaurants,Oceana Grill,New Orleans,yelp_masked,metadata_only
+cfVKVvq_WVoYQQfftDB_Ww,ORVWMFwF5qTWy9Cbahf0Pg,5,Restaurants,Café Adelaide,New Orleans,yelp_masked,metadata_only
+vNTIw7KCKcRi6s9NJPzGTg,L2COUkl21Xdk4rjUx-RyDg,5,Restaurants,The Dog of Nashville,Nashville,yelp_masked,metadata_only
+_BcWyKQL16ndpBdggh2kNA,phP2znMNyNTM-vU9EVGr8A,4,Shopping,Kitchen Kapers,Paoli,yelp_masked,metadata_only
+F9pad7aCg2l7U0yGvxVbBA,Nk-SJhPlDBkAZvfsADtccA,4,Restaurants,HopCat - Broad Ripple,Indianapolis,yelp_masked,metadata_only
+l791o2-DCizTB6S3Y_W0kA,AwPzHlq-2e5NeMRTrXbzig,5,Home Services,Bob's Carpet & Flooring,Brandon,yelp_masked,metadata_only
+6GQ9IpvIL1Q_KEwpAg-PMA,usboz-Sv7B2pHkja1Fvs9w,1,Home Services,Comfort Pro,Tampa,yelp_masked,metadata_only
+RkTfZGAksML93OYzvW4TMQ,q542fY8AV1VjiP7A7z6S_A,5,Shopping,Cumberland Hardware,Nashville,yelp_masked,metadata_only
+7oIHlRZsMU-FFoqARXtH3Q,c1sZ3ZAeQS2ynHoNBjKpaA,5,Home Services,Cutting Edge Window Tinting,Sparks,yelp_masked,metadata_only
+BMeLuHZ_OQCSRqBOZKJJZw,6jgvwFE85C4AQApQRO4qBw,5,Restaurants,Estrella Steak & Lobster,New Orleans,yelp_masked,metadata_only
+EPiNj8uc9-yrShYGF5ILRg,kpCEhNYRJTDlTpG3qH3ELg,1,Restaurants,Lucky Dragon,Gloucester Township,yelp_masked,metadata_only
+OBHZgiyV_qKTYHRJJvICcA,OPYFZTmRJwE4UnLppEZCHA,5,Shopping,Sportmaster Bait and Tackle,Philadelphia,yelp_masked,metadata_only
+d7Mc11oeZ7csVyw3nu2baw,eX1y-liKYdbpX0urIWMiTw,1,Restaurants,Ernie's Original Pizza,Philadelphia,yelp_masked,metadata_only
+B9iPTih0dmpZn6fRyZnLLg,31iz4xZfahMdTUAlfQ5MFg,4,Shopping,Marshalls Department Stores,Wilmington,yelp_masked,metadata_only
+Py6iKMT6kDL4B0slg-i35g,3j4yvGrhfXtQkqpy9xtmhw,1,Home Services,Amos Roofing & Exteriors,Indianapolis,yelp_masked,metadata_only
+5sgWSYx7mE8K2ILnHTYPrA,w7VnmwZ7E6_YDtJUcht3Qg,4,Home Services,Baker's Mobile Aire,Tucson,yelp_masked,metadata_only
+ZQmVK6LhjcqgxGqmjgmpKA,BvZvy_C2Uhp1GWjfGgTsbQ,1,Shopping,Costco,Newark,yelp_masked,metadata_only
+VPSZ8CbXSgwhV_YlqE8oJQ,r2uNRr2oookWMN3TST7uqg,5,Restaurants,Kampong Asian Market Resaurant,Tampa,yelp_masked,metadata_only
+IJJETLhfEVvuUF_UfA7Hug,ijAo-dYWQddjxKJf6EHI6Q,5,Shopping,Recreational Pools Spas & More,Brandon,yelp_masked,metadata_only
+6yiJJBxB6_TiKktGxA8TTA,2CeOmfi_biYRZ6-AJSR-7A,3,Restaurants,Casa Cosenza,Oldsmar,yelp_masked,metadata_only
+m5qDpUSx2EiV8avUgKJciQ,bGoJPcSnPxZUVblY0xBPzg,5,Home Services,Switch Electric,Sparks,yelp_masked,metadata_only
+UzHMi0TfH1Mror5Le7gquw,gD-MhWOJt8aTfs2KeS_eDA,5,Shopping,KREWE,New Orleans,yelp_masked,metadata_only
+ULUa0fQawIzMX2SpcDT9-A,sgcaQWLmcrCyDHL5VHihvg,1,Shopping,Lace Silhouettes Lingerie,Lahaska,yelp_masked,metadata_only
+Jm3bmAnb200H6T0eY9UluA,xSABPmuS0yu3ZrNZG5nUnA,5,Shopping,Tucson Games and Gadgets,Tucson,yelp_masked,metadata_only
+z1hbssfhvQCKF1Yd4DWH0A,VWiGZW8zkQ63AQz2Etyfjg,2,Shopping,Weekends Only Furniture & Mattress,St. Louis,yelp_masked,metadata_only
+VUk3lcb1RzT5QrM6sXtfyw,ut45DX7-QaOWLzYRlBSbGA,2,Restaurants,Blue Agave,Santa Barbara,yelp_masked,metadata_only
+9Ie9yOEEyqWrxK3sb5SNhQ,Px5KQJYrYa3Qx6pSl4CEig,5,Shopping,The Palace Jewelry & Loan,Reno,yelp_masked,metadata_only
+oudPExbW6bzDozRMgEkp7Q,tGQytMbOXDdZS_OSK9hkBw,5,Restaurants,Louie's California Bistro,Santa Barbara,yelp_masked,metadata_only
+b1z4tkTqU4lTh1CIEK1MPg,b0zp6rgcv7ZcjToRoVhcmQ,1,Restaurants,Salon by Sucré,New Orleans,yelp_masked,metadata_only
+kyYz9w_vhlz8s_OoHZJBMw,FxG4XkAbCzH4_mORu5TMkQ,4,Restaurants,Bob Evans Restaurant,Exton,yelp_masked,metadata_only
+h1YgiqxB2XSf2tzYJcVx0g,4TqfdroNe4CqKAn-b4uUIA,5,Home Services,CB Roofing Construction,Tampa,yelp_masked,metadata_only
+n0GGhSxx9n3J5fVZFy_afw,eukRpR47MDH4XXfU_Dul9Q,5,Restaurants,Madam Lu,Santa Barbara,yelp_masked,metadata_only
+iKYmExdbVQOhgfHlAYB2Kw,nK0_T6qBtdESkcqA2bi4ug,5,Home Services,Reliance Moving,Meridian,yelp_masked,metadata_only
+CAs0S2PsdDCGJinDCRO8pw,VCL5PnBmNCT1PzPuWLuMNQ,1,Shopping,CVS Pharmacy,Apollo Beach,yelp_masked,metadata_only
+3wxBeT-gLxpuXrjOdNA2_Q,xLiN8ZqDaTEn0AXdhRZ-Xg,5,Restaurants,Lolo's Filipino Restaurant & Lounge,Reno,yelp_masked,metadata_only
+uxxa8Th96oKICC60Unj_bQ,UL4K6HwcI542imZo1Glpbw,3,Restaurants,Peacock Loop Diner,Saint Louis,yelp_masked,metadata_only
+8bhKhUCpEa5Ugrplbt4cag,gNZC4qA7eMLQpUMeCYPAoA,3,Shopping,Frist Art Museum,Nashville,yelp_masked,metadata_only
+XogL8eho2k3RPwi9SCAjuQ,NucDA-P4QDIztUJIoxew9w,4,Restaurants,Porch & Proper,Oaklyn,yelp_masked,metadata_only
+0Ng6w-j-qyQBFVgTnJY29A,cCQzrZpGZrwH0C4H7dS7UA,5,Restaurants,Crystal Agave Mexican Grill,Palm Harbor,yelp_masked,metadata_only
+qyhEoeGbT0qhYslOocqz-g,iSGHEULQoEIhgHg4LCeMGQ,5,Shopping,Do It Best Hardware Plus,Wayne,yelp_masked,metadata_only
+Quw2mbEuvGqrhvT4M2Qd6Q,KKmK8OJ8I7IPQpNKHt55Gg,5,Shopping,The Camera Shop,Bryn Mawr,yelp_masked,metadata_only
+h4xRTnh4z1lqFNEucbaCmg,C8MCwM5WsuxbB7vmuxhi6w,1,Home Services,Pelican Pointe,Clearwater,yelp_masked,metadata_only
+oQgVGjp9tmYaRFzB-nJ9CA,vfDElzf8RRPWrw7CVTGuEw,5,Home Services,MacInnis Plumbing,Tucson,yelp_masked,metadata_only
+8SvZzRYpz25VquzXOg42hw,xhWSGL8AfOaYLJj01-m-wQ,3,Restaurants,NECTAR,Berwyn,yelp_masked,metadata_only
+urGnh8Eockw-wJ1PgzgY-g,iwrTMBArHOeDTHXfvs5vTQ,1,Restaurants,Marco's Pizza,Tampa,yelp_masked,metadata_only
+mLvpX4djolwMw2DHideiew,a2V8RqAEJxuX-qSEhTF8Zw,5,Shopping,Ashley Homestore,Tampa,yelp_masked,metadata_only
+NE4w4E1mgC5x64QZVvD53g,fN1J6PAq1nRY0fRoUYug3Q,4,Shopping,Warp 2 Comics & Games,Edmonton,yelp_masked,metadata_only
+qHtzckFmtMDxtltxjTGXrA,_NozEKb4y0jkC08DWU8ywA,4,Restaurants,Golden Flower Vietnamese,Reno,yelp_masked,metadata_only
+rwvjE-B0jzV1nzrQCOcifQ,l2aXcsNum8eBgITbWIGAGw,1,Home Services,Make It Work,Santa Barbara,yelp_masked,metadata_only
+dLj78NU8Y44L9aCW_mTKuA,ICShxa66GNvtJOOWWELE5w,4,Home Services,Move IQ,Maple Shade,yelp_masked,metadata_only
+VJg72c6AW2fiW0ZklFJBJQ,G2HoBp20Uj0-yaExS7J44g,2,Restaurants,Chipotle Mexican Grill,Sewell,yelp_masked,metadata_only
+G2GC_bm65qHReCqulmE8qQ,CbIn5Vaua0yoYjD4rt4ojQ,5,Shopping,Peaches Skin Care,Santa Barbara,yelp_masked,metadata_only
+faDT7rb_YKjtY9c5B7prfw,vQ6NtwPQ_aOssw8Zj9hRSA,5,Home Services,Chucks Tree Service,Hudson,yelp_masked,metadata_only
+kGMqEZCAS0UVObGyiffnpg,cw1Zl4UCDt6gQyMayRLV6Q,1,Restaurants,Trailhead Brewing,St Charles,yelp_masked,metadata_only
+_DtQCteMPFnXX_vHDnwncg,w1DzOxD3xYorEPLselD1Bg,3,Shopping,Family Video,Indianapolis,yelp_masked,metadata_only
+QEpNF4Hag6_W9Stc-1Frvg,oPH21WwkupYWZTxd3nRNxQ,4,Shopping,Ashley HomeStore,Indianapolis,yelp_masked,metadata_only
+1OokIJB7rWWUGfaxsJtMPQ,GLiuRMnAAMT_RYYQmG7hVQ,1,Home Services,A World of Tile,Tucson,yelp_masked,metadata_only
+pg2xl978O3gwYyTtdfyJAQ,Y0JF1UN7pfWJ-GuzuVXM0g,1,Restaurants,New York Pizza,New Orleans,yelp_masked,metadata_only
+nWRDqA-XXdju1jOMnN7QcA,ZiQiMlvgk19GrEEkN9kyRA,4,Shopping,The Blind Tiger Cafe - Ybor City,Tampa,yelp_masked,metadata_only
+gf8P_MBafxhw_AbRm7Ca2w,29j5YrDjQ0934KPTEM-F3g,1,Shopping,Foot Locker,Plymouth Meeting,yelp_masked,metadata_only
+6AJe3BeHrCgRTLGFy4EW5w,44KwS2rG84tUt6DFVTVJPw,5,Home Services,Pop-A-Lock Locksmith,St. Petersburg,yelp_masked,metadata_only
+-4mjLXqAoAtQjqDFo9q9WQ,Gw_PUqVT9e4AiC_kj9BJJw,4,Restaurants,Soup Dumplings STL,St. Louis,yelp_masked,metadata_only
+w2Zer8KrPDD8RT1s5jV9mg,y4PxSBhFPrJ2TGaaCLh1RQ,5,Restaurants,Chile Verde Authentic Mexican Food,Saint Petersburg,yelp_masked,metadata_only
+pFV6c5wX5pmJ1whDFX-rxA,ANTj0UD-OS7Zod3mulUg6w,5,Restaurants,Fork & Stix,Saint Louis,yelp_masked,metadata_only
+f9lq4KAus-xCsmJmjXeKVw,z2NIiFtXFRgqqcPkVUso7Q,3,Shopping,Ghossein Rocks & Fossils,Edmonton,yelp_masked,metadata_only
+Zemr8otoe_xhutAI62rWqQ,UCxfP4Lu3SxSh6U2fE8qcg,5,Restaurants,Fishtown Pizza,Philadelphia,yelp_masked,metadata_only
+DrPyJ2RO1VxF2BejN3Bvig,Yv6HUVu7fRMnt_NtGdVQBw,3,Restaurants,Las Palmas Mexican Restaurant,Nashville,yelp_masked,metadata_only
+qxjpCzo37EnqSAQVtCH7eA,BOUmrR6yo4cjeDJn-l_zFg,5,Restaurants,Dream House Asian Bistro,Philadelphia,yelp_masked,metadata_only
+OLGQ7alK4VKl3YdQk6UF5g,hKzMD-okmcr6gfGG85SptA,2,Shopping,Fairmount Hardware,Philadelphia,yelp_masked,metadata_only
+GqPMNFeJ4Ta2MLq2IPW6rQ,5MusOgK528q7uyGw0H9MVQ,2,Restaurants,Boston Market,St Petersburg,yelp_masked,metadata_only
+a-Z3HSdECIJmlmpEpsC4Sg,4oVEL2nKj3NNr8aMng3nRA,2,Restaurants,Tacos El Gordo,Kenner,yelp_masked,metadata_only
+x0-kpHIgoT6VJUt-ghXHaQ,tTc8NfG453HpwgrqJbfxLw,1,Home Services,JG Estates Collection,Montecito,yelp_masked,metadata_only
+xI8haGDV4qmrf7TRnDS8PA,ZpStk-XxNDmQR5VxT3LkrQ,5,Home Services,Jasons Mobile Locksmith,Spring Hill,yelp_masked,metadata_only
+3ulvJJOOLqKGj4HP809pmw,ApZgrK_HgiR7PUBVsaxZEQ,4,Restaurants,Dimaggio's That's Amore,Zephyrhills,yelp_masked,metadata_only
+myVIGWO0Xfq8Dv9Ck6fcWw,yS1bTWbzDIgYmOMDo0fN-g,1,Home Services,Bienvenu Brothers Enterprises,Metairie,yelp_masked,metadata_only
+bGjjXHdlIJSvfHEq497OYw,rnYZY-xF7qmBCAXKY19LqA,5,Shopping,OneCupJoe - Bensalem,Bensalem,yelp_masked,metadata_only
+X_dkwy4Z-257Ngy8O2HUaw,fshdUiudX3YrEUSwZmN3jA,1,Shopping,Clarkson Eyecare,Rock Hill,yelp_masked,metadata_only
+Uy6P2Uw2UCzmy_dv9gwXVA,jEpTPqsOxic63LmQpGX76g,1,Restaurants,Country Flame,New Orleans,yelp_masked,metadata_only
+7abzFNmve7Py-uyBR1oggA,RJVV92r4IFRRRPDlYQQ_9Q,5,Home Services,Cody's Appliance Repair,Eagle,yelp_masked,metadata_only
+ResWQjYyq7FRQQvgqJxSOQ,3ovV2S7XEAOEk8hCdYKhOA,5,Restaurants,Hi-Pointe Drive-In,St Louis,yelp_masked,metadata_only
+uZ8UQtL2ZESpUKEmSzfzgg,PZPd6vxu17v4aVlDhyJjOA,5,Home Services,Qualitech Heating & Cooling,Huntingdon Valley,yelp_masked,metadata_only
+Tk48leyi_SGaK7Zw9uH2lg,q4G_M78pzR8ycGWvLfrY3w,5,Shopping,Performance Bicycle,Indianapolis,yelp_masked,metadata_only
+GpgjFXLP3zAPPHcIUXIRRg,x_teiEdMOErcpAmqisUD5g,5,Home Services,HDTV City,Tucson,yelp_masked,metadata_only
+9L1lm6arWP5-aHJZq5FoOA,AQ34bMhOZRh036-tJPqCng,5,Home Services,OBryant Locksmith,Meridian,yelp_masked,metadata_only
+lG21SAS-LsA0hlBZI8nCCg,V66EXhrxKanesMhoOqsORw,5,Restaurants,Shorty's Sunflower Cafe,Pottstown,yelp_masked,metadata_only
+1AjlElMxZbkWY6xkSiY0jg,DveLJu6Wo8UCunM7iarKhA,5,Restaurants,Tredici,Wayne,yelp_masked,metadata_only
+WwzkUsb94ii2XY5k5WzENw,9ZlR8Dv9nNJ2VeCsrLuzNA,1,Shopping,CVS Pharmacy,Spring Hill,yelp_masked,metadata_only
+zMswiS5lon9_PbBANughsg,aJX0yC1NasUpOMa9CkSekg,1,Home Services,Bekins,Indianapolis,yelp_masked,metadata_only
+AAZD6kF95SKpjJZzueCtpg,xhV3myCGpRXjF6pfAwBIRw,5,Home Services,Crossfire Painting,La Vergne,yelp_masked,metadata_only
+tYkgxmkBEDdTTnraWPpA8Q,j352GcMs_tju7dz0mtntKA,5,Shopping,A Little Taste of Cuba,New Hope,yelp_masked,metadata_only
+3aO7_-G9DyVbeQ9ehOjK-A,k3DmkNWPy8af6J538zwYJw,1,Shopping,CVS Pharmacy,Philadelphia,yelp_masked,metadata_only
+kc2I-zohzVr5bGofG6QUbw,M1hsyjJDdQQeNP164FJ1pA,4,Restaurants,St. James Cheese Company | Uptown,New Orleans,yelp_masked,metadata_only
+JROiWNddub_FLcnn95pP5w,gQRmDtfYFjGQz4yXVf_MOw,5,Shopping,Antique World Mall And The Annex,Boise,yelp_masked,metadata_only
+dfoVrfxTk5TNC2uEJt0oSg,6Cs52T0ItZ5TQ5Qx-UGaMw,5,Restaurants,Baja Cafe on Campbell,Tucson,yelp_masked,metadata_only
+iOnTw66MvStkGi5sQLPoig,ySRkAFddd1tCUzRDjbECdg,4,Shopping,Santa Barbara Night Market,Santa Barbara,yelp_masked,metadata_only
+x5xjErjg88EJg3EZQ1FxAg,HSHEwDpzYdeL3aT1zB41YA,1,Shopping,Restaurant Depot,New Orleans,yelp_masked,metadata_only
+iSVoIzdhgBr2R67yHd9Ilw,ItrUcS0vyhVzcRrEWHHK2Q,5,Home Services,Fish Window Cleaning,Collegeville,yelp_masked,metadata_only
+qCI8d-z7h7i_p6sCi6R5Eg,XhoODVSS1ri5Mr6yUB7hWw,5,Shopping,Artisans On the Avenue,Philadelphia,yelp_masked,metadata_only
+ZQkOLO-Mz311NWC_moJ1lA,4csoz78GQbCFvb8iAXxMaQ,1,Restaurants,T G I Fridays,Nashville,yelp_masked,metadata_only
+dcnfb2YFhkMs05f5ef7O5Q,r0pr17fTlwAThRcoOAeY_Q,4,Shopping,Davidoff of Geneva,Tampa,yelp_masked,metadata_only
+NkTiRgl8I_LggwoVHaK_Ew,Ui6AtphljlMvlutaw0VNWg,5,Shopping,Rooms To Go,Metairie,yelp_masked,metadata_only
+jbSQGG1ukh7qJquEFTk_gQ,p_qSQwShIgQnNxGcajI4-w,5,Restaurants,Oxford Exchange,Tampa,yelp_masked,metadata_only
+a-1leWiYL2_JWNfQiY86Gw,su8yXzu6GRe1dW6Pt_VMGQ,5,Restaurants,Even Stevens Sandwiches,Tucson,yelp_masked,metadata_only
+1WEHUvZ2Qqlc46_qHsOOFA,EzM6_WoxrBhgIJkWj8--rw,5,Home Services,Pressman Home Inspections,Levittown,yelp_masked,metadata_only
+yp7Ie-RfDAllHpJcTni1rg,Sy_jZBY89Z7-r23NVtGlEw,1,Shopping,Wholesale- Rivergate,Madison,yelp_masked,metadata_only
+SEhK1KD9P50ihin362f8vw,3w9fO3Ph-Re4pd6O-ioPkQ,5,Shopping,Creve Coeur Camera,Creve Coeur,yelp_masked,metadata_only
+udYT0mQTH4Ag9BfSOXfesg,DEC32UMBr9G2C2u0kq-Uqw,5,Home Services,Ideal Home Solutions of Florida,Saint Petersburg,yelp_masked,metadata_only
+884iXHA43dlaKb43MeVTsA,GROg6x3Lf-Tp3TgiTtYsoA,2,Restaurants,Dave & Buster's,Philadelphia,yelp_masked,metadata_only
+G98twXCM6UDq8wdZio3CQw,IrxuSCpiMV_0NnMZu1oPxQ,2,Shopping,Boot Barn,Tampa,yelp_masked,metadata_only
+PTV87dP5rbjeWXF-kHu6JA,L-oTEcGhDpiM4oUtAb5JSw,2,Home Services,Ark By Korman,Bensalem,yelp_masked,metadata_only
+i11CILB40euGcfN4oKfjEA,1XGwNdBRo_D-4hBkWH_umg,1,Home Services,CenturyLink,Tucson,yelp_masked,metadata_only
+j7MWMYnIEy1kvnScKLaeSw,uhZX1UXYhtpw3CKn7Tl_6A,4,Shopping,Westfield Brandon,Brandon,yelp_masked,metadata_only
+jPLn_QfZbVQZks5WpLccrA,c6r29yLfVhZaSyrtsNVLRQ,5,Restaurants,The Palace of Indian,Philadelphia,yelp_masked,metadata_only
+3coyWcXt9OWxKDwSuf4now,5KX7HwNWtFDfG079xyF4OQ,4,Restaurants,Los Portales,Indianapolis,yelp_masked,metadata_only
+8q3gj8LR78-EB7uogb3nWg,MMRRS6YhVRx_iN5-JhMRYg,5,Restaurants,Han Dynasty,Philadelphia,yelp_masked,metadata_only
+XUiYaWlAj2Vghz39lqkwFA,XEQp7kQVLJNXOXs5i_pU-Q,1,Restaurants,IKEA,Tampa,yelp_masked,metadata_only
+pQFyEVvD_fvQRR12ea7kUg,3tf6oHkhN22mqFNMSPsZlQ,5,Shopping,Flying M Coffeehouse,Boise,yelp_masked,metadata_only
+ShJ2adk_ZAUshsUwysQ5Tg,vlO-vrhHcS2GJLumES4tyg,1,Home Services,The Home Depot,Folsom,yelp_masked,metadata_only
+Mx7yyAE4JilarSbfBTNiOw,MtZ4qZwhgD4gidKWWBzKTw,1,Home Services,Thomas Edison Electric,Philadelphia,yelp_masked,metadata_only
+fXRz2L34gX8w4PR_iPon1A,DmMGSnFB_vq6KB-i146K_A,5,Shopping,Phone Repair & More,Zephyrhills,yelp_masked,metadata_only
+A6DA_eUD3_cu06C3pVjzhg,gc8nLHXxV0RS_aXTHfWYPw,2,Shopping,Macy's,Brandon,yelp_masked,metadata_only
+1HM81n6n4iPIFU5d2Lokhw,NHwzacm-5CAw1ZAxySbhPA,3,Restaurants,Vinnie's Sports Bar & Grill,Gretna,yelp_masked,metadata_only
+0iqE1-VmL0k0ogIe2QGqAg,nC6hTeBopxLfv9IO0hlDLw,4,Shopping,Fisher's Ace Hardware,Havertown,yelp_masked,metadata_only
+itxsEqrAgtkMLYQrgOHLuQ,71YX6of9XbqoEV2EbhVXPA,1,Home Services,Sandpiper Property Management,Santa Barbara,yelp_masked,metadata_only
+MxP3MTTQT8pKkgDooKGwYA,jEpTPqsOxic63LmQpGX76g,1,Restaurants,Country Flame,New Orleans,yelp_masked,metadata_only
+AvfSpdG4-zY5YshxghUZJg,xX5X62eyo8OkvmhoI84tjw,5,Restaurants,P's and Q's,New Orleans,yelp_masked,metadata_only
+EQwcIP25gW3DyMUixBtJVg,n3ner0tWOquLkiGBKuSnVw,5,Home Services,Just Water Heaters,Tucson,yelp_masked,metadata_only
+1X_q7RVSXXL65MFNfgf4dQ,HYW7YglTq-O2xv0j7k_9mw,5,Home Services,NCM Painting,Sparks,yelp_masked,metadata_only
+pjMdc4QN_9O87XH6-QeQUA,M35BYETJon2nKyim2lxRZA,5,Shopping,Gainbridge Fieldhouse,Indianapolis,yelp_masked,metadata_only
+YRA9uEyXUypT00uuSmMEog,qu0vPdKO4NN9Ucs51-BInA,5,Home Services,Philly Maid Green,Philadelphia,yelp_masked,metadata_only
+bydxGD_vFvtYsPuFE4Dnfw,lFTfSKKwouxn05_F4PGGsg,5,Shopping,Kusturiss Jewelers,Philadelphia,yelp_masked,metadata_only
+YqafaioKZUImuTWri16jKg,d3tBflxYbtwI4uwTqLI2Vg,5,Home Services,Sanatoga Water Conditioning,Pottstown,yelp_masked,metadata_only
+C8fuDFE-MZWOTOVv9U6ZXg,ixROUxJqrczeYUT0z0MCHg,5,Shopping,Taste Wine Bar & Retail Shop,Santa Barbara,yelp_masked,metadata_only
+Cwy-BGZO2sraN5MFrxw5Ng,4iQn98NQ8ksw9rdyqCRKXw,1,Home Services,Castle Roofing & Construction,Clearwater,yelp_masked,metadata_only
+j4UkclJ9Hpd6j4vu9p6MSA,-K0LoSCfh8i5U_y53Krepg,4,Shopping,International Plaza and Bay Street,Tampa,yelp_masked,metadata_only
+wJ57oQxkmdN2Milto9nOmw,HcEOK1WiOpHvhZtp7PkRmg,2,Restaurants,Salsa,Nashville,yelp_masked,metadata_only
+HKIFN7bin1aKtQZ9k9tRlQ,YQT53_5tc_sp3_Xp4c5Ehw,1,Restaurants,Takamatsu,Tucson,yelp_masked,metadata_only
+kVPBO3q-17qFjy4wunilJA,vWouMwwOkvJs3SgnEK79CA,4,Home Services,Pixx By Sixx Lock & Key,Tucson,yelp_masked,metadata_only
+iJnzniiM5pTcD0b5PneTfg,8QKDQTm76m6BjPO6MtCYIA,5,Restaurants,Sherwood Cafe Family Restaurant,Indianapolis,yelp_masked,metadata_only
+VNFHkUNZkn9-Oi1CLgHBwQ,UrSj-PThC681ei_iIAAwMA,4,Restaurants,Miller's Ale House,Langhorne,yelp_masked,metadata_only
+krXiWgz7XItSvjd_tQ6Idw,ANTj0UD-OS7Zod3mulUg6w,5,Restaurants,Fork & Stix,Saint Louis,yelp_masked,metadata_only
+s-wU_wvPmz1QsYYzeXSYdA,KdvvcPL7xxl6Xmy1OpDczA,1,Restaurants,Happy Star Restaurant,Feasterville Trevose,yelp_masked,metadata_only
+1z7nes1TUOD1yVsosrt2kQ,gTC8IQ_i8zXytWSly3Ttvg,4,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+N3IgAoknC3yNXrXtwtBHNg,eM0p8P_WCJK-sHcgY7aXLQ,5,Home Services,Adelphia House,Philadelphia,yelp_masked,metadata_only
+dO67MbPZICWQKHMATUaZXQ,TQYLcJRsU1weXSS4DiXTtw,1,Home Services,Intel Lock - Tucson Locksmith,Tucson,yelp_masked,metadata_only
+3Lnlm5a4hVK4kpkupAKMwg,RH4rfcHnWczUOlEpVk3kRg,5,Home Services,"Attilio Plumbing, Heating & Cooling",Norristown,yelp_masked,metadata_only
+_bB3TfHk8HfHfBJE1HQDaQ,DUH0qc16z5NDcSSBXLEO4Q,1,Restaurants,Wolf's Superior Sandwiches,Aston,yelp_masked,metadata_only
+465PAXGzPpLuYwnsUh6cKQ,47it_Gt40_naPJkq68_F4Q,5,Home Services,World Wide Land Transfer,Trevose,yelp_masked,metadata_only
+ighIPLNSSdP3i1_TKoMnXw,29bagc05pAvtSe5N1l2q5A,1,Home Services,Towers at Wyncote,Wyncote,yelp_masked,metadata_only
+Nlpt2Tp-c_5XomL2P0Yj8w,qA7OAJiAw1-l6bw5azg4Ow,5,Shopping,Savoie Fine Jewelry Appraisers & Consultants,Metairie,yelp_masked,metadata_only
+QbblBoWd6CAQs0Nzsvu_7g,Btf8OU-KD-0YTzgY_QkJUQ,5,Shopping,Publix Super Markets,Dunedin,yelp_masked,metadata_only
+SqfK0bLglmyhvgVU-oaRFA,g2zwbLIqxtN9nGGuL43trg,5,Restaurants,Pizza Brain,Philadelphia,yelp_masked,metadata_only
+0s5IHIFsoAh5ooBzY2U0nw,APE9IuXNLaFsuYXJONlV-g,5,Home Services,Wes Carver Electric,Lansdale,yelp_masked,metadata_only
+aCT5tLjCrNdJazQ5kDECOg,YJQwEhva0bSCt3HfLiy9gA,1,Home Services,Carlos Carpet & Flooring,Philadelphia,yelp_masked,metadata_only
+LdPsa3EiPjQlhDgT65Qshg,r9LCxsAOacmhtKutvXZSOg,5,Shopping,Cell City,Clearwater,yelp_masked,metadata_only
+PhskSStCg8nyJOsVqOeTTg,gTC8IQ_i8zXytWSly3Ttvg,4,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+CFdSoI674_4KaVFw3LKtFw,wo9kN5iSlUNG6HIH7OLurw,5,Shopping,Trader Joe's,Brentwood,yelp_masked,metadata_only
+t7-NoP4xeKAxVgVv7QKmjg,NqMRyM39K87frumPIJDekg,1,Home Services,Sensible Home Warranty,Sparks,yelp_masked,metadata_only
+8Q8PrCLCKpxXIthfQ9iMnQ,dDMJ-H6e_RvoxwoXai79Rw,4,Restaurants,Sapporo,Gallatin,yelp_masked,metadata_only
+fs5bpfk-2pvq2v8S1De5pQ,8vssmQoUriFOtv1dmzAekA,4,Shopping,Super Fresh,Philadelphia,yelp_masked,metadata_only
+FrlBtCFv-vE-Bo5KFtniiQ,7e70D7rOjTJwPnDgV9OBdg,1,Shopping,Batteries Plus Bulbs,Tucson,yelp_masked,metadata_only
+GA4nsXBduP160kRKEsKD4w,H6N2IBZk3Xq6_xqSE7l2jA,5,Shopping,David's Guitar Loft,Webster Groves,yelp_masked,metadata_only
+L1xPC8Ep0W_xFzp5pclBvQ,uhZX1UXYhtpw3CKn7Tl_6A,4,Shopping,Westfield Brandon,Brandon,yelp_masked,metadata_only
+YJ4zqGEskabyFk4g3GU7wg,7UXkPJZykP-EEsIfw8DH_Q,4,Home Services,Pell Tree Company,Norristown,yelp_masked,metadata_only
+aKJG-89avlOzV85uh2G1Tw,ic3dVPD4Gskl5URkDeSNBQ,1,Home Services,Titan Moving Group,Ridley Park,yelp_masked,metadata_only
+yxrDIW0b823PhQTZ0Q1KcA,xWROwNKAviXeh7vjxe9D8A,4,Shopping,SEPHORA,King Of Prussia,yelp_masked,metadata_only
+GwvH_Al6kqVmX8_gB607TQ,_qgqa4X1OiMLqub1hHaMjg,5,Restaurants,Res Ipsa Cafe,Philadelphia,yelp_masked,metadata_only
+viJ8xKJo9GUnInNYF9qoTA,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+E08kDfOTSQrW2MCpa-ydKw,PZPd6vxu17v4aVlDhyJjOA,5,Home Services,Qualitech Heating & Cooling,Huntingdon Valley,yelp_masked,metadata_only
+fS0cffcAS5kDmrd59Cy_4Q,8vssmQoUriFOtv1dmzAekA,3,Shopping,Super Fresh,Philadelphia,yelp_masked,metadata_only
+8K3oaVJmyij6vtkeZFXVpQ,4bUlCt67kP42CK9sVujFCw,5,Restaurants,Kaffir Thai,Palmyra,yelp_masked,metadata_only
+W04RUuzT-dPp7adcLXY--w,Q0KUiu3fsNkmLQa781EyiA,5,Shopping,See's Candies,Tucson,yelp_masked,metadata_only
+n3e30xCMm1gzCv9JBwYmdQ,x3HA6SJmjFfvqw0JYFnEQQ,5,Shopping,Studio G Vinyl Records,Tucson,yelp_masked,metadata_only
+7plIb3sfE2UG_5fcINoImg,Vw7dJJFqzLgxEsneIvmy1Q,5,Restaurants,Aqua Malaysian Thai Cuisine,Philadelphia,yelp_masked,metadata_only
+eQB-zeNwKOGk3F1xLQDp5g,DKXeB-JIou5XPI49CzITuQ,5,Restaurants,China House,Philadelphia,yelp_masked,metadata_only
+FdIiFCp5vPcFyWGn6_qf-Q,6Zfth-VaFi4vJk79u5ZKCg,4,Shopping,Marshalls,Indianapolis,yelp_masked,metadata_only
+0IWrsMDxgx_ycXksKO7dJw,mM2jZf57wM-L5sFgdT6ALA,2,Shopping,Fielder Electrical Services,Saint Louis,yelp_masked,metadata_only
+UUzcA2YgrkgeM3EqIikvkQ,LlyUylPsVTOJ9P0Sk4_kag,1,Shopping,Store Supply Warehouse,Bridgeton,yelp_masked,metadata_only
+BDXMf2LCMdcfZBY3N95yXQ,p0TrGmm-DWOEi-lDIG08Zg,5,Shopping,Sierra Steamer,Sparks,yelp_masked,metadata_only
+xeM0SJXy6Wg6nWLJMx02Ng,CWFJQovcmOCLzfwdeOuOag,1,Restaurants,Go Game On!,Sparks,yelp_masked,metadata_only
+BD679JjkIPNjwd_Nbmc5RQ,6AteWb-K1IHu1jzeFw4KJg,5,Home Services,American Craftsman,Gloucester City,yelp_masked,metadata_only
+2BCqTs3dpcqAS6OOkaqYVA,gTC8IQ_i8zXytWSly3Ttvg,4,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+JMIWwnvvHpXflUL05BfOiQ,IFRZxJeTb_2GbclWpz0NTA,5,Shopping,David's Bridal,Boise,yelp_masked,metadata_only
+oOnC4B2bnIPvCCG_UQ0QNw,sSb9OJgOjN3WWtvcryUZ3A,5,Shopping,Phone & Wireless: Verizon Wireless Premium Retailer,Goleta,yelp_masked,metadata_only
+XJhrPw_MnYGlq2FB_hIOaQ,DKRIko577clyWrs-UMtgdA,1,Home Services,Benjamin Franklin Plumbing,Tampa,yelp_masked,metadata_only
+JBHplygFzRN8j9GRmKjPGQ,DcBLYSvOuWcNReolRVr12A,3,Restaurants,Drago's Seafood Restaurant,New Orleans,yelp_masked,metadata_only
+mgvZlSVJ3Bf-MvTYJBD1Xg,p5vXh4coRM5FOGURKZ8Vhg,1,Home Services,Grillo Landscape Solutions,Sparks,yelp_masked,metadata_only
+MUwjL9WEJwd-cOynEWFM4g,arp-UJ5f0kMN47oKuMak3w,1,Home Services,Prestige Property Management,Tucson,yelp_masked,metadata_only
+nbHQWqf-ZIEvyLRNuVGtRw,jzJFNXrHorEnv0FqtB0fTQ,1,Restaurants,Subway,Reno,yelp_masked,metadata_only
+n30mcJCZ8CBhb9YhaF_FHg,X7ozPeyd4vpk4QrGR5X2fA,5,Home Services,Two Men and a Truck St. Louis East,Collinsville,yelp_masked,metadata_only
+LsiIlOTD2QYeTDwmsHOnZQ,dDW8QCJZRBqH4jskKoszdw,5,Home Services,Brian's Heating & Air Conditioning,Santa Barbara,yelp_masked,metadata_only
+FRs5P88GV0Ur9nvbs1K2ZA,S6ACtNZ5wY0EjmK07iWUgg,1,Restaurants,Iron Hill Brewery & Restaurant,Wilmington,yelp_masked,metadata_only
+68GYeSXtir-OOtd7kttHcQ,KiCkkfR1etXifbvjfDUVzA,1,Home Services,Amerifence,Indianapolis,yelp_masked,metadata_only
+wDBb6S2ySOSMyhIXchtkEQ,PTF-ypeXzzTqs0kYhyPFUA,4,Home Services,Lowe's Home Improvement,Zionsville,yelp_masked,metadata_only
+TykwXttBb0vX93IZQLU01g,D5RDka6wommjAj5U7wq8TA,5,Shopping,Famous Tate Appliance & Bedding Center,Lutz,yelp_masked,metadata_only
+1Yf5UOFuTjEc4rVs6j4aHQ,UMSv4zs3lhXd6Ir0Mn-zjg,5,Home Services,Evco Interiors,Reno,yelp_masked,metadata_only
+KDx44qQVaxcpRv86CwnXTg,pym7c6ZFEtmoH16xN2ApBg,5,Restaurants,Katie's Restaurant & Bar,New Orleans,yelp_masked,metadata_only
+svbh06WbBkzOiaArDZUQsA,4NtXN1fEoNKO9fNxSoy9Zw,1,Home Services,Pak Mail,Tucson,yelp_masked,metadata_only
+KcmoDbZheu5xVthP1poE7Q,F1UxFp_b7Gdi-OGERx1jow,1,Restaurants,Red Lobster,Brandon,yelp_masked,metadata_only
+wkXvhdOm4WadspTefYDO_Q,h2zPyUk4k6njRsdumJfwew,5,Restaurants,Olive Garden Italian Restaurant,Indianapolis,yelp_masked,metadata_only
+iT1AA74QFn_a0Xq9-ggSGA,xOiELE7YH9g7aCemZAtGvg,4,Shopping,Academy Sports + Outdoors,Gretna,yelp_masked,metadata_only
+m61sAybeT8pjZDu0tz0qjQ,VaO-VW3e1kARkU9bP1E7Fw,5,Restaurants,Felix's Restaurant & Oyster Bar,New Orleans,yelp_masked,metadata_only
+Vf1J2Vk1vvSk4TChtBv4Ng,00aaa9DRWyK3jpG76gbk_w,5,Home Services,MaidPro,Newark,yelp_masked,metadata_only
+Mz_pSuy4okwrd-gFkeOd4w,7dsH7NKS7ogm0PclAicpEA,1,Shopping,Electronic Express,Franklin,yelp_masked,metadata_only
+z9kvYf4-iWyJF-EM4AjDlA,_4_qlN7JR4wCRRjkSysk1g,1,Shopping,Godby Home Furnishings,Noblesville,yelp_masked,metadata_only
+mLLRm9JhX_AOb_jqamo-uQ,1FD1xe-CaYgDFJTV6VJBvA,1,Home Services,Desert Sun Moving Service,Tucson,yelp_masked,metadata_only
+8qjXv8tAjdlM6gh0T1Wybw,shWeoleJWUr7jsMyheAyVA,4,Restaurants,Pagano's Market,Philadelphia,yelp_masked,metadata_only
+Xm6JQ5Vgbfhqn6s-4RoMrQ,0dGIwz_rEIaeJ_J5Q32jbw,5,Shopping,Ray's Jewelers,Saint Louis,yelp_masked,metadata_only
+TS6PF902hJXd9rdFXnK0gA,oqWszq0ldvnBMqV2_KwVsQ,5,Shopping,Hudson Square Furniture,Hudson,yelp_masked,metadata_only
+M25dmH49fEG8QMQ7-539zg,YzZBuoFke7eO-FjZzML2BQ,5,Restaurants,Potwhale,Tucson,yelp_masked,metadata_only
+gBpxjo01cpY_5stvzru46Q,2fixsNXTvNZiNLjuAkNzyQ,5,Shopping,Imogene & Willie,Nashville,yelp_masked,metadata_only
+saooOqCMJfLMhb09BfMIEg,GSiZfdrbw72LF1D2xTaTzQ,5,Restaurants,Mission BBQ,Tampa,yelp_masked,metadata_only
+goySBsZ3QJfSaElPIDIzLw,ME7nOO4hHoCwkbssGqsyPA,4,Restaurants,Blackbird Pizzeria,Philadelphia,yelp_masked,metadata_only
+uYFcjKAq0qXgBo6nUlBjtQ,eWJEGow3aSsbCt0TZxGbaA,1,Shopping,Defensor Tactical,Valley Park,yelp_masked,metadata_only
+Am_G2m0pwVrEg9AoUp5tow,mzFIAmpX1Ef83Djqs19vZQ,5,Restaurants,PaperMill - Fresh Asian Kitchen,Philadelphia,yelp_masked,metadata_only
+-m_8jTd_vUuwAIsviAKzlQ,q1F12oT8WW7NXzI3KNpRwQ,2,Shopping,Cigar Factory New Orleans,New Orleans,yelp_masked,metadata_only
+cgnFnoI45hfS8LJ2236uvA,bI_Ha1qd1MLX-T38yXDqNQ,5,Shopping,Deptford Mall,Deptford,yelp_masked,metadata_only
+cJo1NZedwqgbIHMLU6Iqkg,YRnOLFnsKOSnICUgC78qsg,1,Home Services,Fence Outlet,Tampa,yelp_masked,metadata_only
+xFAv-rvV8axTBUaIbrndVg,QPRCLck-1QPxyW-ekSZKhg,4,Restaurants,Bandana's Bar-B Q - Fenton,Fenton,yelp_masked,metadata_only
+WxfcSFiz7U8roEBcZ21JPA,TI-DhwrYqgCjRclPzYbjvg,5,Shopping,JG Sewing & Leather Repair,Shrewsbury,yelp_masked,metadata_only
+sPFBho_Dy7DgjX6Alv52MQ,h7gZs9RVdTyaO9CmblOiEg,1,Shopping,Eye Associates of Pinellas,Pinellas Park,yelp_masked,metadata_only
+leMOR7VSm5z-0r60iJ90EA,BTb19qF2-xFkYe3aGlH-Dg,5,Shopping,Goode Deals,Tucson,yelp_masked,metadata_only
+WGJr-acDusq1Ll85SNuzPQ,mUrTR_JyWnQBCdpluZai8g,5,Home Services,Lauterborn Electric,Philadelphia,yelp_masked,metadata_only
+rVvDOZSTK3pEL_5fvHwUVg,-ad35BhAZvtgrccfWI2kuQ,5,Restaurants,The Chattaway,Saint Petersburg,yelp_masked,metadata_only
+hU2YIgntwwmnF3Jx1M9Hgw,gYD5Hf8CeM7R_J8Ytw43nQ,5,Home Services,2116 Chestnut Apartments,Philadelphia,yelp_masked,metadata_only
+n7d2jKac2I_7ay998_Ewww,QXJR1j949PHnH9ImB6xUcA,3,Shopping,Londonderry Mall,Edmonton,yelp_masked,metadata_only
+e2qUETXjFm0pHGhNFuZKNA,tVTMeplDBOFAa5ayvEcwGw,3,Restaurants,Two Guys From Hong Kong,Reno,yelp_masked,metadata_only
+It59_hja-5ppJUNFxor9gw,PiQVIJI92Z9O37jg9YMyPw,1,Restaurants,Hart's Tavern,Lahaska,yelp_masked,metadata_only
+vPRCm9Lp8TPOhO-PNTZ0fQ,sCP29PznHF484pe-xAD0Sg,3,Shopping,Benefit Brow Bar at Ulta,Plymouth Meeting,yelp_masked,metadata_only
+lfS1xEEp_bH0r7T5RnhqjA,JBtUw3CRROpcCor3ILdfWw,1,Shopping,America's Best Contacts & Eyeglasses,Fairless Hills,yelp_masked,metadata_only
+jB3wFca1u0_Hvg_Unh9aJw,0z2hoFgk7-XFsLTuUG6Axg,1,Shopping,LensCrafters,Hendersonville,yelp_masked,metadata_only
+uqx5ddlMiWaJ1HV2zypBJg,qDBX-cg9Xhzz702eKQVupw,1,Shopping,Vape Horizon,Edmonton,yelp_masked,metadata_only
+RQ_WHYJ9_rDlSsbgxTqZPw,yzpjPNo6AT5DrmruWwOyuA,5,Shopping,Blue Garter Bridal & Tux,Sparks,yelp_masked,metadata_only
+bmflu-jm1OPi4Ntxwfy3bQ,A9r8bhxPtGgBYUjLYpLgiQ,1,Home Services,The Heights of Collingswood Apartments,Oaklyn,yelp_masked,metadata_only
+LKRHVgp79TrvZqkcJJ16Fw,JBQFWXXdKX9YKK1p3QI49w,4,Restaurants,Swezey's Pub,Pleasant View,yelp_masked,metadata_only
+G6Mc8Ku5sVJcxHlZTZ6fNQ,J0joPXxmN-_9Lzafspqdbw,3,Restaurants,Peg's Glorified Ham N Eggs,Reno,yelp_masked,metadata_only
+L27OShvycGmVOkAxD1h86A,XqQHjdw4DYejB37JXY8QYA,5,Shopping,Computer Pros,Nashville,yelp_masked,metadata_only
+V2cfHItDAqqrecpQ0-LV0A,RJcebZaCHrya1ElXqgeFhw,1,Shopping,Cowtown Boots,Tucson,yelp_masked,metadata_only
+m08vdYzEArg-drckCMMGOg,KIVjRuc51wB4Jp5VZG6L6Q,1,Home Services,Platinum Roofing,Bridgeton,yelp_masked,metadata_only
+mqQXUaXBnsedIjS_qvkFJw,LqNeLawIfB1w0zPXKK8nHg,1,Restaurants,Holland House Bar & Refuge,Nashville,yelp_masked,metadata_only
+uUxpjWgR7KItzITzTpYi0Q,F3f_EEY7gdivYvtDc__Hsw,5,Home Services,Cook's Heating and Cooling,Philadelphia,yelp_masked,metadata_only
+vQ0ydVZu27f9k6TMJK_yWw,XqQHjdw4DYejB37JXY8QYA,5,Shopping,Computer Pros,Nashville,yelp_masked,metadata_only
+bOB-caNmcN4phCWe0Lkc-g,21HJH10HujCUvkl37587uw,5,Home Services,Andrew Gismondi  - Keller Williams Philly,Philadelphia,yelp_masked,metadata_only
+xqn3yyvregkgOnBWPTeSVQ,lzRFYVbAtqgaObvzYoXqhg,5,Home Services,JetRoof,Cherry Hill,yelp_masked,metadata_only
+y_ep-doTRK9wxAsYdo8ghQ,mFtAM2b3eUIT1v9I0OonMQ,4,Shopping,Walk A Crooked Mile Books,Philadelphia,yelp_masked,metadata_only
+qxnaycgUYabHPUrp6HLdbQ,Jy1ivHnSRtNNA6snZSAKBw,5,Restaurants,Twelve Mile Limit,New Orleans,yelp_masked,metadata_only
+4PCOGdYFZ76jBqwuaqLeJg,ac1AeYqs8Z4_e2X5M3if2A,5,Restaurants,Oceana Grill,New Orleans,yelp_masked,metadata_only
+KuLSk4xfWAK6YWpDYaUfFw,Cls83yBk3rWusKdshSCUPw,2,Restaurants,Emeril’s Table,Kenner,yelp_masked,metadata_only
+MPCCWXImLQaOCGRoTzRedg,c1sZ3ZAeQS2ynHoNBjKpaA,5,Home Services,Cutting Edge Window Tinting,Sparks,yelp_masked,metadata_only
+niuhDU_HxYsHg24sCPXP5A,7edwP3JY1SaIW3zr8pvL2w,5,Home Services,Smith & Associates Real Estate,Saint Petersburg,yelp_masked,metadata_only
+S_WsVepBTZ6RzWM5SQkTyA,n3ner0tWOquLkiGBKuSnVw,5,Home Services,Just Water Heaters,Tucson,yelp_masked,metadata_only
+Hcfedehqk0yWS6FI_Jgggg,auC7aPGVhiY3b6fFxMz4wQ,2,Shopping,Blossoms of Cherry Hill,Cherry Hill,yelp_masked,metadata_only
+cSrSyTrCLqaK0sJddq1qjQ,EzM6_WoxrBhgIJkWj8--rw,5,Home Services,Pressman Home Inspections,Levittown,yelp_masked,metadata_only
+6sY8mDFhN7wiM75sTGKHsQ,cCIipUy2DdUS47MawgjMAw,5,Restaurants,Smyrna Bowling Center,Smyrna,yelp_masked,metadata_only
+rzYMCAygc_hHrWaUwDfNZQ,fchpEk-UJf_AUz-51LEidg,5,Restaurants,The Cheesecake Factory - Reno,Reno,yelp_masked,metadata_only
+pXUOvzdlehibCMpQpqHQcw,aphcXbAmgRATbeWO56NXgQ,5,Home Services,Penrose on Mass Apartments,Indianapolis,yelp_masked,metadata_only
+uaKOAMlS5m989Vqb43PsXw,WKeqp6Yj41w3HXLqWQPzVw,3,Restaurants,Pie Hole,Boise,yelp_masked,metadata_only
+dLikNElDfMpA5_lOM8PmfQ,NuQc3M7ywxwNwDdWty22OA,5,Home Services,Good Plumbing Heating and Air Conditioning,Souderton,yelp_masked,metadata_only
+8kqVJlimuYWNKCMP4r3w_Q,dErRyqeDl412olyS6FlDgA,4,Shopping,Iron Age Studios,Saint Louis,yelp_masked,metadata_only
+rmDtvp6x183Ai0tKHVK4gw,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+9ltLGhx-9RAkq4aWETGWqQ,lvIu-fkVRJqUzVRFzvLpJQ,1,Home Services,The Highland on Briley,Nashville,yelp_masked,metadata_only
+tl2ni_2ZWUQUAxlVteF8VQ,0nGLU3e0XYFkE9G2BQQwDg,1,Home Services,Handyman Connection,Reno,yelp_masked,metadata_only
+y4y610U3zOpGtOgjq0USow,IfasNn2ugMSgA0mkGpzKsQ,1,Home Services,Center Square Towers,Doylestown,yelp_masked,metadata_only
+nEfRjUPxoq5T7KqOSTXOpg,B-yQQlManpAN5iYiwUBd-Q,5,Shopping,Mattress Direct,Saint Louis,yelp_masked,metadata_only
+ruKwlj-B2E6yVu0TRd-rUA,-9h2RsUE0-KEvfxyHcsWHQ,2,Home Services,Master Movers,Indianapolis,yelp_masked,metadata_only
+ifBYhhD-98lnxK-LipLfrA,cBp1fn2LXpSHe4VbTXLYEw,5,Restaurants,Bab Café - Reno,Reno,yelp_masked,metadata_only
+yduXdESo-33l0kKQYURDTw,iHZS9iOMoXywkCzAhz7RYQ,1,Shopping,Spectra Kitchen and Bath,Tucson,yelp_masked,metadata_only
+gCMZB9JqtZI_e5u5Xi8GGQ,UL4K6HwcI542imZo1Glpbw,5,Restaurants,Peacock Loop Diner,Saint Louis,yelp_masked,metadata_only
+W2GL_jszW0rMNXxU2bgXZg,7wSnkgOORRCqVDa_n8Upxg,3,Restaurants,Garrett's Old Fashioned Restaurant,Santa Barbara,yelp_masked,metadata_only
+ZG_FVAfjVRkZr8Q2hpSQLw,8OMerSx6en6MgHYg3E89ZA,3,Restaurants,La Vecchia Italian Restaurant,Reno,yelp_masked,metadata_only
+OWZF0bgTj25NHLALhWUzMg,YXZayXKBlvuB3sPBx2_pEw,5,Home Services,Daley Home Inspections,Mount Juliet,yelp_masked,metadata_only
+fiU7TnWwHFlhD259ur0bEw,nwpt_kMoqaQXHgRH67UWyg,5,Restaurants,Swallow,Philadelphia,yelp_masked,metadata_only
+zGSt8cFU3ael7xcMrHu58A,bWMpAxTtVKpNfuVK7xMjQg,5,Restaurants,The Rook Cafe,New Orleans,yelp_masked,metadata_only
+qjGAOvRlQmqCqCNBapqtrg,xUkNv8UWPWEot8S7hB6KYA,4,Shopping,Winthrop Liquors,Riverview,yelp_masked,metadata_only
+u3Ay7zj-kh-VE7nKE4zyZg,X4LzgCxAaMPUMX9oDg8NIQ,5,Home Services,I-Tint Windows,Saint Louis,yelp_masked,metadata_only
+wVE0ZKUNn4vsoIyMVhUtLg,yKDGsSArqLx7-5AvQgm6HQ,4,Restaurants,Ripe Tomato Pizza,Edmonton,yelp_masked,metadata_only
+tqDxGR6FRIGcnIhpA8e4_Q,NHiYucNq1wlrYTrtxeIKkQ,3,Home Services,Carpet One Floor & Home,Tucson,yelp_masked,metadata_only
+SFjLfcwjyUFz6SeE2a5ArQ,ntallnatfuOM1d6Tu-6jtA,1,Home Services,Timber Point Apartments,Indianapolis,yelp_masked,metadata_only
+OL87RR63x07Y0K2xpCG4Aw,FpSNQcN5oHVAV9J-GIvIqw,1,Shopping,Visionworks,Tampa,yelp_masked,metadata_only
+IyUm92TCDpDNbSAZ2j25Fg,d1K5-bQk8OlGvm7g8PnVdw,5,Home Services,Mayflower,Fenton,yelp_masked,metadata_only
+e9GuZCk9DlMt5x9kYXzkeA,ciFxupz2xemypqY5D350Hg,1,Shopping,Family Leisure - Indianapolis,Indianapolis,yelp_masked,metadata_only
+FJCl5fyjr8m0e66pWY168Q,rwNTs1Fw94lrHtkr5OFrkA,4,Home Services,AmSteam,Edmonton,yelp_masked,metadata_only
+URCGd0Sz4tEASQOfbSaT1g,EbHj0zwQLB3YJPcS_jEs3w,1,Home Services,Treetops at Chester Hollow,West Chester,yelp_masked,metadata_only
+wuHzlVfSs0rULvqkN8_gfA,Jl8091s1ulpj_tfBovO1CQ,1,Home Services,Air O Force 1 Heating & Cooling Systems,Tampa,yelp_masked,metadata_only
+t2Wb1JdRUCrLpaO8RsBBNg,jtFwp1M_yAMhh6KRKAmiBQ,5,Home Services,Wan's Hardwood Floors,Pennsauken,yelp_masked,metadata_only
+OZeXTOvZlvpVpn_BDKuF-Q,tTWT4ewqkuhI9i200vK5ng,5,Home Services,Tucson Foothills Management & Realty,Tucson,yelp_masked,metadata_only
+6rSEr0M5-DfZNHIF1T6CLw,Vu2JA3e98QsxaRhkiFIylw,5,Shopping,Mattress Firm Chestnut Street,Philadelphia,yelp_masked,metadata_only
+_TKXaTPT2Yu0rRFqYzs44g,1-X7CTrw5eRUA8fBHbjUvQ,3,Restaurants,Sparta Grill,Smyrna,yelp_masked,metadata_only
+QJDOzSfoobV05Aplv8xZRw,FXYZkBtpaV5_HP-cfaHgbQ,5,Shopping,Field + Fort,Summerland,yelp_masked,metadata_only
+tz821VNJzRd_Jmb6oQCuUA,lPMNN7IOEQfc2Y4aBHk31A,5,Home Services,Ruth & Ruth,Reno,yelp_masked,metadata_only
+rP163bLx-dzBoz-YZnEVUg,C4Le-Sgkl0Y4u4pqDEUndA,5,Shopping,Myth Gallery,New Orleans,yelp_masked,metadata_only
+DdCopkHYbd7zws32iBYPuQ,qVZzOz6oYMno7-b6SETmJA,5,Home Services,Tanque Verde Home Inspections,Tucson,yelp_masked,metadata_only
+DUQhDFhbaBavVSGIoRCM4w,HddE1bPVuTas6hACmHVcUQ,3,Shopping,CVS Pharmacy,Philadelphia,yelp_masked,metadata_only
+KLUCVhg4NGnwD5MTkpBb-Q,SmIda7qSNqaPnG1Z4TpEEw,4,Shopping,Marcotte's Design,Largo,yelp_masked,metadata_only
+FG7X2Oio6UbZe50VsCx3dw,ZVPR6H9XFa4C1yK3KzT0IQ,1,Restaurants,Pizza Famiglia,Tampa,yelp_masked,metadata_only
+semJdGniX3KN0CYoNBeXmA,3ZpLxaLK1dM5t3-pyUhh7w,1,Home Services,Horizon Services,Mount Laurel,yelp_masked,metadata_only
+juCnZSnMHK7FsFS68N3bGg,yK0RpvllX1z2R_ckzcgoBA,5,Shopping,Six One Six Vision Center,Eagle,yelp_masked,metadata_only
+A8Wh7FRlUJO7ZLe42S0AAw,DKRIko577clyWrs-UMtgdA,1,Home Services,Benjamin Franklin Plumbing,Tampa,yelp_masked,metadata_only
+-kHgEn3g09ULbNwySNwRLA,aqdoynddLcBTSmI7uJVBiw,1,Home Services,Miles: The Auto Spa,Franklin,yelp_masked,metadata_only
+DCVwZ6bCkoYZ3olPEROOeQ,QOMipQ_Xd2ISvO0MvAS_xQ,5,Restaurants,Gaudiello's Italian Hoagies,Wilmington,yelp_masked,metadata_only
+8OMg2WRLqJg70oh7rLVdXg,VHhJQ6OhlfSqS2lgfI1Mpw,1,Shopping,Apple Store - King of Prussia,King of Prussia,yelp_masked,metadata_only
+2TG5cLKeMRJiIZ02JUPlTw,DYCzARlUddkZ-39vWIv3bw,5,Home Services,Insight Electric Company,Santa Barbara,yelp_masked,metadata_only
+yjnfTe3NV7kR2AZK5B5C6A,IEw7jd_JtiXAucwzpGwXwA,5,Home Services,Hutchinson,Cherry Hill,yelp_masked,metadata_only
+Usrg_bh_e7vJVwd0EMvkOw,wb_z1h7XR5IQhVRZHlMuLQ,3,Restaurants,Redstone American Grill,Marlton,yelp_masked,metadata_only
+xcbGPxnvW4esgXMtchg3Yg,DkLSEqWPIRw0zMGx7zAqvA,2,Restaurants,Luca Pizza,Indianapolis,yelp_masked,metadata_only
+vKYr2gmNg9SFnGqquEI7GQ,CGaaHAG28nnxMpbvOHhO-Q,1,Restaurants,McDonald's,Tucson,yelp_masked,metadata_only
+-hf9Msgx1apCuHnhD-9Abw,1__KKHIK8WuO_3zaXx6PmA,1,Home Services,Roadrunner Lock & Safe,Tucson,yelp_masked,metadata_only
+166DSLfDidLEnKuA3_k3OA,A9rVxmIBtHZRvNhbBaGAWg,3,Restaurants,Szechuan House,Hamilton,yelp_masked,metadata_only
+UrMzdz-OHz5y14x1pEI6Xg,U1eEm_sI3lK-qzisMxil-w,1,Home Services,Sunrise Asphalt,Tucson,yelp_masked,metadata_only
+Vo-9YTAL5USUHp5TL1K7EQ,PDI0bgHkmGrY3SYeedQxjw,5,Home Services,Kenny's Air Conditioning & Heating Services,Tampa,yelp_masked,metadata_only
+fQcfRZkcOO-MXFYD5umf2w,3ZSu4vf9n2e_cyotwk0IzQ,4,Restaurants,Calhoun's Restaurant,Madison,yelp_masked,metadata_only
+Mnh1edp6AVeLKdyfV5MNbg,oWBFib0TXbfTRj2EARUJOg,4,Home Services,Russett Southwest Corp,Tucson,yelp_masked,metadata_only
+wusha176_Y5q3uZPfqneTQ,d-2fDzziIxhbDn3tzH9GTg,1,Home Services,A1 Garage Door Service,Sparks,yelp_masked,metadata_only
+FpP0FzTpmB6KAn93pwO-Tw,LNJzGjXqgNBRG7zA_Uq2cA,2,Home Services,The Closet Works,Montgomeryville,yelp_masked,metadata_only
+qLtWEIuBMD9ZVKDLqZoHvA,e1WJ1qcgF2TBkoYzopeTgQ,5,Restaurants,Adolfo's,New Orleans,yelp_masked,metadata_only
+z9uH-4RVczgbl5PCripCgw,pDghOix5B17eZTtjDsQ4_A,5,Restaurants,King Dough Indy,Indianapolis,yelp_masked,metadata_only
+yLmybahYusG6dWv2hFd1uQ,01q_jIJWEyw0ATi3Q5CpBw,3,Shopping,Sephora,New Orleans,yelp_masked,metadata_only
+4kg5-wp8p2xyCfJWq0ggSA,3kv60Q_QEIOYJj-NSV9lUA,1,Home Services,Magic Wash,Moorestown,yelp_masked,metadata_only
+mGqHxcNyUehXQgaMaBNYhQ,fSifPzVhysNc6Q8hTGjNvw,5,Shopping,Nikki's Halloween Store,New Orleans,yelp_masked,metadata_only
+Xc0Dvg1Ybpj9m8xoHOVlaw,NCW02Cz0ZI_32pYX_uQ8Og,1,Home Services,Dan Moore Tree Service,Norristown,yelp_masked,metadata_only
+pZR__BN_tuhqVR3H_SA7bQ,OuyBJ_94d_-JNJvE4jWPwQ,5,Shopping,Mynt Cannabis Dispensary,Reno,yelp_masked,metadata_only
+hZtS4omV4mpHJI7_5w-Nxw,4gszBjoouIzfi1ltSQZ2BQ,5,Restaurants,Tampa Bay Brewing Company,Tampa,yelp_masked,metadata_only
+jjne3QVqZn6PUqdfck7AVw,prO0mlW6Aiw929PZwss5kA,1,Home Services,The Grand at Cherry Hill Apartment Homes,Cherry Hill,yelp_masked,metadata_only
+Wp-NDd2JIwgwbIfmgt2pxA,RpvHQvlEXLncQSoMF84B1Q,3,Restaurants,Andy's Diner,Ambler,yelp_masked,metadata_only
+ALdQQ44L2YW_UMv4WnV58Q,J0joPXxmN-_9Lzafspqdbw,5,Restaurants,Peg's Glorified Ham N Eggs,Reno,yelp_masked,metadata_only
+8LpwibtbiF9i9MA6vdfHXg,vdG1rGWbpVyTrFmCQomdnw,1,Restaurants,Super China Buffet,Philadelphia,yelp_masked,metadata_only
+4-M38FPX7WsfQmmbXYD8BQ,6AT7QlfwpYx3Yu1ppPPF9Q,4,Shopping,Lion's Den,Nashville,yelp_masked,metadata_only
+Sru74jmh8G7Ny70RVUnU1Q,iiNxExiiLCQ0CXtFIrwFqg,5,Home Services,Leonard Electric,Mantua,yelp_masked,metadata_only
+F10pNIXKp3VgL6vBCOBWqQ,pJrwr8WXv6HRbAhYazA9HA,5,Home Services,Car Pretty,Philadelphia,yelp_masked,metadata_only
+RGHAYUc8ptniEyqrnE4aFQ,tfcEEWKTZkc7WoK9QuAzEQ,5,Shopping,Sposabella,Feasterville,yelp_masked,metadata_only
+gs0dNGac_01UWK_bXrYilA,bzjOYERJv5YwW6Q8lUBcJw,5,Shopping,Costco,New Orleans,yelp_masked,metadata_only
+OSqa77dCzjtv6ZCuaNeg4Q,i4JUqRIVCKORDeKKq_Ul8g,5,Restaurants,Applebee's Grill + Bar,Spring Hill,yelp_masked,metadata_only
+sOUxNpIIJiJZHazjJcmOUQ,lyG2eUJP_Ype_NYFeYn-BA,5,Home Services,Life Simplified,Havertown,yelp_masked,metadata_only
+f3vS0yrpjLfvbH5jDk6Tyw,RiDBVLG7L64Q4FLxEQDP1w,5,Home Services,Brite Glass,Reno,yelp_masked,metadata_only
+vJm_0VtbbCSBtQKVSsqyzA,oBNrLz4EDhiscSlbOl8uAw,4,Restaurants,Ruby Slipper - New Orleans,New Orleans,yelp_masked,metadata_only
+H9H9vMUp0ej4xRXDtN2uHQ,3iUCCf1FWmjlFbGYvBgf9w,5,Restaurants,Martin's Bar-B-Que Joint,Nashville,yelp_masked,metadata_only
+IzTndrfj-TGNXkGv4Gd6MQ,nMr4kVKrEedXh-mN8LUUJA,5,Shopping,Art Essentials,Santa Barbara,yelp_masked,metadata_only
+QXFvkzA1jEoKukcahsWwOg,9f7rbp9tNpinBGZV4IEqZA,5,Home Services,H & H Heating and Air Conditioning,Essington,yelp_masked,metadata_only
+4TaUFp_egDYwdO4tOvVoqg,-icaz6AW9P_d21N-T4eTyw,5,Shopping,Enchanted Bride,Saint Louis,yelp_masked,metadata_only
+9KMmv7dWGsvwASQOLz2_5w,e7MuP7eVxgKp2EkYrv3sFA,3,Restaurants,Chicken Out,St. Louis,yelp_masked,metadata_only
+moCR7JcRYbJvosBQjpgb7Q,GDxT_ZD8hv35RB1CNBlR9w,5,Restaurants,Smashburger,Meridian,yelp_masked,metadata_only
+OBEqtFqvA-839Q2TeWkLWQ,I5uFW36RnT9O7G2gqrlPGQ,5,Home Services,Pinch A Penny Pool Patio Spa,Tampa,yelp_masked,metadata_only
+iYmBxh28FETa34xj1reL5Q,J_8zPOddwBsQ9G5eqNm0Dg,5,Home Services,PrimeLending - Reno,Reno,yelp_masked,metadata_only
+Qz9rHoPX1BFSgCUq2E3-PQ,24VzgIF4FvWNrpBmW3BDUQ,5,Shopping,Thrift City USA,Gretna,yelp_masked,metadata_only
+nPJw7YpKgHE6fowxgl3l1A,0PDe8TxXHoROxpu-jH8e6A,4,Restaurants,Pennsylvania 6,Philadelphia,yelp_masked,metadata_only
+i-nlNmmshbX5CcK-Q30-rw,eqeW6Xwu4rNoxWYeW8Rqhw,1,Shopping,Burlington,Sparks,yelp_masked,metadata_only
+UmOjNPh5U2L5-3_M9BFdjQ,UpH2jlWSUoaTVgLzywEa7Q,1,Shopping,Best Buy Plymouth Meeting,Plymouth Meeting,yelp_masked,metadata_only
+aZlcr2oZNCUprs22EhgjDw,0p5Q__lOXxnp74afXHP5tg,4,Restaurants,Jasmine Rice - Old City,Philadelphia,yelp_masked,metadata_only
+RFxvTfdpw3kzknMc37HT9Q,OjOzGMmX1GZfb2gewZrwIQ,5,Shopping,Jan's Boutique,Cherry Hill,yelp_masked,metadata_only
+EMJV9rib660I4RpMsbzWbg,d96BqloOdv1Zpzj8tXfbug,5,Restaurants,Fury's Restaurant,Metairie,yelp_masked,metadata_only
+yzPwUudAq_jRm8FiuZ9-3g,eqBiSzVMyUoMtUfts4hrdA,4,Restaurants,LeRoux's Chicken Shack,New Orleans,yelp_masked,metadata_only
+36rqu5DtMcD2O4O7ltCrBA,gQsXD5yMsPHyDyvVWUrrWw,5,Home Services,Newtown Fireplace Shop,Newtown,yelp_masked,metadata_only
+o3s0EwjtPowcS1S9M6MLbg,LcfXZV38PcTUEnZoM2vzXQ,1,Restaurants,Red Lobster,Springfield,yelp_masked,metadata_only
+W80ByerjA1cHDxC-KvklLw,23hSJ8QvSK0J7pcqXARrOA,5,Restaurants,Red Lobster,Talleyville,yelp_masked,metadata_only
+VZKDT8lJL6zXcr8WJL6hCA,S0A4VNm1RlajGpmJ1kKoQw,1,Home Services,Neighborhood Garage Door Services,Indianapolis,yelp_masked,metadata_only
+Lo0Xr8gBq1rYPa81f1EacA,b5ba1QwIHJVPmHTGWNGCGw,3,Restaurants,Sake Cafe of Chateau,Kenner,yelp_masked,metadata_only
+yYT7tF_UB6Dp7Im74ZPe6A,gTC8IQ_i8zXytWSly3Ttvg,4,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+bjqupLhi8tWmStozKKh1Lw,0RuvlgTnKFbX3IK0ZOOocA,1,Restaurants,Green Eggs Café,Philadelphia,yelp_masked,metadata_only
+EbCtN6pJ8FImV9BiN7Eq1w,DwDaudkO6-bNbxStW-km9w,5,Home Services,Sck Painting & Drywall,Reno,yelp_masked,metadata_only
+P3O1czYWTznOFV0xpcjfig,cPxzKliROVwiC0JQLCDwuA,5,Home Services,Tint King,Greenwood,yelp_masked,metadata_only
+LVrsLp4eDVZYfJbeA4k11g,c8kI_k2mPpQEoXjFQHTRDw,1,Home Services,Quality Moving Experts,Wilmington,yelp_masked,metadata_only
+UM4eSMNSWY_FI0pz8XWNWA,8xTHtLoNIwdpf0FEvIpQIw,4,Restaurants,By George! Pizza Pasta & Cheesesteaks,Philadelphia,yelp_masked,metadata_only
+QkCjZH4KwysL1HUXoNkjDA,412zcnwcAnrsyOb-Pue7nA,1,Home Services,ABCO Solar,Tucson,yelp_masked,metadata_only
+I06gY9An4o81XpejLWD9DA,-02xFuruu85XmDn2xiynJw,5,Shopping,Family Vision Center,Tucson,yelp_masked,metadata_only
+py8m_kUK6s_btzYEIGetNw,EB56UJGZclhx9y5c7VMfFQ,5,Restaurants,Green Iguana Bar & Grill,Tampa,yelp_masked,metadata_only
+ofGtz0lue2t8kyrKE8CMog,GWvpBU-8m0-a4QJuQU4W0w,1,Shopping,Paradise Trading Post,Santa Barbara,yelp_masked,metadata_only
+7D-X5TmiMflKM_y3v1xOPg,BjeTcqlrAa-w9fCMwbUPEw,1,Restaurants,Taco Bell,Indianapolis,yelp_masked,metadata_only
+n35n5gxCWiDj6KwjXRpy1A,eIk4_wRFDQGH7UOYF6maJA,5,Restaurants,Humble Pie,Tucson,yelp_masked,metadata_only
+ElBPDpKB0uz3hvHb4RN07A,BG1dOXGfekmR78C23wi3fg,3,Shopping,Arnold's Walk in Closet,Arnold,yelp_masked,metadata_only
+BoXK16341wZgz5ZRwClPyA,jJs8DPCWRtOKJBs7EQ5T0g,5,Home Services,The Larger Company,Tucson,yelp_masked,metadata_only
+AEKtcK5JI_AVBNWa420TLA,ZiQiMlvgk19GrEEkN9kyRA,5,Shopping,The Blind Tiger Cafe - Ybor City,Tampa,yelp_masked,metadata_only
+Arb4XCExHY1e7i5c469rXw,wycITYNNlYIKPq_zv2-8mQ,1,Home Services,Pacific Oaks Apartments,Goleta,yelp_masked,metadata_only
+fl5sQlSBexLVZ4C4_3Y7hQ,aqdoynddLcBTSmI7uJVBiw,2,Home Services,Miles: The Auto Spa,Franklin,yelp_masked,metadata_only
+Uj4bZWSIFmpP2uzl-5rNzQ,9NV4U93U4nVnJje1DZrxPA,5,Home Services,Beauty Walls and Floor,Philadelphia,yelp_masked,metadata_only
+82f3uoqWRhHqGjOLLlLbrQ,_jhBtG_3EGSpSE48K7iO5Q,4,Restaurants,Carlota's Authentic Mexican Cuisine,Tucson,yelp_masked,metadata_only
+4k3vHVd7-E9G_CecpuKicg,qRijR5zxcYLNQWtNRh-yfw,5,Home Services,The Marott,Indianapolis,yelp_masked,metadata_only
+FVrBnkrkAdSEhxky08f2Sg,aqLQcDVlXZyNO3iFgYBMRg,4,Home Services,Encantada Dove Mountain,Marana,yelp_masked,metadata_only
+OG-bLU7zV09Jj4Ga5jHgnA,EOgKwgzjxpxcRx2pY0MeTw,1,Shopping,Plainfield Shooting Supplies,Plainfield,yelp_masked,metadata_only
+QzUua4sQm9Rk4ACDchjHIw,DQzUuHFlz9Z9W-Y4HqghEA,5,Home Services,Jared's Moving Services,Santa Barbara,yelp_masked,metadata_only
+SbpGncVoxFIi_J2xOelJYQ,nFWmb0CL_N_EzqBnvIEKiA,5,Home Services,Dop Antiques & Architecturals,New Orleans,yelp_masked,metadata_only
+pbYQLSi6JSI4_aRwahTpmg,7v0lDJAYdXjGHcZzhYg6-w,5,Home Services,Abba Movers,New Orleans,yelp_masked,metadata_only
+QczCdRxNPg08FGbrj9n0VA,ZaW1E3Eeic8P0ZIOITBY7w,4,Restaurants,Joe Italiano's Maplewood,Moorestown,yelp_masked,metadata_only
+8LCokzbgxzr1bTDre-lQsQ,pSsza2XKQoZrPATURZ_MIQ,4,Shopping,Kerby's Nursery,Seffner,yelp_masked,metadata_only
+3mhdWROwjuXm5RlH-VuwHg,xOiELE7YH9g7aCemZAtGvg,3,Shopping,Academy Sports + Outdoors,Gretna,yelp_masked,metadata_only
+64dsP3LkwlEBypPx4cd6-g,pTGiivC8Ca3nexXw-YMK7g,5,Home Services,Harbor Freight Tools,Kenneth City,yelp_masked,metadata_only
+8xolL1WZcGvvHmcZGxx5uQ,Nm9Y9fiF_VntIQ0QEwm5vw,1,Shopping,Reconditioned Appliances,Swansea,yelp_masked,metadata_only
+Wwn8QSRlRd0IgvpWNMZBpA,nVdzq2ar5JyOoNMwxcEFJg,5,Shopping,Magnifying Aids - Low Vision Center,Clearwater,yelp_masked,metadata_only
+bDEzBGxEOlUNE5kX-jXFvQ,gTC8IQ_i8zXytWSly3Ttvg,5,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+90QrD73MiLPjs4mtkmBqQQ,DCkboujFVLvFiAQ2qnBWig,5,Home Services,Howe Painting and Restoration,Philadelphia,yelp_masked,metadata_only
+X0L7kX_-Tj3i5rNXRw9eXA,JvqCrVWc_xr9Qyaxh0GpQQ,5,Home Services,Strait Realty,Town and Country,yelp_masked,metadata_only
+7zKsEREhy91jMmi9rVOWRA,vEeUKQu1R6TgMJb9preNGw,1,Home Services,Logan Construction,Philadelphia,yelp_masked,metadata_only
+bEwAO2bA0eXABMiMIWXA2w,WNjrsnJVPPnv_FtHHdjklA,1,Home Services,Frontier Communications,Tampa,yelp_masked,metadata_only
+HgkEgR6srGH_68KnXpJ0sA,YrLrsuNqGuJozt_6-I3Heg,5,Home Services,A-Quality Pool Service,Wesley Chapel,yelp_masked,metadata_only
+KDIsZjMro6RdkXlnQssrgw,9coQY05SXPMBGKHcVXWFMw,5,Shopping,Verizon,Santa Barbara,yelp_masked,metadata_only
+WwulXySQN8t2hwqH_yWurA,xOS6UZGBgVM6FkBfO32pFg,4,Shopping,Target,Indianapolis,yelp_masked,metadata_only
+q6y_hfBGVfCFcUCDDQpxQQ,cCwCyxqyY3j2Nn7Cmy9wyg,4,Home Services,Clayton on the Park,Clayton,yelp_masked,metadata_only
+55FkiIPMJQ4pMBHijT1TyQ,VfDvqz5W5ex3P3lKHIEt3w,5,Shopping,Animal Pros,Hendersonville,yelp_masked,metadata_only
+KIyXLnKLTup7041ua7eCvg,-k1iNvlyQZkZ14Hcqzlk4Q,1,Shopping,The Pharmacy,Philadelphia,yelp_masked,metadata_only
+pbtrghC0wrZ88hxHuYC3HA,WZEMW9nyGpeGI2k4SekDQw,5,Shopping,Fix Master Mobile,Tampa,yelp_masked,metadata_only
+4MhbJ2sJMtwTbM0ni-NeAA,cnFNuZoEZm2PYCwMm6xP6w,5,Home Services,Swept Away,Largo,yelp_masked,metadata_only
+0z7VrNVRqrCiKt-GXKdCPQ,21iAKJxAt04nIemJwMLejg,5,Home Services,Platinum Movers,Santa Barbara,yelp_masked,metadata_only
+iiJ5_g_fSFAVbHK1zf3JKA,m1CR50OUym5dl2nJgN1ayQ,2,Home Services,Georgetown Apts,Saint Louis,yelp_masked,metadata_only
+JPjiiUSyHL8Mhtap-chOQw,TBMgB0UPL5uREaaP-aMcTw,4,Shopping,JCPenney Portrait Studio,Reno,yelp_masked,metadata_only
+u1NZ7Kgi3SN6spwF3OxUmQ,Md4VJl0Bu955bUa5gvBKqQ,2,Home Services,Metro Fences,Hudson,yelp_masked,metadata_only
+bUDo35xYJEta6UpjF4G7uQ,gN-w5zqrN0-CNPy0H7BWwQ,5,Shopping,Open House,Philadelphia,yelp_masked,metadata_only
+b7V4nYkel8Htm7jWK-S1XA,ePRAae1MeWJlvDsGZK3DNw,1,Home Services,US Van Lines,St. Louis,yelp_masked,metadata_only
+9LqUFWV42-H1L6xPIjryYQ,G4kmb7lGpbER5Jd2Al2TLw,5,Shopping,Mimi's In The Marigny,New Orleans,yelp_masked,metadata_only
+s_kDwXthxPl7AdNA0mFgCw,1jN_eY6URlycPk9kL09OhQ,5,Home Services,Salter Spiral Stair,Collegeville,yelp_masked,metadata_only
+w-oco_gMTGZWj6FjrcFOPA,0pnIIgi4sm96CllW0DhXug,4,Restaurants,Il Pittore,Philadelphia,yelp_masked,metadata_only
+IyUgaJXlm--iLPsMlVGK_g,4dTLWrSe0GN_GrMZ1uAZwA,3,Restaurants,Hooters,Metairie,yelp_masked,metadata_only
+NE5V4-wVt-jMqWabciRoPQ,4KS_2qM4xnL46ZvSZrc2Fg,5,Home Services,Smith & Associates,Tampa,yelp_masked,metadata_only
+G3VEubjg-r3G9WdeNADjnA,tvywaMs29JWwLnK2ho1MOg,5,Shopping,Rent A Nerd,New Orleans,yelp_masked,metadata_only
+3rLZ-PPN5GxB6HrZ7-12zQ,qVuORuYrEvSkMP9wpWPdRA,5,Home Services,Clear Tech Pools,Saint Petersburg,yelp_masked,metadata_only
+RrSJacJC8pzT1gD0nxAQQA,dErRyqeDl412olyS6FlDgA,5,Shopping,Iron Age Studios,Saint Louis,yelp_masked,metadata_only
+VxQdmAO6lghp7_ZG0hpojA,gTC8IQ_i8zXytWSly3Ttvg,1,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+FyaR35w2tjG-og1JA9wexA,MOBCsUZ9n9mTDxIkMy-VVg,5,Shopping,Knot On Main Street,Dunedin,yelp_masked,metadata_only
+clE3bn2OYn5lODJGLaNEiQ,POWmuT9HpKOrE_8fhwuxsg,5,Home Services,AAA Airwaves,Tampa,yelp_masked,metadata_only
+dIIKEfOgo0KqUfGQvGikPg,E7dj-y6Mt5ESDH8PYlu5WA,4,Restaurants,Bangkok Cafe,Tucson,yelp_masked,metadata_only
+avUYQEAGsHUVGtUOE4YAxA,cbICYefFAJH8LokJFcGXPA,1,Restaurants,Buffalo Wild Wings,Indianapolis,yelp_masked,metadata_only
+4Psac6uj06y_5EPv6CL56g,wdbfD3_phsNDpamP-80t0w,4,Shopping,Menard's,Greenwood,yelp_masked,metadata_only
+AOLmICrUzsuF7pgxERu3YA,rth833g_EifEy-yzkCAS0w,5,Shopping,Renew MD Medical Spa,Reno,yelp_masked,metadata_only
+n_bdreDe9HsIy-N2ZQM1Yw,gw2KNhsl8KjuOO1r81Rd0g,5,Restaurants,Casa Mama Lolita,Dunedin,yelp_masked,metadata_only
+ZZrsOrVSoiIeuP6C3YlZKg,bL6JBa3Q7c3SQh9vdrrZhw,5,Shopping,Midtown Mercantile Merchants Antique Mall,Tucson,yelp_masked,metadata_only
+1_qBkGpkXkGg37IQUzxQMA,U2S2_9-3KV6IPbSf-LX4kQ,1,Home Services,Feline Limited Cat Clinic,Tucson,yelp_masked,metadata_only
+A3t-zNyoXibndG86GbZ8rQ,d-2fDzziIxhbDn3tzH9GTg,5,Home Services,A1 Garage Door Service,Sparks,yelp_masked,metadata_only
+DjtlXbHaoECEwkf5eCbpGQ,vtzr9yQZMzRCeZaZ2-oaFA,5,Home Services,Welcome Home,Reno,yelp_masked,metadata_only
+YiY0fx9d3r6nNy5Ha3uyzQ,Tz-tuy6z1btxJN2KSzAyZQ,1,Shopping,Lowe's Home Improvement,New Orleans,yelp_masked,metadata_only
+8wQIoFapkegkC5fcVYg_Iw,AID1KEn-PrmUeG7hiCUgTw,5,Shopping,Lord + Taylor,King of Prussia,yelp_masked,metadata_only
+AsF-aTiNNlQzpFaqo_3uUg,hB4EbCkfVLFWQ2bPhQnaug,5,Shopping,Gnome,New Orleans,yelp_masked,metadata_only
+9t29nuzZE7Wbe8eivugLXA,exrVx9wtfy2B4YbHc6CD_A,5,Shopping,Symmetry Jewelers,New Orleans,yelp_masked,metadata_only
+uP4W8epb96b6Z1KfwPZSOA,OjOzGMmX1GZfb2gewZrwIQ,1,Shopping,Jan's Boutique,Cherry Hill,yelp_masked,metadata_only
+wYAK4SawomiKC_0fSeckzA,IQPsL4ZKgYpvuN0BJn_yhQ,5,Restaurants,Mundos,Santa Barbara,yelp_masked,metadata_only
+ZT2b4Jg_8qTbp32CSbPwQw,8QcCTvUMcRCeg3RpFpFSbw,5,Shopping,Planet Retro Records,Saint Petersburg,yelp_masked,metadata_only
+u7do92gGwMSZHiNMaPSRvQ,2COHZRIme4EpwAnmCNuikw,5,Restaurants,Aroma Indian Cuisine and Bar,Indianapolis,yelp_masked,metadata_only
+NoB_mtbwrz4aZ2-z5Tpfdg,9K14PjzzYMu4n8my-PM5Fg,4,Shopping,Lucky 97 Supermarket,Edmonton,yelp_masked,metadata_only
+Rqfbh-m2qqe8SPgI334i1g,K8_zJDBpDEOMRuVk9bOGgw,4,Home Services,Ray Stovall Plumbing,New Orleans,yelp_masked,metadata_only
+IcbN6F7DuHOYD2jqK8tQtw,HlHisumapfopEqYJ0hCnRw,1,Home Services,Pool Liner Galaxy,Audubon,yelp_masked,metadata_only
+py-g_y3HbchOyOVXxXlGnQ,N6TjYe5RCt9p5hlHjKfBSw,5,Shopping,Posh Petals,Tucson,yelp_masked,metadata_only
+Brz3KIUEO9cah229WaTJLA,pbAq2NRG_2jCBI6fgRalvQ,5,Shopping,Madewell,Metairie,yelp_masked,metadata_only
+VwhzT8r8qlPyTGYZd9ObXA,NM3jP-98xUThy9Ji_lBDdw,2,Restaurants,Romano's Macaroni Grill,Tampa,yelp_masked,metadata_only
+CDh82JL-0-pZ_MedykEV_A,Zdt6by_Gcz5Am0ZFDP2sRA,5,Restaurants,Callaloo,Saint Petersburg,yelp_masked,metadata_only
+TWQQXiWvp3w-EH5CRJsLow,pK6Rca3MB_5FI3sbNZ3MhQ,4,Home Services,Blue Raven Solar,Boise,yelp_masked,metadata_only
+KQy1M8kkJKhg0546UGG88w,kQzmD7eWIS-MuUlGGBclVA,2,Restaurants,Plow & Harvest,Edmonton,yelp_masked,metadata_only
+hPYRCiQ_OP0rxkpRN19Xiw,D9_Lp5-l3kSgLHhXm2Gfvw,5,Home Services,Greenscape Gardens,Ballwin,yelp_masked,metadata_only
+chSuTzushxRJvK3uf2mX4g,4kTeF5mHEkXzO-q1sxHZ2A,4,Restaurants,Woops! Bakeshop Main Gate Square,Tucson,yelp_masked,metadata_only
+NoCU-u5QjqXnCE-kD8vi8w,DHzvDHtS0nmvJCt5qpag2g,4,Restaurants,TreVi,Glenside,yelp_masked,metadata_only
+iXkkzFj1HhpWbGNqw4cxNA,1Ck2drCXGh1h5bhc9aIRpg,4,Restaurants,Jack's Firehouse,Philadelphia,yelp_masked,metadata_only
+AZHBxL284Zo3vIhKRXWZ6w,fGXhWKQV5YwjIjgP-DBNBw,1,Restaurants,Liberty Bell Gastropub,Bensalem,yelp_masked,metadata_only
+f8eL4WGU8VY2eBeUmKgv1A,4kjq3pjsyA8XdwYDJg8y0g,5,Restaurants,Piccolo Trattoria,Newtown,yelp_masked,metadata_only
+f_raNSKjAEjMO4D-zA1kZQ,7sXPYjCzIXIZIoDtjZeTfg,4,Shopping,The Photography Center,Malvern,yelp_masked,metadata_only
+6XZXWtrZpuULnXagDeNBIw,7FJv2SdCUtYgFpcxMGfP_w,2,Home Services,Avalon Flooring,Wilmington,yelp_masked,metadata_only
+nLOoljcpPXkLcgDl6_43aQ,FkuYJWP1vOAPI6WepkT_Sw,1,Home Services,Polo Run Apartments,Greenwood,yelp_masked,metadata_only
+MRv2TWhaM7XVre-r_Fcv5w,K_4Q-KYY9cyThBNnoIULZQ,1,Shopping,Still Smokin,Reno,yelp_masked,metadata_only
+jCm83amBgouDNeNyt2Zkww,S3r6DF5zQ3i9CjihVEaSHw,5,Home Services,"Reno Sparks, Lock & Safe",Sparks,yelp_masked,metadata_only
+IIzSkJu4gkHsbWdDrdWClA,DBZUh30aX1MEKMGbeKCRZg,1,Home Services,J.M. Grove Construction & Supply,Malvern,yelp_masked,metadata_only
+1bBYw6K1rw89s_T1BNnVYw,44Yz-G7eL1h3Ky1A8f7wUA,4,Shopping,Target,Indianapolis,yelp_masked,metadata_only
+gv0coNUFY-fibRwP8IKqPA,CUksnsKMcWykT-rm0Lnw-w,2,Restaurants,South Philly Smökhaus,Philadelphia,yelp_masked,metadata_only
+Y_9CAPQM3fSzTFBlnrTqeQ,XwElaqpvIW70qJVCqpVubw,4,Restaurants,Matt the Miller's Tavern,Carmel,yelp_masked,metadata_only
+uYVOcOSNFGZl54ik-KPACA,_jnX0tG-hlvJEFfYYm_fdQ,5,Home Services,John Snyder Plumbing and Heating,Philadelphia,yelp_masked,metadata_only
+-p8s2sdwNeXeoqBztRdHAw,dC6F4Bqybj6DG8Z248IqSQ,5,Home Services,John Beal Roofing,Maryland Heights,yelp_masked,metadata_only
+CKPn4EfRDUimWxivkSA7hA,gDU6P6iP_1lkaWtNZLJGvw,5,Restaurants,Via Veneto Pizza,East Norriton,yelp_masked,metadata_only
+15GqQ_Eqa4df_-uJ8I_9UA,bhhfYu7-pV_ZcNwKIeSfTQ,4,Restaurants,Super Sardo's Pizza,Largo,yelp_masked,metadata_only
+-E4n-jW7sNVmGjmDDXakNA,mUI4DJagyUyu76qnRKl_eA,2,Restaurants,Champions Sports Bar,Tampa,yelp_masked,metadata_only
+h86yGvSvIrTHhMqPnTiotA,8T7rHzQjrI26yY9uccp-nA,1,Shopping,Guess,Sparks,yelp_masked,metadata_only
+xXoc8NO_MXq4zHX_N9a0KA,YCPSELmCiZGB0xuKd558uw,2,Restaurants,Sugarfoot Fine Food,Wilmington,yelp_masked,metadata_only
+g1NVX2DDZ6cHEJn1pw8ibQ,6tkLSbQ_EPc6PM9vGrHK8A,5,Shopping,Target,Reno,yelp_masked,metadata_only
+64Is3UJw41YxAY2jxV4_ew,_asl6r3sQF9XSo0CZNdg3g,5,Home Services,American Arborists,Reno,yelp_masked,metadata_only
+yX968hPERTsy9Iy3KIoARw,aOcTUvH7Vh6v0jPeVPieUA,5,Shopping,Wheel Fun Rentals,Santa Barbara,yelp_masked,metadata_only
+Ot3dwSCZ-1m_z-rIoG5tNA,u9ZlXHPo4qrjyYg27FsLFA,1,Restaurants,Nudy’s Cafe Conshohocken,Conshohocken,yelp_masked,metadata_only
+FwRIArLW3gPwCBoz4xPm5g,2oNlM0ANjE8JB0jEwY-mtw,1,Shopping,Market Blooms,Philadelphia,yelp_masked,metadata_only
+4qbB1X2g7AFOb02PPTE__Q,DcBLYSvOuWcNReolRVr12A,5,Restaurants,Drago's Seafood Restaurant,New Orleans,yelp_masked,metadata_only
+0b4f-B4WyBvl9ezsAv5r4A,D8ykfI0VWn0YlSN4SmvRow,1,Home Services,Lertak Building Sustainment,Cornwells Hts,yelp_masked,metadata_only
+RlS9F9bLZSgtsDdp3xRYpQ,53LiIYSyOiq_qWXHjkE8BQ,5,Home Services,Bearded Lady Painting,Philadelphia,yelp_masked,metadata_only
+vF1vsZsrqfzPvh5YvAzqRQ,lJBYrLE3v3d2q5QBIK_S0Q,2,Restaurants,Rosies Place,Zionsville,yelp_masked,metadata_only
+baNTNwjdSeNhvSkFEhtNzw,6-LStWSBtM9OUKkQW945NQ,5,Home Services,"Able Body Painting, Inc.",Tucson,yelp_masked,metadata_only
+fJhr0G2JBNkfqpbIwkEQHg,hxztzzzHpUviu0dwdHM19w,4,Shopping,The North Face Philadelphia,Philadelphia,yelp_masked,metadata_only
+twotNI5F2WU90Yj0YY1J4A,nwFyEhtZmtSkomYGkK0AAQ,2,Restaurants,La Hacienda,Franklin,yelp_masked,metadata_only
+3IH8qG5FNKZuMRY5TSlgYA,8RHM3JcR0bqqE1r46COjZQ,5,Shopping,LOFT,Tampa,yelp_masked,metadata_only
+GRNqIGUrkHJabOlTBktzBw,CU75YM3XOAQ4lO12eWdlcA,4,Restaurants,Sa Ri One Korean Restaurant,Tampa,yelp_masked,metadata_only
+WIvoLIOky6g6f3A7-BTsFQ,J4Lj1Mag6ODDmP0kuRnEZw,5,Restaurants,Cafe Mezzanotte,Wilmington,yelp_masked,metadata_only
+XNorWHdVYFOOAoiR7_ePVw,4j6MDdLfrxOG0WMwt65zrg,5,Shopping,Beauty Zone,Reno,yelp_masked,metadata_only
+RGksCKXT6PKgzJppGv0x-g,XHbaHX2uBGIn3uw37jl7Og,5,Restaurants,Hodak's,Saint Louis,yelp_masked,metadata_only
+c6dkfscQv_NBpWFmbHlU3g,G0PHfQWKMnhzRQBMK6RK8A,1,Shopping,Samzie's Uniforms,Ewing Township,yelp_masked,metadata_only
+RrVSX5WH0xXwZNvbaMLaOQ,lDObkgM-Qp9kxF1hEWkuQQ,5,Home Services,Fairway Cooling & Heating,Oro Valley,yelp_masked,metadata_only
+sEDhcst6sulmXB_nMBA1ew,zrJhVeHrhcFpZtjOsJGyZw,5,Shopping,Peloton Bicycles,Reno,yelp_masked,metadata_only
+Fx2w2zVrucbz5KN8KNT1Hw,3wO2y6lvUO7woALttHrmwg,1,Home Services,Jensen Movers & Storage,Montgomeryville,yelp_masked,metadata_only
+0fTP5iQPgwFCZNTBO9Dvkw,jwP1QeBk2faOxVTCDlzfLg,5,Home Services,Santa Barbara Cabinet Company,Santa Barbara,yelp_masked,metadata_only
+uEPYqjv9wOBJ9B9eEDyocw,BR-fvEZ7bnj6zKc4_tcVqg,2,Home Services,Benjamin Franklin Plumbing,Wilmington,yelp_masked,metadata_only
+PEYti_FVPjn-tBL0Bg631w,7v0lDJAYdXjGHcZzhYg6-w,5,Home Services,Abba Movers,New Orleans,yelp_masked,metadata_only
+gskZ9Kz4UCv5QuHiidil0Q,6gzAGl_Itu0gO8VUwU7-pw,2,Home Services,Western Exterminator Company,Tucson,yelp_masked,metadata_only
+3rAgtgYBcijTWlSGdaAafg,CCAo0C88igg5Abzg-sZVpw,3,Restaurants,Azteca Mexican Grill,Boise,yelp_masked,metadata_only
+Yj-StKgv_cDpclCc6Fne3A,4FaYG9qKDpDyr68bKmaIEw,5,Restaurants,Capitol Cellars,Boise,yelp_masked,metadata_only
+oa7YC_74PgJwqlvyXns6fw,DCQ3qzzmsm1JZxvW8-bCgQ,5,Shopping,Phone Savers,St Louis,yelp_masked,metadata_only
+RZiAF9SP3pqQkxS0UBGhGQ,nsK_4fOaxNq13-3HsWdPWQ,3,Shopping,Downtown Antique Mall,Nashville,yelp_masked,metadata_only
+wVU7T3-ZNrWv0h8pBx8RCA,flvJSSTaShLvxtAxDrJHBw,5,Home Services,Same Day Electric,Boise,yelp_masked,metadata_only
+-snmAGDjGPJCKACz4XHeTg,7HVYw1kMgIuLvoeOqEizwQ,5,Home Services,K and M Fence,Indianapolis,yelp_masked,metadata_only
+i6696ZLRes_jox9xb7hLWg,Dty7fGIonmXOmvZhnMAOQQ,5,Restaurants,Mangia Italiano,Saint Louis,yelp_masked,metadata_only
+1hW3X3d2vM2t6DsdqZ3hxA,8oOp3O8AwE04xoSBEgFMlw,1,Home Services,Samson and Sons Heating & Cooling,Tucson,yelp_masked,metadata_only
+Nu2l-HNd54L7Fh687wCMWw,C7NfrXe4aQLYTmSmdD35kw,1,Shopping,Jared the Galleria of Jewelry,Indianapolis,yelp_masked,metadata_only
+RurHvuAq30WXTJPG4FJR_g,9vxs5NvT2iDn_JVcl3vOdQ,5,Shopping,Mattress Firm Gunn Highway,Tampa,yelp_masked,metadata_only
+7t_nMwRydEjfY7ECq5SORA,_mGfswQ156AoBkom6ZZpzw,1,Home Services,Gramercy Apartments,Carmel,yelp_masked,metadata_only
+HsJlGxMuGfyjRGbf1Et1Ow,xG9oeXDZldT5_CZLLzABsw,5,Shopping,Sparks Florist,Sparks,yelp_masked,metadata_only
+JuCgoHYJww70wX9M8ndKnQ,WiOSsV1BktMBQm2KOSm7SQ,4,Restaurants,Pancho's Taqueria and Mexican Restaurant,Fishers,yelp_masked,metadata_only
+Lz33FXeFO3fzLBP1TZRY3Q,QaFbv7aLQBcfT4xMF1_WnQ,5,Restaurants,Rockfire Grill,Goleta,yelp_masked,metadata_only
+qEwMcGZIm_HSrWKqMSWVog,LlGIlNJE2Nv_PXkH7l4Wmg,5,Restaurants,Lilly's Tacos,Goleta,yelp_masked,metadata_only
+W27MBoXj0FEpaWXiMu-fpg,u61FJtgv7W2ph5ktgqHpCA,1,Shopping,Beck's Shoes,Reno,yelp_masked,metadata_only
+HJIumrWvKycOPR6yjichiw,CrP6JWXBmf_HyMnZJOnT7g,4,Restaurants,Smashburger,Glassboro,yelp_masked,metadata_only
+MrHYF1mYiMVC2ZS5WA0Z6g,F4HSQ5ZFHxSiEIJ86IAZ3A,1,Home Services,Home Expo Design Center,Nashville,yelp_masked,metadata_only
+oVRd3YFwWL1HCK5jFWk3ng,mHISneh9n2mEj3X_82unzQ,5,Restaurants,5 Star Burgers,Creve Coeur,yelp_masked,metadata_only
+osfAjJcvG_4O1QbR4FnpBw,rbtK8lTBI-NSSryvW1-YZw,4,Shopping,Heaven's Treasures Thrift & Value,Montgomeryville,yelp_masked,metadata_only
+TzQ8iBg9lppHItG4Li8rQg,VskSuz3kOKQB64phjNYlLw,5,Restaurants,Exo-Tikka,Antioch,yelp_masked,metadata_only
+y76_J3UvjlUsfSn82rUTyQ,4YR5BZLpsHUj78uOZsooog,4,Shopping,Idea Factory,New Orleans,yelp_masked,metadata_only
+0zBWDNT3_6KSHDrkkabHAA,yVr9PN0dcwyVpX1EYwl04w,1,Home Services,DIRECTV,Reno,yelp_masked,metadata_only
+7vJplp9g-eOlsHZZ1Cai_w,4x_dY7y_xTW20OYf-18EtA,1,Shopping,Skyway Studios,Nashville,yelp_masked,metadata_only
+pErnFJW1h0dJ4uhUC-tDlw,vI3CofaQxB-tqj07XmH-RA,4,Home Services,Big Rick's Moving,Tucson,yelp_masked,metadata_only
+2PU-eKsPvsyCIxumimuR2A,sOteNzo7uJOyp65ViQjXzQ,1,Shopping,Universal Rentals,Saint Louis,yelp_masked,metadata_only
+OWVa48SIbpi8PURAZK9XUg,F4cezLy3xwbzCXG4lww74w,5,Home Services,Saturno Home Inspection,Kings Beach,yelp_masked,metadata_only
+sHpIq4Df0413LPZzpM1yDQ,gziMakTc9EnZszDdTn9f8Q,5,Shopping,"Flowers, Etcetera By Denise",Philadelphia,yelp_masked,metadata_only
+InP2u2uiKtcCs4DpYxqcxw,YeoMAdvhKPp2U6phK-eyyQ,4,Shopping,Lane-Glo Lanes North,Port Richey,yelp_masked,metadata_only
+Q-U8JGLlhu-CONIY0D7oLA,1d9CWYU1XXvzeQrBLLPIbg,5,Restaurants,California Tacos To Go,St Petersburg,yelp_masked,metadata_only
+v7aD10Sv0MFtpTih1qEFhA,tRli2fA_OrsJCofb9VQ3ww,5,Shopping,Optical Expressions,Saint Louis,yelp_masked,metadata_only
+4RqRBt8gH7M6B372BJTWrw,mfXnvm5TWmKXn4JtU45hMg,5,Shopping,Costco Wholesale,Sparks,yelp_masked,metadata_only
+eNNsCAy9Aod9GvbGP3gRmw,pSny84HDpPxY4U93xFhZ3w,4,Shopping,Again Consignment Clothing Boutique,Eagle,yelp_masked,metadata_only
+1cAdB1xLpHv8XxlRMhB2UQ,jJs8DPCWRtOKJBs7EQ5T0g,5,Home Services,The Larger Company,Tucson,yelp_masked,metadata_only
+plaAwbdAV_kua1K2ztZHVw,qRgeV1CMZawRblc2qjHo_g,1,Restaurants,El Jarocho,Philadelphia,yelp_masked,metadata_only
+mtz1i0msSPjzAPGbMLviIg,PaQYIjuNNCgKmfc_gzIA5g,4,Shopping,Square Peg Artery and Salvage,Philadelphia,yelp_masked,metadata_only
+rH4znC2bEtJq5TVMx5KVDw,ERZs6rf1Agt7i8u2fG1DlA,1,Shopping,Burlington,Indianapolis,yelp_masked,metadata_only
+aPdJUOEqqf3Mr0CCip4QdA,uZYBF0YTU_iKq4_L_PDtMQ,5,Restaurants,Zaytoon,Santa Barbara,yelp_masked,metadata_only
+_2CrZq11j2XdYP5k_z8Jww,i943AcReAf5-1OjVOZdPSg,5,Restaurants,Thai Orchid Restaurant,Saint Louis,yelp_masked,metadata_only
+Ow0qU-JDvNnr2bWHS13LNQ,p6gXz_ixHPzdoNXAbEfNVw,5,Home Services,Northampton Heating and Air Conditioning,Ivyland,yelp_masked,metadata_only
+zyMh6kIVK_FJTtWzVFfCew,4LG0U_Gxc45-FanbjwoBvw,2,Restaurants,Four Day Ray Brewing,Fishers,yelp_masked,metadata_only
+1Ehz8iiNxJKLDNBDqPVk6Q,5hyCEGUSKxsIyMciBSNnqA,3,Home Services,Action Air Heating & Air Conditioning,Fishers,yelp_masked,metadata_only
+s5qlwXum6pPF-ADEK5nvjw,8InvOBDq-jeVpsp-T8Wtng,5,Restaurants,Kwan Ming Chinese,Tampa,yelp_masked,metadata_only
+fnuVTeYhuRyxLQTOI8inFQ,Kd2ldlgqcWP7drZ-ChG4Kw,5,Shopping,Santa Barbara Botanic Garden,Santa Barbara,yelp_masked,metadata_only
+MOg1Yk50WQ8WYsDYfJClAA,WNjrsnJVPPnv_FtHHdjklA,1,Home Services,Frontier Communications,Tampa,yelp_masked,metadata_only
+HHBR4tgvFAS68UxdUTe54w,UQ9zn4jcjkTDOw0OwIOaxQ,5,Restaurants,Kibrom's Restaurant,Boise,yelp_masked,metadata_only
+MLNzY6qypEaTbYX-d8RNrA,eo_HiyRjCD9XxvW9s8mQQQ,5,Shopping,Good Timez Smoke Shop,Brandon,yelp_masked,metadata_only
+X0jJqlbzrX_D5VyLcpGJ1w,dQmCM8p8J5YUQbNvlCChXQ,5,Home Services,Caviata at Kiley Ranch,Sparks,yelp_masked,metadata_only
+tFy84qg71PBuDHvauQ2eJg,gzTpGrvPpwlRpVjQHbU_lw,5,Restaurants,4th St Bistro,Reno,yelp_masked,metadata_only
+VKEX5TgiRUzkalAEI3U_hA,6mqfUzxWRBnFErvwV0z3aQ,2,Shopping,Born Yesterday,Philadelphia,yelp_masked,metadata_only
+n68JU6NKNoQlUZzxGCFTPQ,ZlXlmw0ThTUmO8g0ckhwRQ,5,Home Services,Paschall Plumbing Heating Cooling,Sparks,yelp_masked,metadata_only
+bTBKTZ6XQtxfQ2uoWFSqvA,HWrG_7G3lN_0TR5b3N5YWw,5,Restaurants,Engimono Pokè & Deli,Philadelphia,yelp_masked,metadata_only
+OvSsBFdMIQo6DgcIrNetJQ,gTC8IQ_i8zXytWSly3Ttvg,1,Shopping,Cochon Butcher,New Orleans,yelp_masked,metadata_only
+WIvhCvA6lEZcalgmq24xTA,rrCKrOzfMQWwxtLIEk-yVA,5,Home Services,Greg Avakian,Philadelphia,yelp_masked,metadata_only
+lf9YajcNML0uouoF9Oe1vA,ttOrOkl2WRKrtxHdKse9GA,5,Home Services,"O'Donnell Plumbing, Heating & Air",Glenside,yelp_masked,metadata_only
+OyQtEmWWHeI5wEJElim12A,WKOVmcYVJPtCS28eN12BWA,4,Restaurants,Fairview Lounge,Fairview Heights,yelp_masked,metadata_only
+xy7sOwoxJyhFNAil7C0W8g,8_iYmm5lO2qTVY7RRNq5EA,2,Home Services,Carrington Hills,Franklin,yelp_masked,metadata_only
+R6KouaUvYZ9B3rVU2XyB5Q,0pSP1zV-Rnqe4YzQsGIE7w,1,Restaurants,Firetrail Pizza,Reno,yelp_masked,metadata_only
+2N2as2uZiPqNSaSVkIUNcA,0Wa2X2jtvvZexgGKNWN9kA,5,Home Services,Grable Plumbing,Tampa,yelp_masked,metadata_only
+-qRZbBK5UN-zzh91yTlsbA,fZqMnq-BydK6RMCqXR-m9w,5,Restaurants,Zayna - Flavors of Morocco,Reno,yelp_masked,metadata_only
+OObapakcx_HTRCS4fA0PUQ,iksVwRfpWymIUUFqw0tXpw,4,Restaurants,Chubby Cattle,Philadelphia,yelp_masked,metadata_only
+lM3DiC1qjYskVtZbSE3-7g,IRsSA1CAr-GFRr_80h0hBQ,1,Home Services,Rittenhouse Hill Apartments,Philadelphia,yelp_masked,metadata_only
+ETzEpvGI_wzwYd_doD-p6w,CLwdWq1tW90AjgozNsBTFA,5,Home Services,Tint Designs,Santa Barbara,yelp_masked,metadata_only
+hj6bHxcTRCPVhanRL5neGA,T0WFtl856ORT4G7ZLfh3Dw,5,Home Services,Nimble Tree Care,Carpinteria,yelp_masked,metadata_only
+rWE0F96UJ1SBvv2bnIiCsg,wmj0CvV-9KsStm5Ccqk7Fw,1,Home Services,Coach House Mobile Home Park,Palmetto,yelp_masked,metadata_only
+Ko5BiYjwE_qQkaC_8vjvPA,Gv6O9kAwQQuMHuJok9BeoA,1,Shopping,FedEx Office Print & Ship Center,Tampa,yelp_masked,metadata_only
+C6eybJ2JqrfwQ9zm3O-DlA,xswW7D1jVZWXFarZQmv8UQ,2,Home Services,Dreamstyle Remodeling,Tucson,yelp_masked,metadata_only
+l2GNzLnjqpk6wD2rtzu0Dw,M1ZJYXCa8kOMp8pGhD0H_w,5,Home Services,All Star Plumbing & Restoration,Boise,yelp_masked,metadata_only
