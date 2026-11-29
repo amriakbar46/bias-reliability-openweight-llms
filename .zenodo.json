@@ -1,0 +1,48 @@
+{
+  "title": "Bias and Reliability of Open-Weight LLMs in Rating Prediction Across Domains Using Text-Rich and Metadata-Only Inputs",
+  "description": "Reproducible benchmark for five open-weight instruction-tuned LLMs (Qwen2.5-7B/14B, Llama-3.1-8B, Mistral-7B-v0.3, Dolphin3.0-8B) on zero-shot 1-5 rating prediction across text-rich (Amazon Reviews 2023, Yelp Open) and metadata-only (MovieLens 1M) inputs. The release contains the manuscript PDF, inference notebooks, stored predictions for 25 main/masked cells and 40 Fase B prompt-variant cells, analysis scripts, and all CSV outputs behind the paper tables (37,500 main + 60,000 variant inferences).",
+  "creators": [
+    {
+      "name": "Fithri, Kafiyatul",
+      "orcid": "0009-0005-9809-4221",
+      "affiliation": "Department of Informatics, Faculty of Intelligent Electrical and Informatics Technology, Institut Teknologi Sepuluh Nopember, Surabaya 60111, Indonesia"
+    },
+    {
+      "name": "Akbar, Yoan Amri",
+      "orcid": "0009-0009-6648-4929",
+      "affiliation": "Department of Informatics, Faculty of Intelligent Electrical and Informatics Technology, Institut Teknologi Sepuluh Nopember, Surabaya 60111, Indonesia"
+    },
+    {
+      "name": "Sunaryono, Dwi",
+      "orcid": "0000-0001-9925-9263",
+      "affiliation": "Department of Informatics, Faculty of Intelligent Electrical and Informatics Technology, Institut Teknologi Sepuluh Nopember, Surabaya 60111, Indonesia"
+    },
+    {
+      "name": "Amaliah, Bilqis",
+      "orcid": "0000-0003-3154-8653",
+      "affiliation": "Department of Informatics, Faculty of Intelligent Electrical and Informatics Technology, Institut Teknologi Sepuluh Nopember, Surabaya 60111, Indonesia"
+    }
+  ],
+  "keywords": [
+    "large language models",
+    "rating prediction",
+    "zero-shot inference",
+    "bias evaluation",
+    "recommender systems",
+    "open-weight models",
+    "reproducibility"
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/amriakbar46/bias-reliability-openweight-llms",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Code is released under the MIT License; the manuscript and documentation are released under CC BY 4.0. Raw source datasets are not redistributed; see README for data-availability notes."
+}
