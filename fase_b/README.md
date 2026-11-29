@@ -43,7 +43,8 @@ All GPU execution goes through **one file**: `05_faseb_variants.ipynb` — at th
 root**, not in the `fase_b/` folder (the `05` prefix continues the main notebook sequence
 01…04d; Colab T4 runtime). The variant registry and few-shot examples are embedded in the
 notebook, so there is no need to upload the `fase_b/` folder; only the masked data
-(`preprocessed/`) and the model cache in Drive are needed. Set `VARIANT` from the
+(`preprocessed/`, not included — request from the authors) and the model cache in Drive
+are needed. Set `VARIANT` from the
 `VARIANTS_TO_RUN` list in cell 3 (b1 → b2 → b3 → b4); no data-type edit is needed per
 variant. Run **Run All once** — the four variants run sequentially. If Colab disconnects,
 Run All again: variants already at 1,500/1,500 are skipped automatically and the remaining
