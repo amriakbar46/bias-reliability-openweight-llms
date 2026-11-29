@@ -1,67 +1,72 @@
-# Fase B — Protokol Varian Prompt (masked, tanpa inferensi baru di sebelum GPU)
+# Phase B (Fase B) — Prompt-Variant Protocol (masked; no new inference before GPU)
 
-Menjawab M6/Q5 (prompt confound) dan M1/Q1 (truncation budget). Konvensi diwarisi
-persis dari `04d_masked_inference.ipynb` sehingga hasil lama & baru bisa dipasangkan
-index-demi-index (baris, seed, urutan, kolom identik).
+Addresses M6/Q5 (prompt confound) and M1/Q1 (truncation budget). The conventions are
+inherited exactly from `04d_masked_inference.ipynb`, so the old and new runs can be paired
+index-by-index (identical rows, seed, order, and columns).
 
-## Desain satu-faktor (4 run)
+## One-factor design (4 runs)
 
-| Run | Perubahan vs kondisi lain | Isolasi | Ukuran |
+| Run | Change vs. the other conditions | Isolation | Size |
 |---|---|---|---|
-| `b1_budget200` | teks B′ **eksak**; `max_new_tokens` 50→200 | efek budget/truncation (M1/Q1) | 15.000 |
-| `b2_neutral` | teks B′ tanpa kalimat "based on **metadata**" | priming kondisi (M6) | 15.000 |
-| `b3_constrained` | instruksi akhir → "Reply with exactly one digit… nothing else" | kegagalan format/truncation | 15.000 |
-| `b4_fewshot` | 3 contoh (metadata → Rating: N) di luar 1.500 eval | in-context lift | 15.000 |
+| `b1_budget200` | exact B′ text; `max_new_tokens` 50→200 | budget/truncation effect (M1/Q1) | 15,000 |
+| `b2_neutral` | B′ text without the phrase "based on **metadata**" | condition priming (M6) | 15,000 |
+| `b3_constrained` | final instruction → "Reply with exactly one digit… nothing else" | format/truncation failure | 15,000 |
+| `b4_fewshot` | 3 examples (metadata → Rating: N) outside the 1,500 eval rows | in-context lift | 15,000 |
 
-Keputusan protokol (terkunci):
-1. **Semua run Fase B memakai `max_new_tokens=200`** → perbandingan antar-varian
-   dilakukan terhadap `b1_budget200` (bukan terhadap run lama 50-token), sehingga
-   efek wording tidak tertukar dengan efek truncation.
-2. **b4 few-shot bebas leak** contoh dari streaming `dataset raw/`, pasangan
-   (user_id, product/business) yang ada di 1.500 eval DIKECUALIKAN; contoh dibekukan
-   di `fewshot_examples.json` (seed 42, rating 1/3/5, tanpa teks review — masked format),
-   sha256 dicetak untuk paragraf reproducibility. Hash terkunci: `33eed8c4cb5aca42`;
-   tiap contoh menyimpan `audit_ids` (user_id + product/business_id) yang sudah
-   diverifikasi berada DI LUAR 1.500 baris evaluasi, sehingga kebebasan leak bisa diaudit independen.
-3. **Parsing resmi tetap `analysis/parsers.py`** dari `raw` tersimpan (4 aturan);
-   regex di skrip inference hanya sanity-check cepat.
-4. Greedy (`do_sample=False`) + `add_generation_prompt=True` — sama dengan run lama;
-   caveat NF4-non-bit-reproducible tetap belum diterapkan.
+Locked protocol decisions:
 
-## Urutan eksekusi (Colab T4)
+1. **All Phase B runs use `max_new_tokens=200`**, so variants are compared against
+   `b1_budget200` (not against the old 50-token run); wording effects are therefore not
+   confounded with truncation.
+2. **b4 few-shot is leak-free**: examples are streamed from `dataset raw/`, and any
+   `(user_id, product/business)` pair present in the 1,500 evaluation rows is excluded.
+   The examples are frozen in `fewshot_examples.json` (seed 42, ratings 1/3/5, no review
+   text — masked format), with a printed sha256 for the reproducibility paragraph.
+   Locked hash: `33eed8c4cb5aca42`; each example stores `audit_ids` (user_id + product/
+   business_id) verified to lie OUTSIDE the 1,500 evaluation rows, so leak-freedom can be
+   audited independently.
+3. **Official parsing remains `analysis/parsers.py`** over the stored `raw` outputs
+   (4 rules); regexes inside the inference script are only a quick sanity check.
+4. Greedy (`do_sample=False`) + `add_generation_prompt=True` — same as the old runs;
+   the NF4 non-bit-reproducibility caveat still applies.
+
+## Execution order (Colab T4)
 
 ```bash
-# 0) LOKAL, sekali — SUDAH selesai & dibekukan ke dalam notebook
+# 0) LOCAL, once — already completed and frozen into the notebook
 #    (python3 fase_b/make_fewshot_examples.py --datasets amazon yelp)
 ```
 
-Budget: 4 × 15.000 = **60.000 inferensi** (5 model × 2 dataset × 1.500).
+Budget: 4 × 15,000 = **60,000 inferences** (5 models × 2 datasets × 1,500).
 
-Semua eksekusi GPU lewat **satu file**: `05_faseb_variants.ipynb` — **di root proyek**, bukan di
-folder `fase_b/` (nomor 05 menyambung sekuens notebook utama 01…04d; Colab runtime T4).
-Registry varian + contoh few-shot dilengkapi dalam notebook → tidak perlu mengunggah folder
-`fase_b/`; cukup data masked (`preprocessed/`) dan cache model di Drive. Ubah `VARIANT`
-mulai sesuai list `VARIANTS_TO_RUN` di sel 3 (b1 → b2 → b3 → b4); tidak perlu edit data-type per varian.
-Jalankan **Run All sekali** — empat varian berjalan berurutan. Colab terputus? Run All lagi:
-varian yang sudah 1.500/1.500 di-SKIP otomatis dan baris sisanya dilanjut dari parts
-terakhir (resume idempotent, tanpa file yang tertimpa). `05_faseb_inference.py` dihapus — notebook adalah
-satu-satunya jalur eksekusi (tidak ada risiko dua salinan kode berbeda).
-Smoke test 5 sampel/dataset/model berjalan otomatis sebelum full run.
-ETA: pegang dari run masked lama pada 50 token dan skala ±2–4× untuk 200 token.
-`b3_constrained` biasanya jauh lebih cepat (output satu digit).
+All GPU execution goes through **one file**: `05_faseb_variants.ipynb` — at the **project
+root**, not in the `fase_b/` folder (the `05` prefix continues the main notebook sequence
+01…04d; Colab T4 runtime). The variant registry and few-shot examples are embedded in the
+notebook, so there is no need to upload the `fase_b/` folder; only the masked data
+(`preprocessed/`) and the model cache in Drive are needed. Set `VARIANT` from the
+`VARIANTS_TO_RUN` list in cell 3 (b1 → b2 → b3 → b4); no data-type edit is needed per
+variant. Run **Run All once** — the four variants run sequentially. If Colab disconnects,
+Run All again: variants already at 1,500/1,500 are skipped automatically and the remaining
+rows resume from the last parts (idempotent, no overwritten files). `05_faseb_inference.py`
+was removed — the notebook is the only execution path (no risk of two divergent code
+copies). A 5-sample/dataset/model smoke test runs automatically before the full run.
+ETA: use the old 50-token masked run as a baseline and scale by roughly 2–4× for 200 tokens.
+`b3_constrained` is usually much faster (single-digit output).
 
 ## Output
 
-- `results/predictions_<ds>_masked_<tag>__<variant>.csv` — skema + `pattern_used`, `variant`, `max_new_tokens`
-- `results/parts_faseb/<variant>/<tag>/<ds>_part_*.csv` — resume tiap 25 (idempotent)
-- `results/env_versions_faseb_<tag>__<variant>.json` — versi torch/transformers/dll per run
+- `results/predictions_<ds>_masked_<tag>__<variant>.csv` — schema plus `pattern_used`,
+  `variant`, `max_new_tokens`
+- `results/parts_faseb/<variant>/<tag>/<ds>_part_*.csv` — resume shards every 25 rows
+  (idempotent); these shards are **not** included in the repo — only the 40 final
+  prediction files + 20 environment traces are
+- `results/env_versions_faseb_<tag>__<variant>.json` — torch/transformers/etc. versions per run
 
-## Pasca-run (analisis)
+## Post-run (analysis)
 
-1. Jalankan ulang pipeline metrik/CI pada file `__<variant>`:
-   garis waktu segmen 02–10 di `analysis/` bekerja pada skema kolom yang sama;
-   pembanding resmi = `b1_budget200`.
-2. Klaim baru yang layak masuk naskah: (a) apakah gap masked ≈ konstanta ikut
-   bertahan pada wording netral; (b) berapa % parse-failure hilang pada b3;
-   (c) apakah few-shot menurunkan MAE metadata-only tanpa menyeret bias.
-3. Update `main.tex` M6 (Limitation 5) + letter §2/§7 setelah angka masuk.
+1. Re-run the metric/CI pipeline on the `__<variant>` files: timeline segments 02–10 in
+   `analysis/` work on the same column schema; the official comparator is `b1_budget200`.
+2. New claims worth adding to the manuscript: (a) whether the masked-vs-constant gap
+   persists under neutral wording; (b) what percentage of parse failures disappear under
+   b3; (c) whether few-shot lowers metadata-only MAE without dragging bias along.
+3. Update `main.tex` M6 (Limitation 5) + letter §2/§7 once the numbers are in.
