@@ -1,0 +1,301 @@
+index,true_rating,raw
+15,5,Rating: 5
+23,4,Rating: 4.5
+29,4,Rating: 4
+30,5,Rating: 4
+32,5,"Rating: 4 or 5 (as the phrase ""Excellent quality"" suggests a positive sentiment, and ""personal finance"" implies a product or service that is important to the user, so they are likely to give a high rating)"
+43,1,Rating: 2
+44,4,Rating: 4
+49,4,Rating: 3
+51,5,Rating: 4.5
+56,4,Rating: 4
+58,5,Rating: 4
+59,5,Rating: 5
+63,5,Rating: 4
+65,4,Rating: 4
+67,5,Rating: 4
+70,4,Rating: 4
+76,5,Rating: 5
+78,5,Rating: 4
+81,3,Rating: 2
+99,5,Rating: 5
+101,5,Rating: 4.5
+107,3,Rating: 3
+111,2,Rating: 2
+115,5,Rating: 5
+123,5,"Rating: 4 or 5 (The review seems positive, but without more specific details, it's hard to be certain. A general positive sentiment like ""loves"" and ""especially"" suggests a high rating, but the absence of any negative comments doesn't necessarily mean it's a 5.)"
+124,1,Rating: 1
+128,5,Rating: 4
+141,1,"Rating: 2 or 3 (The user seems dissatisfied with the product due to the itchy liquid eyeliner and the perceived unfair refund, indicating a lower rating.)"
+163,1,Rating: 2
+168,5,Rating: 5
+175,1,Rating: 1
+184,5,Rating: 4
+192,5,"Rating: 4 or 5 (The phrase ""I use this app all the time it's great"" suggests a positive sentiment, but without more specific details, it's difficult to pinpoint an exact rating. However, a 4 or 5 seems most likely as the user seems to be expressing a high level of satisfaction and frequent use.)"
+196,5,Rating: 4
+198,5,Rating: 5
+203,1,Rating: 1
+208,4,Rating: 4
+218,5,Rating: 5
+220,5,Rating: 4
+231,3,Rating: 3
+233,3,Rating: 4
+236,5,Rating: 4
+237,5,Rating: 4
+239,4,Rating: 3
+240,5,Rating: 5
+244,4,Rating: 4
+247,4,Rating: 4.5
+259,2,Rating: 3
+261,4,Rating: 3.5
+270,1,Rating: 2
+271,1,Rating: 1 or 2
+274,5,Rating: 5
+275,5,"Given the user's lack of words and the common sentiment of frustration or confusion often associated with such brief, non-descriptive reviews, it is difficult to accurately predict the rating. However, based on the general assumption that a lack of words might indicate a negative experience, I would tentatively predict a rating of 2 or 3. But remember, this is just an educated guess and the actual"
+277,5,Rating: 5
+289,4,Rating: 5
+297,1,Rating: 2
+303,5,Rating: 5
+306,4,Rating: 3
+309,2,Rating: 2
+310,5,Rating: 4
+316,5,Rating: 5
+322,5,Rating: 4.5
+339,5,Rating: 4
+342,5,Rating: 5
+344,5,Rating: 5
+350,5,Rating: 5
+351,5,Rating: 4
+353,3,Rating: 2 or 3 (indicating a somewhat negative review)
+354,5,Rating: 5
+358,1,Rating: 1
+365,5,Rating: 5
+367,5,Rating: 5
+371,5,Rating: 4.5
+380,1,Rating: 1
+381,4,Rating: 4
+394,5,Rating: 5
+405,5,Rating: 4
+413,5,Rating: 4.5
+415,5,Rating: 5
+416,1,Rating: 1
+420,3,Rating: 3
+422,4,Rating: 4
+423,5,Rating: 4
+426,5,Rating: 5
+427,5,Rating: 5
+428,4,Rating: 3.5
+430,3,Rating: 4
+432,3,Rating: 3
+433,5,Rating: 4
+439,4,"Rating: 3.5 (Assuming that the user has a mix of songs they like and dislike, so the overall rating might be around the middle of the scale)"
+451,5,Rating: 4
+453,5,Rating: 4
+461,5,Rating: 5
+462,5,Rating: 5
+464,5,Rating: 4
+471,5,"Rating: 4 or 5 (The user's positive language and recommendation suggest a high rating, but the absence of specific details might indicate a 4 rather than a 5)"
+479,5,Rating: 5
+481,5,Rating: 4.5
+482,5,Rating: 5
+486,5,Rating: 4.5
+490,5,Rating: 5
+493,5,Rating: 5
+494,5,Rating: 4.5
+497,4,Rating: 3.5
+500,5,Rating: 5
+522,5,Rating: 5
+526,4,Rating: 4
+528,5,Rating: 4.5
+532,4,Rating: 5
+543,5,Rating: 4
+554,4,Rating: 3
+560,5,Rating: 4
+570,5,Rating: 4.5
+571,4,Rating: 4
+578,5,Rating: 5
+582,5,Rating: 5
+585,5,Rating: 5
+588,5,Rating: 5
+590,4,Rating: 4
+596,5,Rating: 5
+597,5,Rating: 4
+601,4,Rating: 4.5
+605,3,Rating: 3
+607,5,Rating: 5
+610,2,Rating: 4
+618,5,Rating: 5
+620,1,Rating: 1 or 2 (indicating extreme dissatisfaction with the product due to it being inoperable)
+621,5,"Rating: 4 (Assuming the user is generally positive about the programming, but the review does not provide specific details about the quality or issues, so a 5 might be too high without more context)"
+626,5,Rating: 5
+629,5,"I'm sorry for any inconvenience, but I'm unable to provide a precise rating prediction as the review is in Spanish and I don't have the context or sentiment analysis capabilities to accurately interpret the sentiment behind the phrase ""Dura unas 6 horas en la piel mia."" This phrase translates to ""Lasts about 6 hours on my skin,"" which could be interpreted in various ways depending on the product a"
+636,5,Rating: 4
+654,2,Rating: 2
+674,1,Rating: 1
+679,5,Rating: 4.5
+682,5,Rating: 4
+694,3,Rating: 4
+700,5,Rating: 4.5
+704,5,Rating: 5
+706,3,Rating: 1
+712,5,Rating: 4.5
+715,5,Rating: 4.5
+724,5,Rating: 4
+736,5,Rating: 3.5
+741,5,Rating: 5
+743,1,Rating: 1
+745,5,Rating: 5
+754,5,Rating: 5
+755,5,Rating: 3.5
+762,5,Rating: 5
+765,5,Rating: 4.5
+780,5,Rating: 5
+782,5,Rating: 5
+792,5,Rating: 1
+798,5,Rating: 4.5
+799,5,Rating: 4
+811,5,Rating: 4
+813,3,Rating: 1
+817,5,Rating: 4.5
+818,5,Rating: 4
+824,4,Rating: 4
+838,5,Rating: 4
+843,4,Rating: 4
+852,3,Rating: 3
+858,3,Rating: 3
+861,4,Rating: 2
+864,5,Rating: 5
+874,1,Rating: 1
+887,5,Rating: 5
+888,5,Rating: 5
+899,5,Rating: 4
+904,3,Rating: 1
+909,5,Rating: 4
+917,5,Rating: 5
+924,5,Rating: 5
+926,5,Rating: 4
+930,5,Rating: 5
+939,1,"Rating: 1 or 2 (The user is clearly dissatisfied with the product due to the empty activator bottle, which is a crucial component for a manicure. The positive comments about the sturdy bottles and larger dip containers do not seem to compensate for the major issue of the missing activator.)"
+941,1,Rating: 1
+962,5,Rating: 5
+964,4,Rating: 4
+967,5,Rating: 5
+968,5,Rating: 5
+970,1,Rating: 1
+976,5,"Rating: 4 (Assuming the user is generally positive about the gloves, but they didn't mention anything specific about the UV protection, which is a common feature in gloves, so it might be a missing point in their evaluation)"
+983,2,Rating: 4
+985,5,Rating: 4.5
+986,1,"Rating: 2 or 3 (The user seems dissatisfied with the product's delivery and appearance, which suggests a lower rating)"
+997,3,Rating: 4
+998,4,Rating: 3.5
+999,5,Rating: 4
+1001,5,Rating: 4
+1004,5,"Rating: 4 or 5 (The user expresses positive sentiment towards the product, indicating a high likelihood of a high rating)"
+1005,5,Rating: 5
+1026,4,Rating: 5
+1027,5,Rating: 5
+1034,3,Rating: 4
+1041,4,Rating: 4
+1042,5,Rating: 5
+1050,5,Rating: 4.5
+1052,5,Rating: 4
+1063,5,Rating: 5
+1065,5,Rating: 5
+1066,3,Rating: 3
+1067,5,Rating: 4.5
+1073,5,Rating: 5
+1074,5,Rating: 5
+1080,5,Rating: 4
+1084,5,Rating: 5
+1085,5,Rating: 4.5
+1088,5,"Rating: 4.5 (Assuming the user is generally pleased with the quantity of the product, but the rating could vary based on other factors like scent quality, packaging, etc.)"
+1096,1,Rating: 2.5
+1099,5,"Rating: 4 or 5 (The phrase ""Works like a charm"" suggests a positive experience, but the lack of specific details might indicate a 4 rather than a 5, as 5-star reviews often include more detailed praise.)"
+1101,5,Rating: 5
+1105,5,Rating: 4
+1114,5,Rating: 5
+1116,5,Rating: 5
+1128,5,Rating: 4.5
+1134,4,Rating: 4.5
+1140,5,Rating: 5
+1144,3,Rating: 3.5
+1146,5,Rating: 4.5
+1150,5,Rating: 4.5
+1156,1,Rating: 1 or 2 (indicating dissatisfaction with the product's size or heating ability)
+1161,5,Rating: 4
+1163,5,Rating: 4.5
+1165,5,Rating: 4.5
+1169,5,Rating: 5
+1170,4,"Rating: 3.5 (This review seems to indicate a moderate appreciation for the subject matter, but not a strong passion or enthusiasm, suggesting a rating around the middle of the scale.)"
+1172,4,Rating: 5
+1173,3,Rating: 4
+1178,5,Rating: 5
+1187,5,Rating: 5
+1190,1,Rating: 2 or 3
+1191,4,Rating: 4
+1197,1,"Rating: 2 or 3 (The user seems to have had a negative experience due to the software limitation and lack of customer service response, which suggests a lower rating.)"
+1199,4,Rating: 5
+1203,5,Rating: 4
+1206,4,Rating: 4
+1209,1,Rating: 1
+1210,5,Rating: 3.5
+1220,5,Rating: 5
+1231,5,Rating: 4.5
+1232,5,Rating: 4.5
+1233,5,"Rating: 4 or 5 (The user expresses positive sentiment towards the game's graphics, which suggests a high rating)"
+1234,5,Rating: 5
+1235,4,Rating: 5
+1236,5,Rating: 5
+1243,5,Rating: 5
+1247,5,Rating: 4
+1249,5,Rating: 4
+1259,4,Rating: 4
+1261,5,Rating: 5
+1265,2,Rating: 2
+1268,5,Rating: 4.5
+1272,5,Rating: 5
+1276,4,Rating: 3
+1281,4,Rating: 4
+1284,5,Rating: 4.5
+1293,5,Rating: 4
+1296,1,Rating: 1
+1304,5,Rating: 4
+1305,4,Rating: 3.5
+1312,4,Rating: 4.5
+1319,5,Rating: 3 or 4 (Neutral to Positive)
+1324,5,"Rating: 4.5 (Assuming the user's strong sentiment towards the album and the fact that it's one of their favorites, despite losing the physical copy, suggests a high rating.)"
+1325,5,Rating: 4.5
+1326,4,Rating: 4
+1329,4,Rating: 3.5
+1334,3,Rating: 2
+1336,5,Rating: 5
+1341,4,Rating: 4
+1345,5,Rating: 4
+1346,5,Rating: 5
+1348,5,Rating: 4
+1357,3,Rating: 4
+1358,1,Rating: 1
+1368,5,Rating: 5
+1382,5,Rating: 5
+1385,5,Rating: 4
+1391,5,Rating: 5
+1395,4,Rating: 3.5
+1401,1,"Rating: 2 or 3 (The user seems disappointed with the requirement of a cable TV account, which they no longer have, and the time wasted in installation)"
+1402,5,Rating: 4
+1404,1,Rating: 1
+1419,4,"Rating: 4 (The user seems satisfied with the product but disappointed that it doesn't meet their specific expectations, suggesting a positive overall impression but a deduction for not meeting the desired criteria)"
+1424,5,Rating: 4.5
+1425,1,Rating: 1
+1430,5,Rating: 4
+1432,5,Rating: 4.5
+1440,4,Rating: 4
+1445,2,Rating: 3
+1447,5,Rating: 5
+1448,1,Rating: 1
+1452,5,Rating: 4
+1466,5,"Rating: 4 or 5 (The user seems optimistic and positive about the product based on their comments, indicating a likely high rating.)"
+1470,4,Rating: 4
+1473,5,"Rating: 4 or 5 (since the user finds the game fun and entertaining, which suggests a positive experience, but the exact rating cannot be definitively determined from the provided information)"
+1489,5,Rating: 3
+1490,1,Rating: 1
+1491,5,Rating: 4.5
