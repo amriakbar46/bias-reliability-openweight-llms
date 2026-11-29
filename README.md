@@ -36,19 +36,23 @@
 │   ├── README.md                     # script → CSV → paper-table map
 │   └── *.csv                         # every table cell → CSV (audited)
 ├── fase_b/                           # one-factor prompt registry + frozen few-shot examples
-├── preprocessed/                     # *_1500.csv + meta_mapping/ (evaluation sets)
 ├── results/
 │   ├── predictions_*.csv             # 25 cells (15 main + 10 masked), raw stored
 │   ├── env_versions*.json            # torch/transformers/GPU traces
 │   └── fase 05/                      # 40 b1–b4 cells + environment traces
 ├── figures/                          # result figures + auxiliary control CSVs; Figure 1 is in the PDF only
 ├── Bias_and_Reliability_...pdf       # latest manuscript PDF
+├── DATA_AVAILABILITY.md              # what is not redistributed and how to request it
+├── CITATION.cff
+├── LICENSE                            # MIT (code)
+├── LICENSE-CC-BY-4.0                  # CC BY 4.0 (paper/documentation)
 ├── requirements.txt
 └── .gitignore
 ```
 
-> `paper-progress/`, `analysis_output/`, and `dataset raw/` are **not** in this repo.
+> `paper-progress/`, `analysis_output/`, `dataset raw/`, and `preprocessed/` are **not** in this repo.
 > The pipeline figure (`figure_pipeline_fixbgt.png`) is embedded in the PDF but its source file is not included here.
+> Evaluation sets and review text are available from the authors on reasonable request; see `DATA_AVAILABILITY.md`.
 
 ## Quick Start
 
@@ -80,7 +84,7 @@ python3 analysis/plot_bias_figures.py
 Order of execution (Colab T4, 4-bit NF4, greedy):
 
 ```bash
-# 01 → preprocessed/*_1500.csv  (needs dataset raw/ locally)
+# 01 → preprocessed/*_1500.csv  (not included; request from authors)
 # 02* → results/predictions_*.csv (22,500 inferences)
 # 04* → results/predictions_*_masked_*.csv (15,000 inferences)
 # 05  → results/fase 05/predictions_*__{b1..b4}.csv (60,000 inferences)
@@ -101,7 +105,7 @@ Seed **42**, stratified sampling, review text ≥30 chars (Amazon/Yelp).
 
 Amazon’s 77.3% positivity skew is why MAE alone misleads — always read it with `share 3–4`, bias, and the constant/median baselines.
 
-> **Data redistribution note.** `preprocessed/amazon_1500.csv` and `preprocessed/yelp_1500.csv` contain full review text from the source datasets. Before making this repository public, verify that the Amazon Reviews 2023 and Yelp Open Dataset terms permit redistribution of those review bodies; if not, publish the ID-only evaluation sets (or keep the review text private and share it on request).
+> **Data availability note.** The preprocessed evaluation sets (`preprocessed/*_1500.csv`, including review text) are **not redistributed** in this repository because the Amazon Reviews 2023 and Yelp Open Dataset terms restrict redistribution of review bodies. They are available from the corresponding author on reasonable request for academic research. See [`DATA_AVAILABILITY.md`](DATA_AVAILABILITY.md).
 
 ## Models
 
@@ -168,7 +172,7 @@ variant b3 emits bare digits, so a bracket-only parser records n = 0 there; use
 ## Reproducibility Status
 
 - **Included:** 25 main/masked prediction files, 40 Fase B prediction cells, 28 reviewer-control prediction files, 35 auxiliary control CSVs, environment traces, all analysis CSVs, and the scripts that regenerate them.
-- **Not included:** raw datasets (`dataset raw/`) and the pipeline-figure source.
+- **Not included:** raw datasets (`dataset raw/`), the `preprocessed/` evaluation sets, and the pipeline-figure source.
 - **CPU-only:** parser audits, paired tests, baselines that read saved predictions, McNemar, Holm/BH, cluster bootstrap, ρ CIs, Fase B metrics.
 - **GPU-only:** re-running LLM inference from scratch (Colab T4, 4-bit NF4).
 - **Known limits:** stored outputs are capped at 200 characters, so “no digit” counts are an upper bound; 4-bit NF4 kernels are not bit-reproducible across GPUs, so one greedy run per cell is reported.
@@ -183,8 +187,7 @@ variant b3 emits bare digits, so a bracket-only parser records n = 0 there; use
 
 - **Code:** MIT — see [`LICENSE`](LICENSE).
 - **Paper and documentation:** CC BY 4.0 — see [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0).
-
-If the source-dataset terms do not permit redistribution of review text, the `preprocessed/*_1500.csv` files must be replaced by ID-only versions before public release.
+- **Third-party data:** the `preprocessed/` review text is not redistributed; see [`DATA_AVAILABILITY.md`](DATA_AVAILABILITY.md).
 
 ## Citation
 
