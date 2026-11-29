@@ -1,0 +1,3 @@
+dataset,test,n_pairs,hodges_lehmann,median
+amazon,F5 b2 minus C,1152,0.25,0.5
+yelp,F5 b2 minus C,682,0.75,0.5

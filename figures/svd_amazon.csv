@@ -1,0 +1,2 @@
+dataset,baseline,n,mae,rmse,bias,item_key,n_eval_not_found,train_rows
+amazon,svd_holdout_k32,1500,0.9473882847741987,1.3580169546290648,-0.04291086023857937,parent_asin,0,5710610

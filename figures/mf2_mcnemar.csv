@@ -1,0 +1,5 @@
+dataset,reading,n_pairs,a_to_b_gain,a_to_b_loss,p
+amazon,round_half_up,756,22,251,2.1213222182452368e-50
+amazon,floor,756,382,11,7.668261367815997e-98
+yelp,round_half_up,18,3,4,1.0
+yelp,floor,18,9,0,0.00390625
