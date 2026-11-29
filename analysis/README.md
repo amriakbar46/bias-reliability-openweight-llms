@@ -22,9 +22,10 @@ python3 analysis/audit_numbers.py             # checks manuscript numbers agains
 ```
 
 Dependencies: `numpy`, `pandas`, `scipy`, `scikit-learn` (no GPU).
-Inputs: `results/predictions_*.csv`, `preprocessed/*_1500.csv`; `04_baselines.py` also needs
+Inputs: `results/predictions_*.csv` (included); `preprocessed/*_1500.csv` (not included —
+request from the authors; see `DATA_AVAILABILITY.md`). `04_baselines.py` also needs
 `dataset raw/movielens/ml-1m/ratings.dat`, and `06_svd_yelp.py` needs the raw Yelp JSON files.
-The raw datasets are **not** redistributed in this repository.
+The raw datasets and the preprocessed evaluation sets are **not** redistributed here.
 
 ## Parser modes
 
