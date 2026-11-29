@@ -3,6 +3,7 @@ message: "If you use this repository, please cite the paper and the Zenodo relea
 title: "Bias and Reliability of Open-Weight LLMs in Rating Prediction Across Domains Using Text-Rich and Metadata-Only Inputs"
 version: 1.0.0
 date-released: 2026-11-29
+doi: "10.5281/zenodo.24663661"
 license: CC-BY-4.0
 repository-code: "https://github.com/amriakbar46/bias-reliability-openweight-llms"
 authors:

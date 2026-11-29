@@ -3,9 +3,11 @@
 > **Do LLMs still “predict” ratings when the review is hidden?**
 > Reproducible benchmark for 5 open-weight models across text-rich vs. metadata-only inputs — with parser audits, paired tests, and prompt-sensitivity variants.
 
-[![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/) [![Jupyter](https://img.shields.io/badge/jupyter-notebooks-orange)](https://jupyter.org/) [![GPU](https://img.shields.io/badge/GPU-Tesla_T4-green)](https://colab.research.google.com/) ![Models](https://img.shields.io/badge/models-5_open--weight_7B--14B-purple.svg) ![Inferences](https://img.shields.io/badge/inferences-97,500-purple.svg)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/) [![Jupyter](https://img.shields.io/badge/jupyter-notebooks-orange)](https://jupyter.org/) [![GPU](https://img.shields.io/badge/GPU-Tesla_T4-green)](https://colab.research.google.com/) ![Models](https://img.shields.io/badge/models-5_open--weight_7B--14B-purple.svg) ![Inferences](https://img.shields.io/badge/inferences-97,500-purple.svg) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24663661.svg)](https://doi.org/10.5281/zenodo.24663661)
 
 📄 **Paper (PDF):** [`Bias_and_Reliability_of_Open_Weight_LLMs_in_Rating_Prediction_Across_Domains_Using_Text_Rich_and_Metadata_Only_Inputs.pdf`](Bias_and_Reliability_of_Open_Weight_LLMs_in_Rating_Prediction_Across_Domains_Using_Text_Rich_and_Metadata_Only_Inputs.pdf)
+
+**Zenodo DOI (v1.0.0):** [10.5281/zenodo.24663661](https://doi.org/10.5281/zenodo.24663661) · **All versions:** [10.5281/zenodo.24663660](https://doi.org/10.5281/zenodo.24663660)
 
 ## TL;DR
 
@@ -192,17 +194,19 @@ variant b3 emits bare digits, so a bracket-only parser records n = 0 there; use
 ## Citation
 
 ```bibtex
-@misc{bias-reliability-openweight-llms,
+@software{bias-reliability-openweight-llms,
   author    = {Fithri, Kafiyatul and Akbar, Yoan Amri and Sunaryono, Dwi and Amaliah, Bilqis},
   title     = {Bias and Reliability of Open-Weight LLMs in Rating Prediction Across Domains
                Using Text-Rich and Metadata-Only Inputs},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {v1.0.0},
-  note      = {Code and results repository (37.5k main + 60k variant inferences); DOI to be assigned},
-  url       = {https://github.com/amriakbar46/bias-reliability-openweight-llms}
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.24663661},
+  url       = {https://doi.org/10.5281/zenodo.24663661}
 }
 ```
+
+For all versions, use the concept DOI: [10.5281/zenodo.24663660](https://doi.org/10.5281/zenodo.24663660).
 
 ---
 
