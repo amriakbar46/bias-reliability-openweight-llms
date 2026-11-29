@@ -1,0 +1,1691 @@
+index,dataset,true_rating,pred_rating,raw,parse_ok,seconds,pattern_used,variant,max_new_tokens
+0,yelp_masked,1,5,Rating: 5,True,3.611304998397827,0,b4_fewshot,200
+1,yelp_masked,1,2,"Rating: 2
+
+Note: The category ""Home Services"" seems out of place for a hotel-like business such as ""Extended Stay America"". This inconsistency might suggest a lower rating due to potential misclassifi",True,15.943994760513306,0,b4_fewshot,200
+2,yelp_masked,2,3,Rating: 3,True,3.6068756580352783,0,b4_fewshot,200
+3,yelp_masked,4,3,Rating: 3,True,3.590251445770264,0,b4_fewshot,200
+4,yelp_masked,1,3,Rating: 3,True,3.587432146072388,0,b4_fewshot,200
+5,yelp_masked,5,4,Rating: 4,True,3.5951173305511475,0,b4_fewshot,200
+6,yelp_masked,5,5,Rating: 5,True,3.610013961791992,0,b4_fewshot,200
+7,yelp_masked,5,3,Rating: 3,True,3.612871646881104,0,b4_fewshot,200
+8,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services might receive a higher rating, especially if they operate in ",True,13.367064237594604,0,b4_fewshot,200
+9,yelp_masked,5,3,Rating: 3,True,3.604768753051758,0,b4_fewshot,200
+10,yelp_masked,1,3,Rating: 3,True,3.612441539764404,0,b4_fewshot,200
+11,yelp_masked,4,4,Rating: 4,True,3.615267038345337,0,b4_fewshot,200
+12,yelp_masked,1,3,Rating: 3,True,3.615267038345337,0,b4_fewshot,200
+13,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings, especially if they specialize",True,15.962651252746582,0,b4_fewshot,200
+14,yelp_masked,5,3,Rating: 3,True,3.605255126953125,0,b4_fewshot,200
+15,yelp_masked,1,4,Rating: 4,True,3.625528573989868,0,b4_fewshot,200
+16,yelp_masked,1,5,Rating: 5,True,3.609317779541016,0,b4_fewshot,200
+17,yelp_masked,5,4,Rating: 4,True,3.610486268997192,0,b4_fewshot,200
+18,yelp_masked,3,3,Rating: 3,True,3.59075140953064,0,b4_fewshot,200
+19,yelp_masked,5,3,Rating: 3,True,3.604907274246216,0,b4_fewshot,200
+20,yelp_masked,5,5,Rating: 5,True,3.596143960952759,0,b4_fewshot,200
+21,yelp_masked,4,5,Rating: 5,True,3.5938446521759038,0,b4_fewshot,200
+22,yelp_masked,1,4,Rating: 4,True,3.6112232208251953,0,b4_fewshot,200
+23,yelp_masked,5,4,Rating: 4,True,3.616405963897705,0,b4_fewshot,200
+24,yelp_masked,1,4,Rating: 4,True,3.612684965133667,0,b4_fewshot,200
+25,yelp_masked,4,4,Rating: 4,True,3.6133203506469727,0,b4_fewshot,200
+26,yelp_masked,5,4,Rating: 4,True,3.641980171203613,0,b4_fewshot,200
+27,yelp_masked,5,4,Rating: 4,True,3.6375865936279297,0,b4_fewshot,200
+28,yelp_masked,5,4,Rating: 4,True,3.633743286132813,0,b4_fewshot,200
+29,yelp_masked,1,4,Rating: 4,True,3.654815435409546,0,b4_fewshot,200
+30,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respons",True,12.743019104003906,0,b4_fewshot,200
+31,yelp_masked,5,4,Rating: 4,True,3.657648801803589,0,b4_fewshot,200
+32,yelp_masked,1,4,Rating: 4,True,3.650397300720215,0,b4_fewshot,200
+33,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses categorized under Home Services might receive a higher rating, especially if they are specialized",True,14.4555344581604,0,b4_fewshot,200
+34,yelp_masked,4,3,Rating: 3,True,3.631310224533081,0,b4_fewshot,200
+35,yelp_masked,5,3,Rating: 3,True,3.6099798679351807,0,b4_fewshot,200
+36,yelp_masked,5,3,Rating: 3,True,3.6102802753448486,0,b4_fewshot,200
+37,yelp_masked,3,3,Rating: 3,True,3.607377052307129,0,b4_fewshot,200
+38,yelp_masked,5,3,Rating: 3,True,3.611236095428467,0,b4_fewshot,200
+39,yelp_masked,5,4,Rating: 4,True,3.612234354019165,0,b4_fewshot,200
+40,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings as seen in the example wit",True,12.836038827896118,0,b4_fewshot,200
+41,yelp_masked,5,3,Rating: 3,True,3.614467859268189,0,b4_fewshot,200
+42,yelp_masked,5,4,Rating: 4,True,3.6117990016937256,0,b4_fewshot,200
+43,yelp_masked,5,3,Rating: 3,True,3.608201265335083,0,b4_fewshot,200
+44,yelp_masked,1,5,Rating: 5,True,3.61686372756958,0,b4_fewshot,200
+45,yelp_masked,5,3,Rating: 3,True,3.6099190711975098,0,b4_fewshot,200
+46,yelp_masked,2,3,Rating: 3,True,3.6100103855133057,0,b4_fewshot,200
+47,yelp_masked,3,3,Rating: 3,True,3.609315872192383,0,b4_fewshot,200
+48,yelp_masked,5,4,Rating: 4,True,3.608269691467285,0,b4_fewshot,200
+49,yelp_masked,4,3,Rating: 3,True,3.6081366539001465,0,b4_fewshot,200
+50,yelp_masked,1,3,Rating: 3,True,3.5966763496398926,0,b4_fewshot,200
+51,yelp_masked,5,3,Rating: 3,True,3.5944371223449707,0,b4_fewshot,200
+52,yelp_masked,5,4,Rating: 4,True,3.614259004592896,0,b4_fewshot,200
+53,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is speculative given the limited context and examples provided. The previous examples show a range of ratings but do not provide clear patterns linking the business cat",True,12.664644241333008,0,b4_fewshot,200
+54,yelp_masked,5,3,Rating: 3,True,3.6276044845581055,0,b4_fewshot,200
+55,yelp_masked,4,3,Rating: 3,True,3.619076013565064,0,b4_fewshot,200
+56,yelp_masked,2,3,Rating: 3,True,3.6166348457336426,0,b4_fewshot,200
+57,yelp_masked,3,3,Rating: 3,True,3.619751691818237,0,b4_fewshot,200
+58,yelp_masked,5,3,Rating: 3,True,3.636317729949951,0,b4_fewshot,200
+59,yelp_masked,1,3,Rating: 3,True,3.60761833190918,0,b4_fewshot,200
+60,yelp_masked,1,3,Rating: 3,True,3.608101129531861,0,b4_fewshot,200
+61,yelp_masked,3,4,Rating: 4,True,3.61536169052124,0,b4_fewshot,200
+62,yelp_masked,1,3,Rating: 3,True,3.62251353263855,0,b4_fewshot,200
+63,yelp_masked,3,3,Rating: 3,True,3.636468172073364,0,b4_fewshot,200
+64,yelp_masked,4,4,Rating: 4,True,3.63553524017334,0,b4_fewshot,200
+65,yelp_masked,5,3,Rating: 3,True,3.633946180343628,0,b4_fewshot,200
+66,yelp_masked,5,3,Rating: 3,True,3.632935047149658,0,b4_fewshot,200
+67,yelp_masked,4,3,Rating: 3,True,3.645962715148926,0,b4_fewshot,200
+68,yelp_masked,5,5,Rating: 5,True,3.656388759613037,0,b4_fewshot,200
+69,yelp_masked,5,3,Rating: 3,True,3.6556570529937744,0,b4_fewshot,200
+70,yelp_masked,5,3,Rating: 3,True,3.6611034870147705,0,b4_fewshot,200
+71,yelp_masked,4,4,Rating: 4,True,3.632081985473633,0,b4_fewshot,200
+72,yelp_masked,5,3,Rating: 3,True,3.638230323791504,0,b4_fewshot,200
+73,yelp_masked,3,3,Rating: 3,True,3.6765174865722656,0,b4_fewshot,200
+74,yelp_masked,1,3,Rating: 3,True,3.652960538864136,0,b4_fewshot,200
+75,yelp_masked,4,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respons",True,12.7641499042511,0,b4_fewshot,200
+76,yelp_masked,3,3,Rating: 3,True,3.6572768688201904,0,b4_fewshot,200
+77,yelp_masked,4,4,Rating: 4,True,3.609619617462158,0,b4_fewshot,200
+78,yelp_masked,2,3,Rating: 3,True,3.611417770385742,0,b4_fewshot,200
+79,yelp_masked,5,3,Rating: 3,True,3.6286134719848633,0,b4_fewshot,200
+80,yelp_masked,1,5,Rating: 5,True,3.6130666732788086,0,b4_fewshot,200
+81,yelp_masked,4,3,Rating: 3,True,3.6011712551116943,0,b4_fewshot,200
+82,yelp_masked,5,3,Rating: 3,True,3.5938167572021484,0,b4_fewshot,200
+83,yelp_masked,3,4,Rating: 4,True,3.5896661281585693,0,b4_fewshot,200
+84,yelp_masked,5,3,Rating: 3,True,3.614506244659424,0,b4_fewshot,200
+85,yelp_masked,5,3,Rating: 3,True,3.607913255691528,0,b4_fewshot,200
+86,yelp_masked,3,3,Rating: 3,True,3.613004207611084,0,b4_fewshot,200
+87,yelp_masked,5,3,Rating: 3,True,3.6323282718658447,0,b4_fewshot,200
+88,yelp_masked,5,3,Rating: 3,True,3.636554718017578,0,b4_fewshot,200
+89,yelp_masked,1,4,Rating: 4,True,3.6406097412109375,0,b4_fewshot,200
+90,yelp_masked,3,4,Rating: 4,True,3.661724090576172,0,b4_fewshot,200
+91,yelp_masked,4,3,Rating: 3,True,3.63969349861145,0,b4_fewshot,200
+92,yelp_masked,3,3,Rating: 3,True,3.6560449600219727,0,b4_fewshot,200
+93,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services might receive a high rating if there's no negative context pr",True,12.748175382614136,0,b4_fewshot,200
+94,yelp_masked,5,4,Rating: 4,True,3.660562753677368,0,b4_fewshot,200
+95,yelp_masked,4,3,Rating: 3,True,3.674943685531616,0,b4_fewshot,200
+96,yelp_masked,4,3,Rating: 3,True,3.653679847717285,0,b4_fewshot,200
+97,yelp_masked,5,3,Rating: 3,True,3.629229784011841,0,b4_fewshot,200
+98,yelp_masked,1,5,"Rating: 5
+
+(Note: The prediction is made based on the limited examples provided. Since there's no direct pattern linking the categories or cities to specific ratings from the given examples, the respo",True,12.688905477523804,0,b4_fewshot,200
+99,yelp_masked,5,3,Rating: 3,True,3.608348608016968,0,b4_fewshot,200
+100,yelp_masked,1,3,Rating: 3,True,3.60401463508606,0,b4_fewshot,200
+101,yelp_masked,5,3,Rating: 3,True,3.608381986618042,0,b4_fewshot,200
+102,yelp_masked,1,3,Rating: 3,True,3.599257469177246,0,b4_fewshot,200
+103,yelp_masked,1,5,Rating: 5,True,3.60493540763855,0,b4_fewshot,200
+104,yelp_masked,2,3,Rating: 3,True,3.613160133361816,0,b4_fewshot,200
+105,yelp_masked,4,3,Rating: 3,True,3.61625337600708,0,b4_fewshot,200
+106,yelp_masked,5,3,Rating: 3,True,3.6081981658935542,0,b4_fewshot,200
+107,yelp_masked,5,4,Rating: 4,True,3.629709005355835,0,b4_fewshot,200
+108,yelp_masked,5,3,Rating: 3,True,3.647129535675049,0,b4_fewshot,200
+109,yelp_masked,4,3,Rating: 3,True,3.638157844543457,0,b4_fewshot,200
+110,yelp_masked,5,3,Rating: 3,True,3.642414569854736,0,b4_fewshot,200
+111,yelp_masked,5,4,Rating: 4,True,3.642407178878784,0,b4_fewshot,200
+112,yelp_masked,5,3,Rating: 3,True,3.655313014984131,0,b4_fewshot,200
+113,yelp_masked,1,3,Rating: 3,True,3.657841444015503,0,b4_fewshot,200
+114,yelp_masked,2,3,Rating: 3,True,3.643996238708496,0,b4_fewshot,200
+115,yelp_masked,5,3,Rating: 3,True,3.669015407562256,0,b4_fewshot,200
+116,yelp_masked,5,3,Rating: 3,True,3.650127649307251,0,b4_fewshot,200
+117,yelp_masked,4,4,Rating: 4,True,3.652510404586792,0,b4_fewshot,200
+118,yelp_masked,2,3,Rating: 3,True,3.653450965881348,0,b4_fewshot,200
+119,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is speculative given the limited context and examples provided. The high rating assigned to ""Tom Shell Plumbing"" under the category of Home Services might suggest a sim",True,20.37443470954895,0,b4_fewshot,200
+120,yelp_masked,5,3,Rating: 3,True,3.633392810821533,0,b4_fewshot,200
+121,yelp_masked,1,5,Rating: 5,True,3.630294322967529,0,b4_fewshot,200
+122,yelp_masked,4,5,"Rating: 5
+
+(Note: The prediction is speculative given the limited context and examples provided. The categories and cities do not provide strong indicators of the rating without more specific details ",True,10.27102541923523,0,b4_fewshot,200
+123,yelp_masked,5,3,Rating: 3,True,3.591465950012207,0,b4_fewshot,200
+124,yelp_masked,5,3,Rating: 3,True,3.5914149284362797,0,b4_fewshot,200
+125,yelp_masked,4,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct pattern linking the category or city to the rating from the given examples, the response is spec",True,12.657864332199097,0,b4_fewshot,200
+126,yelp_masked,1,4,Rating: 4,True,3.6203458309173584,0,b4_fewshot,200
+127,yelp_masked,4,4,Rating: 4,True,3.602648496627808,0,b4_fewshot,200
+128,yelp_masked,5,4,Rating: 4,True,3.613458156585693,0,b4_fewshot,200
+129,yelp_masked,5,3,Rating: 3,True,3.618586778640747,0,b4_fewshot,200
+130,yelp_masked,5,5,Rating: 5,True,3.6127476692199703,0,b4_fewshot,200
+131,yelp_masked,4,4,Rating: 4,True,3.6117312908172607,0,b4_fewshot,200
+132,yelp_masked,1,5,Rating: 5,True,3.604767322540283,0,b4_fewshot,200
+133,yelp_masked,3,3,Rating: 3,True,3.611873149871826,0,b4_fewshot,200
+134,yelp_masked,5,3,Rating: 3,True,3.610251426696777,0,b4_fewshot,200
+135,yelp_masked,4,3,Rating: 3,True,3.5963497161865234,0,b4_fewshot,200
+136,yelp_masked,2,3,Rating: 3,True,3.612458467483521,0,b4_fewshot,200
+137,yelp_masked,5,3,Rating: 3,True,3.6101465225219727,0,b4_fewshot,200
+138,yelp_masked,5,4,Rating: 4,True,3.6108131408691406,0,b4_fewshot,200
+139,yelp_masked,4,4,Rating: 4,True,3.6063232421875,0,b4_fewshot,200
+140,yelp_masked,5,4,Rating: 4,True,3.633933067321777,0,b4_fewshot,200
+141,yelp_masked,4,3,Rating: 3,True,3.642472982406616,0,b4_fewshot,200
+142,yelp_masked,5,5,Rating: 5,True,3.633077621459961,0,b4_fewshot,200
+143,yelp_masked,4,3,Rating: 3,True,3.620485305786133,0,b4_fewshot,200
+144,yelp_masked,1,3,Rating: 3,True,3.642236232757568,0,b4_fewshot,200
+145,yelp_masked,5,4,Rating: 4,True,3.657553434371948,0,b4_fewshot,200
+146,yelp_masked,1,4,Rating: 4,True,3.630261898040772,0,b4_fewshot,200
+147,yelp_masked,5,4,Rating: 4,True,3.65285849571228,0,b4_fewshot,200
+148,yelp_masked,5,3,Rating: 3,True,3.620058059692383,0,b4_fewshot,200
+149,yelp_masked,5,3,Rating: 3,True,3.655506849288941,0,b4_fewshot,200
+150,yelp_masked,5,4,Rating: 4,True,3.6605417728424072,0,b4_fewshot,200
+151,yelp_masked,1,4,Rating: 4,True,3.6588408946990967,0,b4_fewshot,200
+152,yelp_masked,5,3,Rating: 3,True,3.6617681980133057,0,b4_fewshot,200
+153,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided. The actual rating could vary depending on more detailed context or additional data points not provided here.",True,8.965039491653442,0,b4_fewshot,200
+154,yelp_masked,5,4,Rating: 4,True,3.652912139892578,0,b4_fewshot,200
+155,yelp_masked,5,4,Rating: 4,True,3.654865026473999,0,b4_fewshot,200
+156,yelp_masked,5,5,Rating: 5,True,3.645097494125366,0,b4_fewshot,200
+157,yelp_masked,3,3,Rating: 3,True,3.631448984146118,0,b4_fewshot,200
+158,yelp_masked,5,3,Rating: 3,True,3.6083457469940186,0,b4_fewshot,200
+159,yelp_masked,4,3,Rating: 3,True,3.6181044578552246,0,b4_fewshot,200
+160,yelp_masked,5,3,Rating: 3,True,3.6042909622192383,0,b4_fewshot,200
+161,yelp_masked,5,3,Rating: 3,True,3.611445903778076,0,b4_fewshot,200
+162,yelp_masked,1,4,Rating: 4,True,3.610145330429077,0,b4_fewshot,200
+163,yelp_masked,2,5,Rating: 5,True,3.613910436630249,0,b4_fewshot,200
+164,yelp_masked,5,4,Rating: 4,True,3.6139209270477295,0,b4_fewshot,200
+165,yelp_masked,5,3,Rating: 3,True,3.6105313301086426,0,b4_fewshot,200
+166,yelp_masked,5,5,Rating: 5,True,3.623434543609619,0,b4_fewshot,200
+167,yelp_masked,1,5,Rating: 5,True,3.625553131103516,0,b4_fewshot,200
+168,yelp_masked,4,3,Rating: 3,True,3.604140520095825,0,b4_fewshot,200
+169,yelp_masked,1,3,Rating: 3,True,3.6368215084075928,0,b4_fewshot,200
+170,yelp_masked,5,3,Rating: 3,True,3.6172709465026855,0,b4_fewshot,200
+171,yelp_masked,5,4,Rating: 4,True,3.638845920562744,0,b4_fewshot,200
+172,yelp_masked,5,3,Rating: 3,True,3.619175910949707,0,b4_fewshot,200
+173,yelp_masked,4,4,Rating: 4,True,3.605224847793579,0,b4_fewshot,200
+174,yelp_masked,3,3,Rating: 3,True,3.615953207015991,0,b4_fewshot,200
+175,yelp_masked,5,3,Rating: 3,True,3.6433143615722656,0,b4_fewshot,200
+176,yelp_masked,1,5,Rating: 5,True,3.642641544342041,0,b4_fewshot,200
+177,yelp_masked,5,4,Rating: 4,True,3.6438841819763184,0,b4_fewshot,200
+178,yelp_masked,4,3,Rating: 3,True,3.644040822982788,0,b4_fewshot,200
+179,yelp_masked,5,5,Rating: 5,True,3.641028642654419,0,b4_fewshot,200
+180,yelp_masked,5,3,Rating: 3,True,3.63063645362854,0,b4_fewshot,200
+181,yelp_masked,2,4,Rating: 4,True,3.659864902496338,0,b4_fewshot,200
+182,yelp_masked,5,3,Rating: 3,True,3.645422220230103,0,b4_fewshot,200
+183,yelp_masked,1,3,Rating: 3,True,3.6571526527404794,0,b4_fewshot,200
+184,yelp_masked,5,5,Rating: 5,True,3.641743421554565,0,b4_fewshot,200
+185,yelp_masked,5,4,Rating: 4,True,3.66949725151062,0,b4_fewshot,200
+186,yelp_masked,5,3,Rating: 3,True,3.657913208007813,0,b4_fewshot,200
+187,yelp_masked,2,3,Rating: 3,True,3.660511493682861,0,b4_fewshot,200
+188,yelp_masked,5,4,Rating: 4,True,3.658488750457764,0,b4_fewshot,200
+189,yelp_masked,3,5,"Rating: 5
+
+(Note: The prediction is speculative given the limited context and examples provided. The previous businesses had a variety of ratings, and without specific indicators about ""The View At Mo",True,12.727365732192991,0,b4_fewshot,200
+190,yelp_masked,5,3,Rating: 3,True,3.65165638923645,0,b4_fewshot,200
+191,yelp_masked,3,4,Rating: 4,True,3.641507148742676,0,b4_fewshot,200
+192,yelp_masked,2,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses categorized under Home Services in the given dataset tend to receive higher ratings, as seen ",True,13.543011665344238,0,b4_fewshot,200
+193,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services in different cities might receive high ratings if they provid",True,14.03840184211731,0,b4_fewshot,200
+194,yelp_masked,5,3,Rating: 3,True,3.6000986099243164,0,b4_fewshot,200
+195,yelp_masked,3,3,Rating: 3,True,3.6005516052246094,0,b4_fewshot,200
+196,yelp_masked,4,4,Rating: 4,True,3.613654851913452,0,b4_fewshot,200
+197,yelp_masked,5,3,Rating: 3,True,3.614783525466919,0,b4_fewshot,200
+198,yelp_masked,5,3,Rating: 3,True,3.607965230941773,0,b4_fewshot,200
+199,yelp_masked,4,3,Rating: 3,True,3.594237804412842,0,b4_fewshot,200
+200,yelp_masked,2,3,Rating: 3,True,3.608321189880371,0,b4_fewshot,200
+201,yelp_masked,5,3,Rating: 3,True,3.6063170433044434,0,b4_fewshot,200
+202,yelp_masked,1,3,Rating: 3,True,3.6283810138702393,0,b4_fewshot,200
+203,yelp_masked,4,3,Rating: 3,True,3.616897821426392,0,b4_fewshot,200
+204,yelp_masked,1,5,Rating: 5,True,3.6194369792938232,0,b4_fewshot,200
+205,yelp_masked,4,4,Rating: 4,True,3.6200106143951416,0,b4_fewshot,200
+206,yelp_masked,5,3,Rating: 3,True,3.631821632385254,0,b4_fewshot,200
+207,yelp_masked,5,3,Rating: 3,True,3.6294877529144287,0,b4_fewshot,200
+208,yelp_masked,5,3,Rating: 3,True,3.64740252494812,0,b4_fewshot,200
+209,yelp_masked,4,4,Rating: 4,True,3.645915985107422,0,b4_fewshot,200
+210,yelp_masked,3,3,Rating: 3,True,3.638254642486572,0,b4_fewshot,200
+211,yelp_masked,1,5,Rating: 5,True,3.6307950019836426,0,b4_fewshot,200
+212,yelp_masked,1,3,Rating: 3,True,3.615635633468628,0,b4_fewshot,200
+213,yelp_masked,1,5,Rating: 5,True,3.6316754817962646,0,b4_fewshot,200
+214,yelp_masked,4,3,Rating: 3,True,3.65566086769104,0,b4_fewshot,200
+215,yelp_masked,5,3,Rating: 3,True,3.635188102722168,0,b4_fewshot,200
+216,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings as seen in the example wit",True,12.89516305923462,0,b4_fewshot,200
+217,yelp_masked,1,3,Rating: 3,True,3.6483986377716064,0,b4_fewshot,200
+218,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct correlation or pattern that can be clearly identified from the given examples, the response is s",True,12.863739013671877,0,b4_fewshot,200
+219,yelp_masked,5,3,Rating: 3,True,3.609402894973755,0,b4_fewshot,200
+220,yelp_masked,5,5,Rating: 5,True,3.6154258251190186,0,b4_fewshot,200
+221,yelp_masked,5,3,Rating: 3,True,3.606466293334961,0,b4_fewshot,200
+222,yelp_masked,1,4,Rating: 4,True,3.6087863445281982,0,b4_fewshot,200
+223,yelp_masked,1,4,Rating: 4,True,3.606124877929688,0,b4_fewshot,200
+224,yelp_masked,1,3,Rating: 3,True,3.613882303237915,0,b4_fewshot,200
+225,yelp_masked,3,4,Rating: 4,True,3.5976808071136475,0,b4_fewshot,200
+226,yelp_masked,2,3,Rating: 3,True,3.600234270095825,0,b4_fewshot,200
+227,yelp_masked,5,3,Rating: 3,True,3.6123993396759033,0,b4_fewshot,200
+228,yelp_masked,5,5,Rating: 5,True,3.5975184440612797,0,b4_fewshot,200
+229,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings as seen in the example with ""T",True,13.17367386817932,0,b4_fewshot,200
+230,yelp_masked,5,5,Rating: 5,True,3.6055943965911865,0,b4_fewshot,200
+231,yelp_masked,5,3,Rating: 3,True,3.612316846847534,0,b4_fewshot,200
+232,yelp_masked,5,3,Rating: 3,True,3.606999158859253,0,b4_fewshot,200
+233,yelp_masked,5,4,Rating: 4,True,3.611774444580078,0,b4_fewshot,200
+234,yelp_masked,2,4,Rating: 4,True,3.611776113510132,0,b4_fewshot,200
+235,yelp_masked,5,4,Rating: 4,True,3.611966848373413,0,b4_fewshot,200
+236,yelp_masked,1,4,Rating: 4,True,3.606846809387207,0,b4_fewshot,200
+237,yelp_masked,5,5,Rating: 5,True,3.6106808185577393,0,b4_fewshot,200
+238,yelp_masked,5,5,"Rating: 5
+
+(Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respon",True,12.693543910980225,0,b4_fewshot,200
+239,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services in a specific city might receive a high rating if there's no ",True,13.215586185455322,0,b4_fewshot,200
+240,yelp_masked,4,3,Rating: 3,True,3.629599094390869,0,b4_fewshot,200
+241,yelp_masked,1,4,Rating: 4,True,3.6219794750213614,0,b4_fewshot,200
+242,yelp_masked,5,3,Rating: 3,True,3.6069588661193848,0,b4_fewshot,200
+243,yelp_masked,1,3,Rating: 3,True,3.606300592422485,0,b4_fewshot,200
+244,yelp_masked,1,3,Rating: 3,True,3.6138174533844,0,b4_fewshot,200
+245,yelp_masked,5,3,Rating: 3,True,3.60862398147583,0,b4_fewshot,200
+246,yelp_masked,1,5,Rating: 5,True,3.609811305999756,0,b4_fewshot,200
+247,yelp_masked,1,5,Rating: 5,True,3.60836124420166,0,b4_fewshot,200
+248,yelp_masked,5,4,Rating: 4,True,3.6121573448181152,0,b4_fewshot,200
+249,yelp_masked,5,3,Rating: 3,True,3.6122987270355225,0,b4_fewshot,200
+250,yelp_masked,1,4,Rating: 4,True,3.6014151573181152,0,b4_fewshot,200
+251,yelp_masked,5,3,Rating: 3,True,3.609685182571411,0,b4_fewshot,200
+252,yelp_masked,1,5,Rating: 5,True,3.605484962463379,0,b4_fewshot,200
+253,yelp_masked,5,3,Rating: 3,True,3.610464096069336,0,b4_fewshot,200
+254,yelp_masked,2,5,"Rating: 5
+
+(Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respon",True,12.692230224609377,0,b4_fewshot,200
+255,yelp_masked,1,3,Rating: 3,True,3.602720260620117,0,b4_fewshot,200
+256,yelp_masked,5,3,Rating: 3,True,3.59942364692688,0,b4_fewshot,200
+257,yelp_masked,3,3,Rating: 3,True,3.613007068634033,0,b4_fewshot,200
+258,yelp_masked,4,4,Rating: 4,True,3.612717390060425,0,b4_fewshot,200
+259,yelp_masked,2,5,Rating: 5,True,3.61193585395813,0,b4_fewshot,200
+260,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings, especially if they operate in",True,14.406467199325562,0,b4_fewshot,200
+261,yelp_masked,4,3,Rating: 3,True,3.621751070022583,0,b4_fewshot,200
+262,yelp_masked,3,4,Rating: 4,True,3.609706163406372,0,b4_fewshot,200
+263,yelp_masked,5,3,Rating: 3,True,3.611704826354981,0,b4_fewshot,200
+264,yelp_masked,5,4,Rating: 4,True,3.6117236614227295,0,b4_fewshot,200
+265,yelp_masked,1,5,Rating: 5,True,3.608917713165283,0,b4_fewshot,200
+266,yelp_masked,5,4,Rating: 4,True,3.614181518554688,0,b4_fewshot,200
+267,yelp_masked,4,3,Rating: 3,True,3.6179797649383545,0,b4_fewshot,200
+268,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is speculative given the limited context and examples provided. The high rating assigned to ""Tom Shell Plumbing"" under the category of Home Services might suggest a sim",True,20.284082174301147,0,b4_fewshot,200
+269,yelp_masked,5,3,Rating: 3,True,3.63969087600708,0,b4_fewshot,200
+270,yelp_masked,3,3,Rating: 3,True,3.605640172958374,0,b4_fewshot,200
+271,yelp_masked,5,3,Rating: 3,True,3.6266369819641113,0,b4_fewshot,200
+272,yelp_masked,5,3,Rating: 3,True,3.615679264068604,0,b4_fewshot,200
+273,yelp_masked,5,5,Rating: 5,True,3.606555938720703,0,b4_fewshot,200
+274,yelp_masked,5,4,"Rating: 4
+
+Explanation: The category ""Shopping"" listed for the Santa Barbara Botanic Garden seems somewhat unusual as botanic gardens are typically not categorized under shopping but rather as parks o",True,24.444600105285645,0,b4_fewshot,200
+275,yelp_masked,5,5,Rating: 5,True,3.5927891731262207,0,b4_fewshot,200
+276,yelp_masked,5,5,Rating: 5,True,3.6179568767547607,0,b4_fewshot,200
+277,yelp_masked,1,5,Rating: 5,True,3.617426633834839,0,b4_fewshot,200
+278,yelp_masked,3,3,Rating: 3,True,3.6144027709960938,0,b4_fewshot,200
+279,yelp_masked,5,4,Rating: 4,True,3.6125409603118896,0,b4_fewshot,200
+280,yelp_masked,1,5,Rating: 5,True,3.6007072925567627,0,b4_fewshot,200
+281,yelp_masked,3,4,Rating: 4,True,3.612144947052002,0,b4_fewshot,200
+282,yelp_masked,5,5,Rating: 5,True,3.597693681716919,0,b4_fewshot,200
+283,yelp_masked,5,4,Rating: 4,True,3.611239910125733,0,b4_fewshot,200
+284,yelp_masked,1,3,Rating: 3,True,3.610415458679199,0,b4_fewshot,200
+285,yelp_masked,3,4,Rating: 4,True,3.6068308353424072,0,b4_fewshot,200
+286,yelp_masked,4,3,Rating: 3,True,3.611229181289673,0,b4_fewshot,200
+287,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses categorized under Home Services might receive higher ratings, especially if they operate in desir",True,13.363672733306885,0,b4_fewshot,200
+288,yelp_masked,5,3,Rating: 3,True,3.5999467372894287,0,b4_fewshot,200
+289,yelp_masked,1,4,Rating: 4,True,3.6138899326324463,0,b4_fewshot,200
+290,yelp_masked,5,4,Rating: 4,True,3.610504627227783,0,b4_fewshot,200
+291,yelp_masked,1,5,Rating: 5,True,3.6261682510375977,0,b4_fewshot,200
+292,yelp_masked,2,3,Rating: 3,True,3.618083477020264,0,b4_fewshot,200
+293,yelp_masked,5,5,Rating: 5,True,3.61339807510376,0,b4_fewshot,200
+294,yelp_masked,3,4,Rating: 4,True,3.6112775802612314,0,b4_fewshot,200
+295,yelp_masked,5,4,Rating: 4,True,3.598985433578491,0,b4_fewshot,200
+296,yelp_masked,5,4,Rating: 4,True,3.620321989059448,0,b4_fewshot,200
+297,yelp_masked,5,5,Rating: 5,True,3.613651752471924,0,b4_fewshot,200
+298,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is speculative given the limited context and examples provided. The categories and cities alone do not provide enough information to accurately predict the rating with ",True,19.251991271972656,0,b4_fewshot,200
+299,yelp_masked,5,3,Rating: 3,True,3.635820627212525,0,b4_fewshot,200
+300,yelp_masked,4,3,Rating: 3,True,3.635864973068237,0,b4_fewshot,200
+301,yelp_masked,5,3,Rating: 3,True,3.6106863021850586,0,b4_fewshot,200
+302,yelp_masked,5,5,Rating: 5,True,3.606771945953369,0,b4_fewshot,200
+303,yelp_masked,1,4,"Rating: 4
+
+Explanation: The given examples suggest that businesses providing home services tend to receive higher ratings, with ""Tom Shell Plumbing"" receiving a perfect score of 5. However, there is n",True,17.67924952507019,0,b4_fewshot,200
+304,yelp_masked,1,3,Rating: 3,True,3.6125006675720215,0,b4_fewshot,200
+305,yelp_masked,5,3,Rating: 3,True,3.612883090972901,0,b4_fewshot,200
+306,yelp_masked,2,4,Rating: 4,True,3.6191487312316895,0,b4_fewshot,200
+307,yelp_masked,5,4,Rating: 4,True,3.61582350730896,0,b4_fewshot,200
+308,yelp_masked,5,3,Rating: 3,True,3.607088565826416,0,b4_fewshot,200
+309,yelp_masked,3,3,Rating: 3,True,3.611249208450317,0,b4_fewshot,200
+310,yelp_masked,1,3,Rating: 3,True,3.6132867336273193,0,b4_fewshot,200
+311,yelp_masked,1,5,Rating: 5,True,3.615388154983521,0,b4_fewshot,200
+312,yelp_masked,5,3,Rating: 3,True,3.601778268814087,0,b4_fewshot,200
+313,yelp_masked,4,3,Rating: 3,True,3.610272645950317,0,b4_fewshot,200
+314,yelp_masked,5,4,Rating: 4,True,3.612199068069458,0,b4_fewshot,200
+315,yelp_masked,5,3,Rating: 3,True,3.6118342876434326,0,b4_fewshot,200
+316,yelp_masked,5,3,Rating: 3,True,3.613170862197876,0,b4_fewshot,200
+317,yelp_masked,5,3,Rating: 3,True,3.627820014953613,0,b4_fewshot,200
+318,yelp_masked,4,4,Rating: 4,True,3.63978910446167,0,b4_fewshot,200
+319,yelp_masked,5,3,Rating: 3,True,3.62581205368042,0,b4_fewshot,200
+320,yelp_masked,4,3,Rating: 3,True,3.643113374710083,0,b4_fewshot,200
+321,yelp_masked,1,4,Rating: 4,True,3.646794557571411,0,b4_fewshot,200
+322,yelp_masked,1,4,Rating: 4,True,3.6537468433380127,0,b4_fewshot,200
+323,yelp_masked,1,4,Rating: 4,True,3.669029951095581,0,b4_fewshot,200
+324,yelp_masked,3,3,Rating: 3,True,3.6567113399505615,0,b4_fewshot,200
+325,yelp_masked,1,4,Rating: 4,True,3.659842014312744,0,b4_fewshot,200
+326,yelp_masked,2,3,Rating: 3,True,3.654978275299072,0,b4_fewshot,200
+327,yelp_masked,5,5,Rating: 5,True,3.663025379180908,0,b4_fewshot,200
+328,yelp_masked,4,3,Rating: 3,True,3.6451492309570312,0,b4_fewshot,200
+329,yelp_masked,5,3,Rating: 3,True,3.644043445587158,0,b4_fewshot,200
+330,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and there's no clear pattern linking the categories or cities to specific ratings. The response assumes that ""Home Services"" ",True,14.451908826828005,0,b4_fewshot,200
+331,yelp_masked,4,3,Rating: 3,True,3.638100862503052,0,b4_fewshot,200
+332,yelp_masked,1,4,Rating: 4,True,3.60438084602356,0,b4_fewshot,200
+333,yelp_masked,5,3,Rating: 3,True,3.608884334564209,0,b4_fewshot,200
+334,yelp_masked,5,3,Rating: 3,True,3.608707666397095,0,b4_fewshot,200
+335,yelp_masked,1,5,Rating: 5,True,3.613513469696045,0,b4_fewshot,200
+336,yelp_masked,5,3,Rating: 3,True,3.607208490371704,0,b4_fewshot,200
+337,yelp_masked,5,3,Rating: 3,True,3.596564769744873,0,b4_fewshot,200
+338,yelp_masked,1,4,Rating: 4,True,3.599817037582397,0,b4_fewshot,200
+339,yelp_masked,5,4,Rating: 4,True,3.6212644577026367,0,b4_fewshot,200
+340,yelp_masked,4,3,Rating: 3,True,3.607475757598877,0,b4_fewshot,200
+341,yelp_masked,5,3,Rating: 3,True,3.615268707275391,0,b4_fewshot,200
+342,yelp_masked,4,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and the assumption that businesses categorized under Home Services might receive a high rating if they provide specialize",True,16.023404598236084,0,b4_fewshot,200
+343,yelp_masked,5,5,"Rating: 5
+
+(Note: The prediction is made based on the limited examples provided. Since there's no direct correlation or pattern that can be clearly identified from the given examples, the response is ",True,14.957228183746338,0,b4_fewshot,200
+344,yelp_masked,1,5,Rating: 5,True,3.6152114868164062,0,b4_fewshot,200
+345,yelp_masked,2,4,Rating: 4,True,3.608107089996338,0,b4_fewshot,200
+346,yelp_masked,5,3,Rating: 3,True,3.611819267272949,0,b4_fewshot,200
+347,yelp_masked,5,3,Rating: 3,True,3.613739013671875,0,b4_fewshot,200
+348,yelp_masked,3,3,Rating: 3,True,3.611689567565918,0,b4_fewshot,200
+349,yelp_masked,1,3,Rating: 3,True,3.6110122203826895,0,b4_fewshot,200
+350,yelp_masked,4,3,Rating: 3,True,3.6077301502227774,0,b4_fewshot,200
+351,yelp_masked,5,3,Rating: 3,True,3.613516330718994,0,b4_fewshot,200
+352,yelp_masked,4,3,Rating: 3,True,3.619452714920044,0,b4_fewshot,200
+353,yelp_masked,5,3,Rating: 3,True,3.610811471939087,0,b4_fewshot,200
+354,yelp_masked,3,3,Rating: 3,True,3.613991737365722,0,b4_fewshot,200
+355,yelp_masked,4,3,Rating: 3,True,3.6110875606536874,0,b4_fewshot,200
+356,yelp_masked,1,3,Rating: 3,True,3.6160073280334473,0,b4_fewshot,200
+357,yelp_masked,2,3,Rating: 3,True,3.607455492019653,0,b4_fewshot,200
+358,yelp_masked,5,3,Rating: 3,True,3.612974166870117,0,b4_fewshot,200
+359,yelp_masked,4,3,Rating: 3,True,3.610179901123047,0,b4_fewshot,200
+360,yelp_masked,1,3,Rating: 3,True,3.609860420227051,0,b4_fewshot,200
+361,yelp_masked,2,4,Rating: 4,True,3.625593900680542,0,b4_fewshot,200
+362,yelp_masked,1,4,Rating: 4,True,3.6456143856048575,0,b4_fewshot,200
+363,yelp_masked,5,5,Rating: 5,True,3.597825527191162,0,b4_fewshot,200
+364,yelp_masked,1,5,Rating: 5,True,3.632102727890015,0,b4_fewshot,200
+365,yelp_masked,5,3,Rating: 3,True,3.606221437454224,0,b4_fewshot,200
+366,yelp_masked,1,3,Rating: 3,True,3.635053873062134,0,b4_fewshot,200
+367,yelp_masked,5,3,Rating: 3,True,3.629578113555908,0,b4_fewshot,200
+368,yelp_masked,4,3,Rating: 3,True,3.620074033737183,0,b4_fewshot,200
+369,yelp_masked,5,5,Rating: 5,True,3.625340461730957,0,b4_fewshot,200
+370,yelp_masked,5,3,Rating: 3,True,3.622499704360962,0,b4_fewshot,200
+371,yelp_masked,4,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respons",True,12.69084405899048,0,b4_fewshot,200
+372,yelp_masked,5,4,Rating: 4,True,3.6533377170562735,0,b4_fewshot,200
+373,yelp_masked,5,3,Rating: 3,True,3.632394552230835,0,b4_fewshot,200
+374,yelp_masked,5,2,"Rating: 2
+
+(Note: The prediction is speculative given the limited context and examples provided. Comcast services often receive mixed reviews due to varying service quality and customer experiences.)",True,8.775665044784546,0,b4_fewshot,200
+375,yelp_masked,5,3,Rating: 3,True,3.647235870361328,0,b4_fewshot,200
+376,yelp_masked,4,3,Rating: 3,True,3.638023614883423,0,b4_fewshot,200
+377,yelp_masked,5,3,Rating: 3,True,3.635198831558228,0,b4_fewshot,200
+378,yelp_masked,1,5,Rating: 5,True,3.6342365741729736,0,b4_fewshot,200
+379,yelp_masked,5,3,Rating: 3,True,3.6031126976013184,0,b4_fewshot,200
+380,yelp_masked,5,5,Rating: 5,True,3.636340856552124,0,b4_fewshot,200
+381,yelp_masked,5,4,Rating: 4,True,3.626271724700928,0,b4_fewshot,200
+382,yelp_masked,5,4,Rating: 4,True,3.632962703704834,0,b4_fewshot,200
+383,yelp_masked,5,4,Rating: 4,True,3.630879640579224,0,b4_fewshot,200
+384,yelp_masked,5,3,Rating: 3,True,3.623429775238037,0,b4_fewshot,200
+385,yelp_masked,4,4,Rating: 4,True,3.661576747894287,0,b4_fewshot,200
+386,yelp_masked,5,5,Rating: 5,True,3.6439249515533447,0,b4_fewshot,200
+387,yelp_masked,2,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respons",True,12.704153060913086,0,b4_fewshot,200
+388,yelp_masked,5,3,Rating: 3,True,3.65214204788208,0,b4_fewshot,200
+389,yelp_masked,5,4,Rating: 4,True,3.6478583812713614,0,b4_fewshot,200
+390,yelp_masked,5,3,Rating: 3,True,3.621094465255737,0,b4_fewshot,200
+391,yelp_masked,4,3,Rating: 3,True,3.641250133514404,0,b4_fewshot,200
+392,yelp_masked,5,4,Rating: 4,True,3.625274181365967,0,b4_fewshot,200
+393,yelp_masked,5,3,Rating: 3,True,3.6360738277435294,0,b4_fewshot,200
+394,yelp_masked,5,5,Rating: 5,True,3.6269826889038086,0,b4_fewshot,200
+395,yelp_masked,1,4,Rating: 4,True,3.61092472076416,0,b4_fewshot,200
+396,yelp_masked,4,3,Rating: 3,True,3.605600595474243,0,b4_fewshot,200
+397,yelp_masked,5,4,Rating: 4,True,3.614848136901856,0,b4_fewshot,200
+398,yelp_masked,1,4,Rating: 4,True,3.61488938331604,0,b4_fewshot,200
+399,yelp_masked,1,4,Rating: 4,True,3.6185362339019775,0,b4_fewshot,200
+400,yelp_masked,5,3,Rating: 3,True,3.613481998443604,0,b4_fewshot,200
+401,yelp_masked,1,3,Rating: 3,True,3.614343881607056,0,b4_fewshot,200
+402,yelp_masked,5,5,Rating: 5,True,3.6049206256866455,0,b4_fewshot,200
+403,yelp_masked,5,4,Rating: 4,True,3.615041971206665,0,b4_fewshot,200
+404,yelp_masked,1,3,Rating: 3,True,3.6053967475891113,0,b4_fewshot,200
+405,yelp_masked,1,4,Rating: 4,True,3.6086061000823975,0,b4_fewshot,200
+406,yelp_masked,4,3,Rating: 3,True,3.616266012191773,0,b4_fewshot,200
+407,yelp_masked,4,3,Rating: 3,True,3.608928203582764,0,b4_fewshot,200
+408,yelp_masked,3,4,Rating: 4,True,3.639571189880371,0,b4_fewshot,200
+409,yelp_masked,1,5,Rating: 5,True,3.637528896331787,0,b4_fewshot,200
+410,yelp_masked,1,5,Rating: 5,True,3.632516384124756,0,b4_fewshot,200
+411,yelp_masked,4,3,Rating: 3,True,3.64342188835144,0,b4_fewshot,200
+412,yelp_masked,4,3,Rating: 3,True,3.6397688388824463,0,b4_fewshot,200
+413,yelp_masked,3,3,Rating: 3,True,3.6320667266845694,0,b4_fewshot,200
+414,yelp_masked,5,3,Rating: 3,True,3.632054567337036,0,b4_fewshot,200
+415,yelp_masked,4,3,Rating: 3,True,3.646122455596924,0,b4_fewshot,200
+416,yelp_masked,5,4,Rating: 4,True,3.634644031524658,0,b4_fewshot,200
+417,yelp_masked,1,5,Rating: 5,True,3.648373603820801,0,b4_fewshot,200
+418,yelp_masked,3,3,Rating: 3,True,3.628516674041748,0,b4_fewshot,200
+419,yelp_masked,5,4,Rating: 4,True,3.652554750442505,0,b4_fewshot,200
+420,yelp_masked,2,3,Rating: 3,True,3.663800239562988,0,b4_fewshot,200
+421,yelp_masked,5,3,Rating: 3,True,3.6559088230133057,0,b4_fewshot,200
+422,yelp_masked,4,3,Rating: 3,True,3.647599935531616,0,b4_fewshot,200
+423,yelp_masked,5,3,Rating: 3,True,3.644873142242432,0,b4_fewshot,200
+424,yelp_masked,5,3,Rating: 3,True,3.644177675247192,0,b4_fewshot,200
+425,yelp_masked,5,5,Rating: 5,True,3.661440134048462,0,b4_fewshot,200
+426,yelp_masked,5,4,Rating: 4,True,3.645583868026733,0,b4_fewshot,200
+427,yelp_masked,3,3,Rating: 3,True,3.667247295379639,0,b4_fewshot,200
+428,yelp_masked,3,3,Rating: 3,True,3.647838830947876,0,b4_fewshot,200
+429,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services in different cities might receive high ratings if they provid",True,14.144914388656616,0,b4_fewshot,200
+430,yelp_masked,4,3,Rating: 3,True,3.660685777664185,0,b4_fewshot,200
+431,yelp_masked,3,3,Rating: 3,True,3.638463735580444,0,b4_fewshot,200
+432,yelp_masked,5,3,Rating: 3,True,3.645214796066284,0,b4_fewshot,200
+433,yelp_masked,5,3,Rating: 3,True,3.604350090026856,0,b4_fewshot,200
+434,yelp_masked,5,3,Rating: 3,True,3.614097595214844,0,b4_fewshot,200
+435,yelp_masked,4,3,Rating: 3,True,3.5989043712615967,0,b4_fewshot,200
+436,yelp_masked,4,3,Rating: 3,True,3.612107515335083,0,b4_fewshot,200
+437,yelp_masked,3,3,Rating: 3,True,3.594839811325073,0,b4_fewshot,200
+438,yelp_masked,1,3,Rating: 3,True,3.616888523101807,0,b4_fewshot,200
+439,yelp_masked,5,3,Rating: 3,True,3.6082048416137695,0,b4_fewshot,200
+440,yelp_masked,5,4,Rating: 4,True,3.610199213027954,0,b4_fewshot,200
+441,yelp_masked,1,4,Rating: 4,True,3.610074520111084,0,b4_fewshot,200
+442,yelp_masked,2,3,Rating: 3,True,3.613935232162476,0,b4_fewshot,200
+443,yelp_masked,1,4,Rating: 4,True,3.628834009170532,0,b4_fewshot,200
+444,yelp_masked,5,3,Rating: 3,True,3.627849817276001,0,b4_fewshot,200
+445,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct correlation or pattern that can be clearly identified from the given examples, the response is s",True,19.64172983169556,0,b4_fewshot,200
+446,yelp_masked,5,3,Rating: 3,True,3.6357827186584473,0,b4_fewshot,200
+447,yelp_masked,5,3,Rating: 3,True,3.6257479190826416,0,b4_fewshot,200
+448,yelp_masked,5,5,Rating: 5,True,3.6296353340148926,0,b4_fewshot,200
+449,yelp_masked,5,5,Rating: 5,True,3.621943235397339,0,b4_fewshot,200
+450,yelp_masked,1,3,Rating: 3,True,3.623578548431397,0,b4_fewshot,200
+451,yelp_masked,4,3,Rating: 3,True,3.613523960113525,0,b4_fewshot,200
+452,yelp_masked,4,3,Rating: 3,True,3.610382080078125,0,b4_fewshot,200
+453,yelp_masked,5,3,Rating: 3,True,3.6071627140045166,0,b4_fewshot,200
+454,yelp_masked,1,4,Rating: 4,True,3.630906105041504,0,b4_fewshot,200
+455,yelp_masked,1,5,Rating: 5,True,3.6104421615600586,0,b4_fewshot,200
+456,yelp_masked,5,5,"Rating: 5
+
+Note: The category ""Home Services"" seems out of place for a hotel, which might suggest an unusual context or error in categorization. However, given the high ratings associated with the pro",True,19.447020292282104,0,b4_fewshot,200
+457,yelp_masked,5,5,Rating: 5,True,3.651368379592896,0,b4_fewshot,200
+458,yelp_masked,4,3,Rating: 3,True,3.634611606597901,0,b4_fewshot,200
+459,yelp_masked,1,3,Rating: 3,True,3.652106046676636,0,b4_fewshot,200
+460,yelp_masked,4,4,Rating: 4,True,3.6141357421875,0,b4_fewshot,200
+461,yelp_masked,4,3,Rating: 3,True,3.616781711578369,0,b4_fewshot,200
+462,yelp_masked,3,3,Rating: 3,True,3.612514019012451,0,b4_fewshot,200
+463,yelp_masked,5,3,Rating: 3,True,3.620460271835327,0,b4_fewshot,200
+464,yelp_masked,5,4,Rating: 4,True,3.620359182357788,0,b4_fewshot,200
+465,yelp_masked,2,4,Rating: 4,True,3.6136012077331534,0,b4_fewshot,200
+466,yelp_masked,1,3,Rating: 3,True,3.638979196548462,0,b4_fewshot,200
+467,yelp_masked,5,5,Rating: 5,True,3.630619764328003,0,b4_fewshot,200
+468,yelp_masked,1,4,Rating: 4,True,3.6041743755340576,0,b4_fewshot,200
+469,yelp_masked,1,4,Rating: 4,True,3.627967834472656,0,b4_fewshot,200
+470,yelp_masked,5,3,Rating: 3,True,3.608692169189453,0,b4_fewshot,200
+471,yelp_masked,2,4,Rating: 4,True,3.630137443542481,0,b4_fewshot,200
+472,yelp_masked,1,3,Rating: 3,True,3.623316526412964,0,b4_fewshot,200
+473,yelp_masked,5,3,Rating: 3,True,3.615980625152588,0,b4_fewshot,200
+474,yelp_masked,1,3,Rating: 3,True,3.6155757904052734,0,b4_fewshot,200
+475,yelp_masked,1,3,Rating: 3,True,3.619395256042481,0,b4_fewshot,200
+476,yelp_masked,1,4,Rating: 4,True,3.6175904273986816,0,b4_fewshot,200
+477,yelp_masked,3,3,Rating: 3,True,3.6238293647766113,0,b4_fewshot,200
+478,yelp_masked,4,3,Rating: 3,True,3.632315635681152,0,b4_fewshot,200
+479,yelp_masked,5,3,Rating: 3,True,3.633009672164917,0,b4_fewshot,200
+480,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct correlation or pattern that can be clearly identified from the given examples, the response is s",True,12.866884231567385,0,b4_fewshot,200
+481,yelp_masked,3,3,Rating: 3,True,3.631726741790772,0,b4_fewshot,200
+482,yelp_masked,5,3,Rating: 3,True,3.6479973793029785,0,b4_fewshot,200
+483,yelp_masked,5,4,Rating: 4,True,3.644392490386963,0,b4_fewshot,200
+484,yelp_masked,5,3,Rating: 3,True,3.65447735786438,0,b4_fewshot,200
+485,yelp_masked,3,4,Rating: 4,True,3.632617473602295,0,b4_fewshot,200
+486,yelp_masked,5,3,Rating: 3,True,3.636320590972901,0,b4_fewshot,200
+487,yelp_masked,1,4,Rating: 4,True,3.6012122631073,0,b4_fewshot,200
+488,yelp_masked,1,3,Rating: 3,True,3.6425814628601074,0,b4_fewshot,200
+489,yelp_masked,5,3,Rating: 3,True,3.633140563964844,0,b4_fewshot,200
+490,yelp_masked,5,3,Rating: 3,True,3.6181817054748535,0,b4_fewshot,200
+491,yelp_masked,4,4,Rating: 4,True,3.6099250316619873,0,b4_fewshot,200
+492,yelp_masked,5,4,Rating: 4,True,3.631786108016968,0,b4_fewshot,200
+493,yelp_masked,4,5,Rating: 5,True,3.6096115112304688,0,b4_fewshot,200
+494,yelp_masked,1,5,Rating: 5,True,3.6305127143859854,0,b4_fewshot,200
+495,yelp_masked,1,4,Rating: 4,True,3.6120197772979736,0,b4_fewshot,200
+496,yelp_masked,1,3,Rating: 3,True,3.620859384536743,0,b4_fewshot,200
+497,yelp_masked,4,3,Rating: 3,True,3.6200110912323,0,b4_fewshot,200
+498,yelp_masked,4,4,Rating: 4,True,3.614927530288696,0,b4_fewshot,200
+499,yelp_masked,1,5,Rating: 5,True,3.635076284408569,0,b4_fewshot,200
+500,yelp_masked,5,3,Rating: 3,True,3.624686717987061,0,b4_fewshot,200
+501,yelp_masked,1,4,Rating: 4,True,3.636514902114868,0,b4_fewshot,200
+502,yelp_masked,4,3,Rating: 3,True,3.602367877960205,0,b4_fewshot,200
+503,yelp_masked,5,3,Rating: 3,True,3.6363911628723145,0,b4_fewshot,200
+504,yelp_masked,5,4,Rating: 4,True,3.607987403869629,0,b4_fewshot,200
+505,yelp_masked,2,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses categorized under Home Services in a specific city like Brentwood with a name suggesting it might",True,15.63420844078064,0,b4_fewshot,200
+506,yelp_masked,5,3,Rating: 3,True,3.6380631923675537,0,b4_fewshot,200
+507,yelp_masked,2,4,Rating: 4,True,3.6448163986206055,0,b4_fewshot,200
+508,yelp_masked,3,3,Rating: 3,True,3.6491448879241934,0,b4_fewshot,200
+509,yelp_masked,5,4,Rating: 4,True,3.651825189590454,0,b4_fewshot,200
+510,yelp_masked,5,3,Rating: 3,True,3.614421844482422,0,b4_fewshot,200
+511,yelp_masked,5,3,Rating: 3,True,3.618799209594727,0,b4_fewshot,200
+512,yelp_masked,5,5,Rating: 5,True,3.624029874801636,0,b4_fewshot,200
+513,yelp_masked,5,4,Rating: 4,True,3.6057324409484863,0,b4_fewshot,200
+514,yelp_masked,1,5,Rating: 5,True,3.6315746307373047,0,b4_fewshot,200
+515,yelp_masked,5,3,Rating: 3,True,3.615147590637207,0,b4_fewshot,200
+516,yelp_masked,5,3,Rating: 3,True,3.6142637729644775,0,b4_fewshot,200
+517,yelp_masked,5,3,Rating: 3,True,3.612985849380493,0,b4_fewshot,200
+518,yelp_masked,5,4,Rating: 4,True,3.609086275100708,0,b4_fewshot,200
+519,yelp_masked,5,4,Rating: 4,True,3.624356508255005,0,b4_fewshot,200
+520,yelp_masked,1,4,Rating: 4,True,3.6174702644348153,0,b4_fewshot,200
+521,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. In the given examples, businesses under the category of Home Services have received high ratings (4 and 5). Without more",True,18.035209894180294,0,b4_fewshot,200
+522,yelp_masked,1,4,Rating: 4,True,3.6360228061676025,0,b4_fewshot,200
+523,yelp_masked,5,3,Rating: 3,True,3.632133722305298,0,b4_fewshot,200
+524,yelp_masked,1,3,Rating: 3,True,3.6422524452209473,0,b4_fewshot,200
+525,yelp_masked,1,3,Rating: 3,True,3.6064646244049072,0,b4_fewshot,200
+526,yelp_masked,5,3,Rating: 3,True,3.622568368911743,0,b4_fewshot,200
+527,yelp_masked,5,4,Rating: 4,True,3.614211082458496,0,b4_fewshot,200
+528,yelp_masked,4,3,Rating: 3,True,3.617518424987793,0,b4_fewshot,200
+529,yelp_masked,5,3,Rating: 3,True,3.614639043807984,0,b4_fewshot,200
+530,yelp_masked,1,4,Rating: 4,True,3.6301827430725098,0,b4_fewshot,200
+531,yelp_masked,5,4,Rating: 4,True,3.61081337928772,0,b4_fewshot,200
+532,yelp_masked,5,4,Rating: 4,True,3.6159989833831783,0,b4_fewshot,200
+533,yelp_masked,5,5,Rating: 5,True,3.606236219406128,0,b4_fewshot,200
+534,yelp_masked,1,3,Rating: 3,True,3.609121799468994,0,b4_fewshot,200
+535,yelp_masked,1,4,Rating: 4,True,3.6141164302825928,0,b4_fewshot,200
+536,yelp_masked,1,5,"Rating: 5
+
+Note: The provided examples do not clearly indicate a pattern linking the category and city to the rating, making it difficult to accurately predict the rating for ""Evolve IP"" based solely ",True,19.92102527618408,0,b4_fewshot,200
+537,yelp_masked,5,4,Rating: 4,True,3.6379778385162354,0,b4_fewshot,200
+538,yelp_masked,5,4,Rating: 4,True,3.626260995864868,0,b4_fewshot,200
+539,yelp_masked,5,3,Rating: 3,True,3.633685827255249,0,b4_fewshot,200
+540,yelp_masked,5,5,Rating: 5,True,3.6035587787628174,0,b4_fewshot,200
+541,yelp_masked,5,4,Rating: 4,True,3.618641376495361,0,b4_fewshot,200
+542,yelp_masked,3,3,Rating: 3,True,3.6440136432647705,0,b4_fewshot,200
+543,yelp_masked,5,4,Rating: 4,True,3.602794885635376,0,b4_fewshot,200
+544,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is speculative given the limited context and examples provided. The previous examples show a range of ratings but do not provide clear patterns linking the business cat",True,18.218414545059204,0,b4_fewshot,200
+545,yelp_masked,5,5,Rating: 5,True,3.6209733486175537,0,b4_fewshot,200
+546,yelp_masked,3,3,Rating: 3,True,3.612542152404785,0,b4_fewshot,200
+547,yelp_masked,4,3,Rating: 3,True,3.6266448497772217,0,b4_fewshot,200
+548,yelp_masked,4,3,Rating: 3,True,3.608100414276123,0,b4_fewshot,200
+549,yelp_masked,1,3,Rating: 3,True,3.612746238708496,0,b4_fewshot,200
+550,yelp_masked,5,4,Rating: 4,True,3.6045851707458496,0,b4_fewshot,200
+551,yelp_masked,1,4,Rating: 4,True,3.62848711013794,0,b4_fewshot,200
+552,yelp_masked,5,3,Rating: 3,True,3.606801271438599,0,b4_fewshot,200
+553,yelp_masked,1,4,Rating: 4,True,3.6341805458068848,0,b4_fewshot,200
+554,yelp_masked,4,3,Rating: 3,True,3.6209776401519775,0,b4_fewshot,200
+555,yelp_masked,4,4,Rating: 4,True,3.613410234451294,0,b4_fewshot,200
+556,yelp_masked,5,3,Rating: 3,True,3.6123762130737305,0,b4_fewshot,200
+557,yelp_masked,1,3,Rating: 3,True,3.617373466491699,0,b4_fewshot,200
+558,yelp_masked,1,4,Rating: 4,True,3.621896982192993,0,b4_fewshot,200
+559,yelp_masked,3,3,Rating: 3,True,3.6049935817718506,0,b4_fewshot,200
+560,yelp_masked,5,3,Rating: 3,True,3.608311176300049,0,b4_fewshot,200
+561,yelp_masked,5,3,Rating: 3,True,3.608264923095703,0,b4_fewshot,200
+562,yelp_masked,3,4,Rating: 4,True,3.611189842224121,0,b4_fewshot,200
+563,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings as seen in the example with ""T",True,13.20323371887207,0,b4_fewshot,200
+564,yelp_masked,5,3,Rating: 3,True,3.619224548339844,0,b4_fewshot,200
+565,yelp_masked,5,3,Rating: 3,True,3.612662076950073,0,b4_fewshot,200
+566,yelp_masked,4,4,Rating: 4,True,3.6068758964538574,0,b4_fewshot,200
+567,yelp_masked,5,3,Rating: 3,True,3.6138086318969727,0,b4_fewshot,200
+568,yelp_masked,5,4,Rating: 4,True,3.607213020324707,0,b4_fewshot,200
+569,yelp_masked,2,4,Rating: 4,True,3.610518455505371,0,b4_fewshot,200
+570,yelp_masked,5,3,Rating: 3,True,3.616332054138184,0,b4_fewshot,200
+571,yelp_masked,4,3,Rating: 3,True,3.620149612426758,0,b4_fewshot,200
+572,yelp_masked,5,4,Rating: 4,True,3.614556789398194,0,b4_fewshot,200
+573,yelp_masked,5,5,Rating: 5,True,3.6150870323181152,0,b4_fewshot,200
+574,yelp_masked,5,3,Rating: 3,True,3.611171007156372,0,b4_fewshot,200
+575,yelp_masked,5,3,Rating: 3,True,3.6054234504699703,0,b4_fewshot,200
+576,yelp_masked,3,3,Rating: 3,True,3.624022483825684,0,b4_fewshot,200
+577,yelp_masked,5,3,Rating: 3,True,3.5971477031707764,0,b4_fewshot,200
+578,yelp_masked,4,3,Rating: 3,True,3.6136491298675537,0,b4_fewshot,200
+579,yelp_masked,1,4,Rating: 4,True,3.6412742137908936,0,b4_fewshot,200
+580,yelp_masked,2,4,Rating: 4,True,3.648584127426148,0,b4_fewshot,200
+581,yelp_masked,1,3,Rating: 3,True,3.5987839698791504,0,b4_fewshot,200
+582,yelp_masked,5,5,Rating: 5,True,3.6156492233276367,0,b4_fewshot,200
+583,yelp_masked,5,3,Rating: 3,True,3.631548404693604,0,b4_fewshot,200
+584,yelp_masked,1,4,Rating: 4,True,3.637533664703369,0,b4_fewshot,200
+585,yelp_masked,5,3,Rating: 3,True,3.638930320739746,0,b4_fewshot,200
+586,yelp_masked,5,3,Rating: 3,True,3.6211185455322266,0,b4_fewshot,200
+587,yelp_masked,5,4,Rating: 4,True,3.6478660106658936,0,b4_fewshot,200
+588,yelp_masked,5,3,Rating: 3,True,3.6489295959472656,0,b4_fewshot,200
+589,yelp_masked,1,4,Rating: 4,True,3.6391639709472656,0,b4_fewshot,200
+590,yelp_masked,4,3,Rating: 3,True,3.6424639225006095,0,b4_fewshot,200
+591,yelp_masked,5,3,Rating: 3,True,3.641146898269653,0,b4_fewshot,200
+592,yelp_masked,1,3,Rating: 3,True,3.620939493179321,0,b4_fewshot,200
+593,yelp_masked,1,3,Rating: 3,True,3.62909460067749,0,b4_fewshot,200
+594,yelp_masked,4,3,Rating: 3,True,3.628928661346436,0,b4_fewshot,200
+595,yelp_masked,5,5,Rating: 5,True,3.64835524559021,0,b4_fewshot,200
+596,yelp_masked,5,3,Rating: 3,True,3.642630100250244,0,b4_fewshot,200
+597,yelp_masked,5,4,Rating: 4,True,3.651343822479248,0,b4_fewshot,200
+598,yelp_masked,2,3,Rating: 3,True,3.658719778060913,0,b4_fewshot,200
+599,yelp_masked,2,3,Rating: 3,True,3.6460275650024414,0,b4_fewshot,200
+600,yelp_masked,5,3,Rating: 3,True,3.6388473510742183,0,b4_fewshot,200
+601,yelp_masked,4,3,Rating: 3,True,3.63914966583252,0,b4_fewshot,200
+602,yelp_masked,4,4,Rating: 4,True,3.657938957214356,0,b4_fewshot,200
+603,yelp_masked,5,4,Rating: 4,True,3.6636669635772714,0,b4_fewshot,200
+604,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses under the category of Home Services in cities like Nashville might receive high ratings if th",True,15.176925897598268,0,b4_fewshot,200
+605,yelp_masked,5,3,Rating: 3,True,3.650710105895996,0,b4_fewshot,200
+606,yelp_masked,5,5,Rating: 5,True,3.624936103820801,0,b4_fewshot,200
+607,yelp_masked,1,3,Rating: 3,True,3.609778642654419,0,b4_fewshot,200
+608,yelp_masked,5,4,Rating: 4,True,3.612637519836426,0,b4_fewshot,200
+609,yelp_masked,1,3,Rating: 3,True,3.6104466915130615,0,b4_fewshot,200
+610,yelp_masked,1,3,Rating: 3,True,3.611453533172608,0,b4_fewshot,200
+611,yelp_masked,5,3,Rating: 3,True,3.6080164909362793,0,b4_fewshot,200
+612,yelp_masked,5,3,Rating: 3,True,3.608725309371948,0,b4_fewshot,200
+613,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses categorized under Home Services might receive higher ratings, especially if they operate in their",True,13.395653486251833,0,b4_fewshot,200
+614,yelp_masked,5,3,Rating: 3,True,3.62777590751648,0,b4_fewshot,200
+615,yelp_masked,1,4,"Rating: 4
+
+Explanation: The given examples suggest that businesses providing home services tend to receive higher ratings, especially if they specialize in a specific service (like plumbing). However,",True,24.38399362564087,0,b4_fewshot,200
+616,yelp_masked,5,3,Rating: 3,True,3.616798877716065,0,b4_fewshot,200
+617,yelp_masked,1,4,Rating: 4,True,3.6102027893066406,0,b4_fewshot,200
+618,yelp_masked,3,4,Rating: 4,True,3.5978007316589355,0,b4_fewshot,200
+619,yelp_masked,5,3,Rating: 3,True,3.5911543369293213,0,b4_fewshot,200
+620,yelp_masked,1,4,Rating: 4,True,3.58839750289917,0,b4_fewshot,200
+621,yelp_masked,5,5,Rating: 5,True,3.5903444290161133,0,b4_fewshot,200
+622,yelp_masked,5,3,Rating: 3,True,3.607432126998901,0,b4_fewshot,200
+623,yelp_masked,1,3,Rating: 3,True,3.610299825668335,0,b4_fewshot,200
+624,yelp_masked,2,4,Rating: 4,True,3.6165504455566406,0,b4_fewshot,200
+625,yelp_masked,3,3,Rating: 3,True,3.600313186645508,0,b4_fewshot,200
+626,yelp_masked,5,3,Rating: 3,True,3.631606578826904,0,b4_fewshot,200
+627,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services in a city like Santa Barbara might receive a high rating if t",True,15.895127058029177,0,b4_fewshot,200
+628,yelp_masked,4,3,Rating: 3,True,3.6646416187286377,0,b4_fewshot,200
+629,yelp_masked,5,4,Rating: 4,True,3.654433012008667,0,b4_fewshot,200
+630,yelp_masked,3,4,Rating: 4,True,3.6553802490234375,0,b4_fewshot,200
+631,yelp_masked,5,3,Rating: 3,True,3.6253795623779297,0,b4_fewshot,200
+632,yelp_masked,5,3,Rating: 3,True,3.5986618995666504,0,b4_fewshot,200
+633,yelp_masked,2,5,Rating: 5,True,3.6201772689819336,0,b4_fewshot,200
+634,yelp_masked,1,4,Rating: 4,True,3.6296017169952393,0,b4_fewshot,200
+635,yelp_masked,5,3,Rating: 3,True,3.6117818355560303,0,b4_fewshot,200
+636,yelp_masked,1,3,Rating: 3,True,3.615546464920044,0,b4_fewshot,200
+637,yelp_masked,4,4,Rating: 4,True,3.629612684249878,0,b4_fewshot,200
+638,yelp_masked,5,3,Rating: 3,True,3.60524320602417,0,b4_fewshot,200
+639,yelp_masked,1,5,Rating: 5,True,3.612017154693604,0,b4_fewshot,200
+640,yelp_masked,5,5,Rating: 5,True,3.6100914478302,0,b4_fewshot,200
+641,yelp_masked,5,4,Rating: 4,True,3.612413883209229,0,b4_fewshot,200
+642,yelp_masked,1,3,Rating: 3,True,3.6333329677581783,0,b4_fewshot,200
+643,yelp_masked,2,5,Rating: 5,True,3.6087863445281982,0,b4_fewshot,200
+644,yelp_masked,5,3,Rating: 3,True,3.611441850662232,0,b4_fewshot,200
+645,yelp_masked,5,5,Rating: 5,True,3.630204916000366,0,b4_fewshot,200
+646,yelp_masked,5,4,Rating: 4,True,3.62493896484375,0,b4_fewshot,200
+647,yelp_masked,5,5,Rating: 5,True,3.649715423583984,0,b4_fewshot,200
+648,yelp_masked,3,3,Rating: 3,True,3.642368078231812,0,b4_fewshot,200
+649,yelp_masked,5,3,Rating: 3,True,3.6322522163391113,0,b4_fewshot,200
+650,yelp_masked,4,3,Rating: 3,True,3.6097378730773926,0,b4_fewshot,200
+651,yelp_masked,2,3,Rating: 3,True,3.629088878631592,0,b4_fewshot,200
+652,yelp_masked,5,3,Rating: 3,True,3.65531587600708,0,b4_fewshot,200
+653,yelp_masked,5,3,Rating: 3,True,3.652963876724243,0,b4_fewshot,200
+654,yelp_masked,1,3,Rating: 3,True,3.6495280265808105,0,b4_fewshot,200
+655,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is speculative given the limited context and examples provided. The high rating assigned to ""Tom Shell Plumbing"" under the category of Home Services might suggest a sim",True,20.380104303359985,0,b4_fewshot,200
+656,yelp_masked,1,3,Rating: 3,True,3.6376452445983887,0,b4_fewshot,200
+657,yelp_masked,5,5,Rating: 5,True,3.6136703491210938,0,b4_fewshot,200
+658,yelp_masked,1,3,Rating: 3,True,3.6080338954925537,0,b4_fewshot,200
+659,yelp_masked,5,5,Rating: 5,True,3.61501407623291,0,b4_fewshot,200
+660,yelp_masked,1,4,Rating: 4,True,3.612983465194702,0,b4_fewshot,200
+661,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct pattern or specific criteria given for predicting ratings from the metadata alone, the response ",True,12.850021123886108,0,b4_fewshot,200
+662,yelp_masked,5,5,Rating: 5,True,3.602710723876953,0,b4_fewshot,200
+663,yelp_masked,1,4,Rating: 4,True,3.616581916809082,0,b4_fewshot,200
+664,yelp_masked,1,3,Rating: 3,True,3.607941865921021,0,b4_fewshot,200
+665,yelp_masked,4,3,Rating: 3,True,3.616273641586304,0,b4_fewshot,200
+666,yelp_masked,4,3,Rating: 3,True,3.609773397445679,0,b4_fewshot,200
+667,yelp_masked,4,4,Rating: 4,True,3.6105995178222656,0,b4_fewshot,200
+668,yelp_masked,5,3,Rating: 3,True,3.613316059112549,0,b4_fewshot,200
+669,yelp_masked,4,3,Rating: 3,True,3.6139848232269287,0,b4_fewshot,200
+670,yelp_masked,4,3,Rating: 3,True,3.604191303253174,0,b4_fewshot,200
+671,yelp_masked,5,3,Rating: 3,True,3.6143529415130615,0,b4_fewshot,200
+672,yelp_masked,1,3,Rating: 3,True,3.606132984161377,0,b4_fewshot,200
+673,yelp_masked,2,3,Rating: 3,True,3.612923860549927,0,b4_fewshot,200
+674,yelp_masked,4,3,Rating: 3,True,3.606177806854248,0,b4_fewshot,200
+675,yelp_masked,3,3,Rating: 3,True,3.6041300296783447,0,b4_fewshot,200
+676,yelp_masked,5,3,Rating: 3,True,3.651343584060669,0,b4_fewshot,200
+677,yelp_masked,5,4,Rating: 4,True,3.6342175006866455,0,b4_fewshot,200
+678,yelp_masked,1,3,Rating: 3,True,3.634412288665772,0,b4_fewshot,200
+679,yelp_masked,4,3,Rating: 3,True,3.647454261779785,0,b4_fewshot,200
+680,yelp_masked,5,3,Rating: 3,True,3.63728141784668,0,b4_fewshot,200
+681,yelp_masked,5,3,Rating: 3,True,3.640571117401123,0,b4_fewshot,200
+682,yelp_masked,4,3,Rating: 3,True,3.645505428314209,0,b4_fewshot,200
+683,yelp_masked,5,5,Rating: 5,True,3.6592226028442383,0,b4_fewshot,200
+684,yelp_masked,5,3,Rating: 3,True,3.649869918823242,0,b4_fewshot,200
+685,yelp_masked,1,3,Rating: 3,True,3.642529249191284,0,b4_fewshot,200
+686,yelp_masked,1,3,Rating: 3,True,3.6560463905334473,0,b4_fewshot,200
+687,yelp_masked,5,3,Rating: 3,True,3.6641688346862793,0,b4_fewshot,200
+688,yelp_masked,5,4,Rating: 4,True,3.6447789669036874,0,b4_fewshot,200
+689,yelp_masked,4,3,Rating: 3,True,3.668717622756958,0,b4_fewshot,200
+690,yelp_masked,5,5,Rating: 5,True,3.6608726978302,0,b4_fewshot,200
+691,yelp_masked,1,3,Rating: 3,True,3.6679821014404297,0,b4_fewshot,200
+692,yelp_masked,5,4,"Rating: 4
+
+Explanation: The provided examples don't give a direct indication of how ratings are assigned for businesses in the shopping category or specifically for mastectomy boutiques. However, give",True,22.1500506401062,0,b4_fewshot,200
+693,yelp_masked,4,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respons",True,12.708131074905396,0,b4_fewshot,200
+694,yelp_masked,3,4,Rating: 4,True,3.609597206115722,0,b4_fewshot,200
+695,yelp_masked,5,3,Rating: 3,True,3.592789649963379,0,b4_fewshot,200
+696,yelp_masked,5,5,"Rating: 5
+
+Note: The original examples provided do not give a clear pattern or rule for predicting ratings based solely on the category and city. The prediction here assumes that ""Home Services"" busin",True,17.834008932113647,0,b4_fewshot,200
+697,yelp_masked,4,4,Rating: 4,True,3.6162734031677246,0,b4_fewshot,200
+698,yelp_masked,1,3,Rating: 3,True,3.606740951538086,0,b4_fewshot,200
+699,yelp_masked,5,4,Rating: 4,True,3.608241558074951,0,b4_fewshot,200
+700,yelp_masked,5,3,Rating: 3,True,3.598161458969116,0,b4_fewshot,200
+701,yelp_masked,3,4,Rating: 4,True,3.6087818145751953,0,b4_fewshot,200
+702,yelp_masked,4,3,Rating: 3,True,3.5937340259552,0,b4_fewshot,200
+703,yelp_masked,5,3,Rating: 3,True,3.616605758666992,0,b4_fewshot,200
+704,yelp_masked,5,3,Rating: 3,True,3.6192502975463863,0,b4_fewshot,200
+705,yelp_masked,4,3,Rating: 3,True,3.6105165481567374,0,b4_fewshot,200
+706,yelp_masked,5,3,Rating: 3,True,3.609455823898315,0,b4_fewshot,200
+707,yelp_masked,1,3,Rating: 3,True,3.5961873531341557,0,b4_fewshot,200
+708,yelp_masked,5,3,Rating: 3,True,3.6173501014709473,0,b4_fewshot,200
+709,yelp_masked,1,3,Rating: 3,True,3.6056435108184814,0,b4_fewshot,200
+710,yelp_masked,5,4,Rating: 4,True,3.62371826171875,0,b4_fewshot,200
+711,yelp_masked,4,3,Rating: 3,True,3.6065516471862793,0,b4_fewshot,200
+712,yelp_masked,5,3,Rating: 3,True,3.6428470611572266,0,b4_fewshot,200
+713,yelp_masked,5,5,Rating: 5,True,3.629804849624634,0,b4_fewshot,200
+714,yelp_masked,1,3,Rating: 3,True,3.6292107105255127,0,b4_fewshot,200
+715,yelp_masked,5,3,Rating: 3,True,3.633357048034668,0,b4_fewshot,200
+716,yelp_masked,5,4,Rating: 4,True,3.648693799972534,0,b4_fewshot,200
+717,yelp_masked,5,3,Rating: 3,True,3.643158674240112,0,b4_fewshot,200
+718,yelp_masked,1,3,Rating: 3,True,3.620544195175171,0,b4_fewshot,200
+719,yelp_masked,1,3,Rating: 3,True,3.630359649658203,0,b4_fewshot,200
+720,yelp_masked,1,3,"Rating: 3
+
+Note: The category ""Shopping"" seems out of place for an eye care service, but without more context or typical ratings for such businesses in the given city, a neutral rating is predicted.",True,10.311783075332642,0,b4_fewshot,200
+721,yelp_masked,5,5,Rating: 5,True,3.644965171813965,0,b4_fewshot,200
+722,yelp_masked,1,3,Rating: 3,True,3.6499602794647217,0,b4_fewshot,200
+723,yelp_masked,1,5,Rating: 5,True,3.646173238754273,0,b4_fewshot,200
+724,yelp_masked,4,3,Rating: 3,True,3.626307487487793,0,b4_fewshot,200
+725,yelp_masked,1,4,Rating: 4,True,3.677214622497559,0,b4_fewshot,200
+726,yelp_masked,3,3,Rating: 3,True,3.632484436035156,0,b4_fewshot,200
+727,yelp_masked,1,3,Rating: 3,True,3.661679983139038,0,b4_fewshot,200
+728,yelp_masked,1,3,Rating: 3,True,3.67174220085144,0,b4_fewshot,200
+729,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses categorized under Home Services in cities like the ones given might receive high ratings, esp",True,15.073872804641724,0,b4_fewshot,200
+730,yelp_masked,5,3,Rating: 3,True,3.875401735305786,0,b4_fewshot,200
+731,yelp_masked,5,4,Rating: 4,True,3.893399000167847,0,b4_fewshot,200
+732,yelp_masked,1,4,Rating: 4,True,3.892441272735596,0,b4_fewshot,200
+733,yelp_masked,5,3,Rating: 3,True,3.870966911315918,0,b4_fewshot,200
+734,yelp_masked,5,3,Rating: 3,True,3.842715263366699,0,b4_fewshot,200
+735,yelp_masked,4,4,Rating: 4,True,3.816227197647095,0,b4_fewshot,200
+736,yelp_masked,5,3,Rating: 3,True,3.790646553039551,0,b4_fewshot,200
+737,yelp_masked,5,3,Rating: 3,True,3.768499851226807,0,b4_fewshot,200
+738,yelp_masked,5,3,Rating: 3,True,3.74850082397461,0,b4_fewshot,200
+739,yelp_masked,3,3,Rating: 3,True,3.7455649375915527,0,b4_fewshot,200
+740,yelp_masked,1,3,Rating: 3,True,3.7437453269958496,0,b4_fewshot,200
+741,yelp_masked,5,3,Rating: 3,True,3.739288091659546,0,b4_fewshot,200
+742,yelp_masked,1,3,Rating: 3,True,3.731987714767456,0,b4_fewshot,200
+743,yelp_masked,5,3,Rating: 3,True,3.7423171997070312,0,b4_fewshot,200
+744,yelp_masked,2,3,Rating: 3,True,3.7385575771331783,0,b4_fewshot,200
+745,yelp_masked,5,3,Rating: 3,True,3.754266023635864,0,b4_fewshot,200
+746,yelp_masked,5,3,Rating: 3,True,3.765843152999878,0,b4_fewshot,200
+747,yelp_masked,1,3,Rating: 3,True,3.7879796028137207,0,b4_fewshot,200
+748,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is speculative given the limited context and examples provided. The categories and cities do not strongly indicate a typical rating range without more specific details ",True,19.20387887954712,0,b4_fewshot,200
+749,yelp_masked,5,4,Rating: 4,True,3.806769132614136,0,b4_fewshot,200
+750,yelp_masked,2,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct correlation or pattern that can be clearly identified from the given examples, the response is s",True,17.335421562194824,0,b4_fewshot,200
+751,yelp_masked,4,3,Rating: 3,True,3.757091522216797,0,b4_fewshot,200
+752,yelp_masked,3,3,Rating: 3,True,3.7675158977508554,0,b4_fewshot,200
+753,yelp_masked,5,4,Rating: 4,True,3.7658748626708975,0,b4_fewshot,200
+754,yelp_masked,1,4,Rating: 4,True,3.7483508586883545,0,b4_fewshot,200
+755,yelp_masked,3,3,Rating: 3,True,3.7412807941436768,0,b4_fewshot,200
+756,yelp_masked,3,3,Rating: 3,True,3.744371175765991,0,b4_fewshot,200
+757,yelp_masked,5,5,Rating: 5,True,3.778652667999268,0,b4_fewshot,200
+758,yelp_masked,5,3,Rating: 3,True,3.774178266525269,0,b4_fewshot,200
+759,yelp_masked,1,3,Rating: 3,True,3.770432472229004,0,b4_fewshot,200
+760,yelp_masked,5,3,Rating: 3,True,3.78406286239624,0,b4_fewshot,200
+761,yelp_masked,5,5,Rating: 5,True,3.7994284629821777,0,b4_fewshot,200
+762,yelp_masked,5,4,Rating: 4,True,3.785025596618652,0,b4_fewshot,200
+763,yelp_masked,3,3,Rating: 3,True,3.794672727584839,0,b4_fewshot,200
+764,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings, especially if there's no ",True,16.276432991027832,0,b4_fewshot,200
+765,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses categorized under Home Services might receive a higher rating, especially if they are specialized",True,15.74006175994873,0,b4_fewshot,200
+766,yelp_masked,5,3,Rating: 3,True,3.7797675132751465,0,b4_fewshot,200
+767,yelp_masked,2,4,Rating: 4,True,3.7581357955932617,0,b4_fewshot,200
+768,yelp_masked,3,3,Rating: 3,True,3.73894476890564,0,b4_fewshot,200
+769,yelp_masked,3,3,Rating: 3,True,3.750432729721069,0,b4_fewshot,200
+770,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services in a specific city might receive a high rating if there's no ",True,13.648179292678831,0,b4_fewshot,200
+771,yelp_masked,5,3,Rating: 3,True,3.774788618087769,0,b4_fewshot,200
+772,yelp_masked,4,3,Rating: 3,True,3.771824359893799,0,b4_fewshot,200
+773,yelp_masked,4,3,Rating: 3,True,3.760198831558228,0,b4_fewshot,200
+774,yelp_masked,5,3,Rating: 3,True,3.7713816165924072,0,b4_fewshot,200
+775,yelp_masked,2,3,Rating: 3,True,3.7637224197387695,0,b4_fewshot,200
+776,yelp_masked,5,4,Rating: 4,True,3.773887634277344,0,b4_fewshot,200
+777,yelp_masked,5,3,Rating: 3,True,3.7737457752227774,0,b4_fewshot,200
+778,yelp_masked,1,5,Rating: 5,True,3.789077043533325,0,b4_fewshot,200
+779,yelp_masked,3,3,Rating: 3,True,3.781331777572632,0,b4_fewshot,200
+780,yelp_masked,3,3,Rating: 3,True,3.7892661094665527,0,b4_fewshot,200
+781,yelp_masked,2,3,Rating: 3,True,3.7894070148468018,0,b4_fewshot,200
+782,yelp_masked,5,3,Rating: 3,True,3.7933390140533447,0,b4_fewshot,200
+783,yelp_masked,4,3,Rating: 3,True,3.7843422889709473,0,b4_fewshot,200
+784,yelp_masked,5,3,Rating: 3,True,3.7883260250091553,0,b4_fewshot,200
+785,yelp_masked,4,3,Rating: 3,True,3.806306838989258,0,b4_fewshot,200
+786,yelp_masked,5,3,Rating: 3,True,3.797010183334351,0,b4_fewshot,200
+787,yelp_masked,5,3,Rating: 3,True,3.7987873554229736,0,b4_fewshot,200
+788,yelp_masked,5,3,Rating: 3,True,3.794122219085693,0,b4_fewshot,200
+789,yelp_masked,4,3,Rating: 3,True,3.80986762046814,0,b4_fewshot,200
+790,yelp_masked,5,3,Rating: 3,True,3.8002538681030273,0,b4_fewshot,200
+791,yelp_masked,1,5,Rating: 5,True,3.800179958343506,0,b4_fewshot,200
+792,yelp_masked,5,3,Rating: 3,True,3.791782855987549,0,b4_fewshot,200
+793,yelp_masked,1,5,Rating: 5,True,3.800185680389404,0,b4_fewshot,200
+794,yelp_masked,5,3,Rating: 3,True,3.803213357925415,0,b4_fewshot,200
+795,yelp_masked,1,5,Rating: 5,True,3.799894332885742,0,b4_fewshot,200
+796,yelp_masked,1,1,"Rating: 1
+
+Note: The category ""Shopping"" for a business named ""Bennett Medical"" seems unusual and might indicate a mismatch or misunderstanding in the categorization, which could suggest a lower ratin",True,18.24855351448059,0,b4_fewshot,200
+797,yelp_masked,5,4,Rating: 4,True,3.7886691093444815,0,b4_fewshot,200
+798,yelp_masked,1,3,Rating: 3,True,3.7691879272460938,0,b4_fewshot,200
+799,yelp_masked,3,3,Rating: 3,True,3.758954524993897,0,b4_fewshot,200
+800,yelp_masked,1,4,Rating: 4,True,3.7587156295776367,0,b4_fewshot,200
+801,yelp_masked,5,3,Rating: 3,True,3.747466802597046,0,b4_fewshot,200
+802,yelp_masked,5,3,Rating: 3,True,3.7497808933258057,0,b4_fewshot,200
+803,yelp_masked,5,3,Rating: 3,True,3.756724357604981,0,b4_fewshot,200
+804,yelp_masked,4,3,Rating: 3,True,3.7596914768218994,0,b4_fewshot,200
+805,yelp_masked,1,3,Rating: 3,True,3.75555419921875,0,b4_fewshot,200
+806,yelp_masked,5,3,Rating: 3,True,3.7743349075317374,0,b4_fewshot,200
+807,yelp_masked,1,5,Rating: 5,True,3.78410530090332,0,b4_fewshot,200
+808,yelp_masked,5,3,Rating: 3,True,3.77868914604187,0,b4_fewshot,200
+809,yelp_masked,5,3,Rating: 3,True,3.7926900386810303,0,b4_fewshot,200
+810,yelp_masked,4,3,Rating: 3,True,3.784575939178467,0,b4_fewshot,200
+811,yelp_masked,5,5,Rating: 5,True,3.797541379928589,0,b4_fewshot,200
+812,yelp_masked,4,3,Rating: 3,True,3.788166522979736,0,b4_fewshot,200
+813,yelp_masked,5,4,Rating: 4,True,3.792918920516968,0,b4_fewshot,200
+814,yelp_masked,5,3,Rating: 3,True,3.791553258895874,0,b4_fewshot,200
+815,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct pattern or specific criteria given for predicting ratings from the metadata alone, the response ",True,13.393262147903442,0,b4_fewshot,200
+816,yelp_masked,5,3,Rating: 3,True,3.79762601852417,0,b4_fewshot,200
+817,yelp_masked,1,4,Rating: 4,True,3.802775621414185,0,b4_fewshot,200
+818,yelp_masked,1,4,Rating: 4,True,3.79089617729187,0,b4_fewshot,200
+819,yelp_masked,5,3,Rating: 3,True,3.783092737197876,0,b4_fewshot,200
+820,yelp_masked,4,3,Rating: 3,True,3.775382518768311,0,b4_fewshot,200
+821,yelp_masked,5,3,Rating: 3,True,3.769232988357544,0,b4_fewshot,200
+822,yelp_masked,5,3,Rating: 3,True,3.767568588256836,0,b4_fewshot,200
+823,yelp_masked,1,3,Rating: 3,True,3.76550817489624,0,b4_fewshot,200
+824,yelp_masked,5,4,Rating: 4,True,3.763120889663696,0,b4_fewshot,200
+825,yelp_masked,4,3,Rating: 3,True,3.761053562164306,0,b4_fewshot,200
+826,yelp_masked,1,5,Rating: 5,True,3.757664203643799,0,b4_fewshot,200
+827,yelp_masked,5,4,Rating: 4,True,3.768863439559937,0,b4_fewshot,200
+828,yelp_masked,5,4,Rating: 4,True,3.766124248504639,0,b4_fewshot,200
+829,yelp_masked,3,4,Rating: 4,True,3.7747457027435294,0,b4_fewshot,200
+830,yelp_masked,5,4,Rating: 4,True,3.771461248397827,0,b4_fewshot,200
+831,yelp_masked,5,3,Rating: 3,True,3.7796478271484375,0,b4_fewshot,200
+832,yelp_masked,5,3,Rating: 3,True,3.7782986164093018,0,b4_fewshot,200
+833,yelp_masked,1,4,Rating: 4,True,3.784029722213745,0,b4_fewshot,200
+834,yelp_masked,3,3,Rating: 3,True,3.79341721534729,0,b4_fewshot,200
+835,yelp_masked,5,4,Rating: 4,True,3.798262357711792,0,b4_fewshot,200
+836,yelp_masked,1,4,Rating: 4,True,3.787623405456543,0,b4_fewshot,200
+837,yelp_masked,5,4,Rating: 4,True,3.788074016571045,0,b4_fewshot,200
+838,yelp_masked,3,4,Rating: 4,True,3.7932403087615967,0,b4_fewshot,200
+839,yelp_masked,4,4,Rating: 4,True,3.798703908920288,0,b4_fewshot,200
+840,yelp_masked,4,3,Rating: 3,True,3.801204919815064,0,b4_fewshot,200
+841,yelp_masked,4,3,Rating: 3,True,3.797266721725464,0,b4_fewshot,200
+842,yelp_masked,2,4,Rating: 4,True,3.8143041133880615,0,b4_fewshot,200
+843,yelp_masked,3,3,Rating: 3,True,3.789538621902466,0,b4_fewshot,200
+844,yelp_masked,4,2,"Rating: 2
+
+Note: The category ""Shopping"" for a golf course seems unusual and might indicate that the business is not primarily known or categorized as a golf course but possibly has some retail or oth",True,15.909128904342651,0,b4_fewshot,200
+845,yelp_masked,4,4,Rating: 4,True,3.783576726913452,0,b4_fewshot,200
+846,yelp_masked,5,3,Rating: 3,True,3.7713584899902335,0,b4_fewshot,200
+847,yelp_masked,1,3,Rating: 3,True,3.763139963150024,0,b4_fewshot,200
+848,yelp_masked,1,4,Rating: 4,True,3.7591238021850586,0,b4_fewshot,200
+849,yelp_masked,3,4,Rating: 4,True,3.749243259429932,0,b4_fewshot,200
+850,yelp_masked,2,3,Rating: 3,True,3.7477872371673584,0,b4_fewshot,200
+851,yelp_masked,5,3,Rating: 3,True,3.73492169380188,0,b4_fewshot,200
+852,yelp_masked,5,5,Rating: 5,True,3.75716495513916,0,b4_fewshot,200
+853,yelp_masked,5,3,Rating: 3,True,3.769587755203247,0,b4_fewshot,200
+854,yelp_masked,5,3,Rating: 3,True,3.7645013332366943,0,b4_fewshot,200
+855,yelp_masked,2,3,Rating: 3,True,3.772260189056397,0,b4_fewshot,200
+856,yelp_masked,5,3,Rating: 3,True,3.782423973083496,0,b4_fewshot,200
+857,yelp_masked,5,5,Rating: 5,True,3.7911489009857178,0,b4_fewshot,200
+858,yelp_masked,5,3,Rating: 3,True,3.7989494800567623,0,b4_fewshot,200
+859,yelp_masked,5,4,Rating: 4,True,3.802734136581421,0,b4_fewshot,200
+860,yelp_masked,5,3,Rating: 3,True,3.796853065490722,0,b4_fewshot,200
+861,yelp_masked,1,5,Rating: 5,True,3.8115718364715576,0,b4_fewshot,200
+862,yelp_masked,5,3,Rating: 3,True,3.813399076461792,0,b4_fewshot,200
+863,yelp_masked,1,4,Rating: 4,True,3.8078343868255615,0,b4_fewshot,200
+864,yelp_masked,5,4,Rating: 4,True,3.799414157867432,0,b4_fewshot,200
+865,yelp_masked,1,3,Rating: 3,True,3.803912878036499,0,b4_fewshot,200
+866,yelp_masked,5,1,Rating: 1,True,3.791002511978149,0,b4_fewshot,200
+867,yelp_masked,5,3,Rating: 3,True,3.777057409286499,0,b4_fewshot,200
+868,yelp_masked,5,5,Rating: 5,True,3.791824102401733,0,b4_fewshot,200
+869,yelp_masked,5,5,Rating: 5,True,3.780641794204712,0,b4_fewshot,200
+870,yelp_masked,5,5,Rating: 5,True,3.774661064147949,0,b4_fewshot,200
+871,yelp_masked,1,3,Rating: 3,True,3.764252185821533,0,b4_fewshot,200
+872,yelp_masked,5,4,Rating: 4,True,3.775179624557495,0,b4_fewshot,200
+873,yelp_masked,5,5,Rating: 5,True,3.759223699569702,0,b4_fewshot,200
+874,yelp_masked,3,3,Rating: 3,True,3.748553991317749,0,b4_fewshot,200
+875,yelp_masked,5,4,Rating: 4,True,3.750126361846924,0,b4_fewshot,200
+876,yelp_masked,3,3,Rating: 3,True,3.7625374794006343,0,b4_fewshot,200
+877,yelp_masked,1,4,Rating: 4,True,3.768608331680298,0,b4_fewshot,200
+878,yelp_masked,1,4,Rating: 4,True,3.785302877426148,0,b4_fewshot,200
+879,yelp_masked,5,3,Rating: 3,True,3.77579927444458,0,b4_fewshot,200
+880,yelp_masked,1,3,Rating: 3,True,3.7893316745758057,0,b4_fewshot,200
+881,yelp_masked,3,3,Rating: 3,True,3.7850496768951416,0,b4_fewshot,200
+882,yelp_masked,5,3,Rating: 3,True,3.801039457321167,0,b4_fewshot,200
+883,yelp_masked,1,4,Rating: 4,True,3.809478759765625,0,b4_fewshot,200
+884,yelp_masked,5,3,Rating: 3,True,3.800020933151245,0,b4_fewshot,200
+885,yelp_masked,3,3,Rating: 3,True,3.806763648986816,0,b4_fewshot,200
+886,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses under the category of Home Services in different cities generally receive high ratings if the",True,14.48077654838562,0,b4_fewshot,200
+887,yelp_masked,1,3,Rating: 3,True,3.785684108734131,0,b4_fewshot,200
+888,yelp_masked,5,3,Rating: 3,True,3.781479835510254,0,b4_fewshot,200
+889,yelp_masked,4,3,Rating: 3,True,3.780814409255981,0,b4_fewshot,200
+890,yelp_masked,2,4,Rating: 4,True,3.7782461643218994,0,b4_fewshot,200
+891,yelp_masked,1,4,Rating: 4,True,3.7694249153137207,0,b4_fewshot,200
+892,yelp_masked,5,3,Rating: 3,True,3.7522783279418954,0,b4_fewshot,200
+893,yelp_masked,1,3,Rating: 3,True,3.7568769454956055,0,b4_fewshot,200
+894,yelp_masked,5,4,Rating: 4,True,3.762141466140747,0,b4_fewshot,200
+895,yelp_masked,5,4,Rating: 4,True,3.771287679672241,0,b4_fewshot,200
+896,yelp_masked,5,4,Rating: 4,True,3.7836217880249023,0,b4_fewshot,200
+897,yelp_masked,5,4,Rating: 4,True,3.788076877593994,0,b4_fewshot,200
+898,yelp_masked,1,3,Rating: 3,True,3.787000179290772,0,b4_fewshot,200
+899,yelp_masked,5,3,Rating: 3,True,3.787799835205078,0,b4_fewshot,200
+900,yelp_masked,2,4,Rating: 4,True,3.7908079624176025,0,b4_fewshot,200
+901,yelp_masked,5,3,Rating: 3,True,3.786691665649414,0,b4_fewshot,200
+902,yelp_masked,3,3,Rating: 3,True,3.800889015197754,0,b4_fewshot,200
+903,yelp_masked,1,3,Rating: 3,True,3.814732789993286,0,b4_fewshot,200
+904,yelp_masked,5,4,Rating: 4,True,3.818961143493652,0,b4_fewshot,200
+905,yelp_masked,5,3,Rating: 3,True,3.8147358894348153,0,b4_fewshot,200
+906,yelp_masked,5,4,Rating: 4,True,3.8119888305664062,0,b4_fewshot,200
+907,yelp_masked,5,3,Rating: 3,True,3.806375026702881,0,b4_fewshot,200
+908,yelp_masked,5,3,Rating: 3,True,3.8012771606445312,0,b4_fewshot,200
+909,yelp_masked,5,5,Rating: 5,True,3.807211399078369,0,b4_fewshot,200
+910,yelp_masked,4,5,Rating: 5,True,3.8056294918060303,0,b4_fewshot,200
+911,yelp_masked,1,4,Rating: 4,True,3.796242237091065,0,b4_fewshot,200
+912,yelp_masked,5,3,Rating: 3,True,3.793298721313477,0,b4_fewshot,200
+913,yelp_masked,5,4,Rating: 4,True,3.7886228561401367,0,b4_fewshot,200
+914,yelp_masked,5,3,Rating: 3,True,3.787004232406616,0,b4_fewshot,200
+915,yelp_masked,5,4,Rating: 4,True,3.78228497505188,0,b4_fewshot,200
+916,yelp_masked,1,3,Rating: 3,True,3.769208431243897,0,b4_fewshot,200
+917,yelp_masked,4,3,Rating: 3,True,3.7750439643859854,0,b4_fewshot,200
+918,yelp_masked,1,3,Rating: 3,True,3.760447025299072,0,b4_fewshot,200
+919,yelp_masked,5,3,Rating: 3,True,3.7701282501220703,0,b4_fewshot,200
+920,yelp_masked,5,4,Rating: 4,True,3.7679288387298575,0,b4_fewshot,200
+921,yelp_masked,5,3,Rating: 3,True,3.758892297744751,0,b4_fewshot,200
+922,yelp_masked,3,3,Rating: 3,True,3.7717299461364746,0,b4_fewshot,200
+923,yelp_masked,1,4,Rating: 4,True,3.78871488571167,0,b4_fewshot,200
+924,yelp_masked,4,3,Rating: 3,True,3.771484375,0,b4_fewshot,200
+925,yelp_masked,5,3,Rating: 3,True,3.7760918140411377,0,b4_fewshot,200
+926,yelp_masked,5,3,Rating: 3,True,3.7820422649383545,0,b4_fewshot,200
+927,yelp_masked,5,3,Rating: 3,True,3.780994892120361,0,b4_fewshot,200
+928,yelp_masked,1,3,Rating: 3,True,3.7986135482788086,0,b4_fewshot,200
+929,yelp_masked,5,3,Rating: 3,True,3.797616720199585,0,b4_fewshot,200
+930,yelp_masked,3,3,Rating: 3,True,3.790607213973999,0,b4_fewshot,200
+931,yelp_masked,1,3,Rating: 3,True,3.813496828079224,0,b4_fewshot,200
+932,yelp_masked,3,3,Rating: 3,True,3.8055849075317374,0,b4_fewshot,200
+933,yelp_masked,1,5,Rating: 5,True,3.803750514984131,0,b4_fewshot,200
+934,yelp_masked,1,5,Rating: 5,True,3.798250436782837,0,b4_fewshot,200
+935,yelp_masked,4,3,Rating: 3,True,3.799617528915405,0,b4_fewshot,200
+936,yelp_masked,5,5,Rating: 5,True,3.807488441467285,0,b4_fewshot,200
+937,yelp_masked,5,3,Rating: 3,True,3.798375606536865,0,b4_fewshot,200
+938,yelp_masked,4,3,Rating: 3,True,3.7820112705230713,0,b4_fewshot,200
+939,yelp_masked,2,3,Rating: 3,True,3.794252157211304,0,b4_fewshot,200
+940,yelp_masked,1,4,Rating: 4,True,3.8088552951812735,0,b4_fewshot,200
+941,yelp_masked,4,3,Rating: 3,True,3.7969062328338623,0,b4_fewshot,200
+942,yelp_masked,5,3,Rating: 3,True,3.782604932785034,0,b4_fewshot,200
+943,yelp_masked,5,4,Rating: 4,True,3.7883124351501465,0,b4_fewshot,200
+944,yelp_masked,5,3,Rating: 3,True,3.779363632202149,0,b4_fewshot,200
+945,yelp_masked,4,3,Rating: 3,True,3.780859470367432,0,b4_fewshot,200
+946,yelp_masked,4,4,Rating: 4,True,3.776649236679077,0,b4_fewshot,200
+947,yelp_masked,5,4,Rating: 4,True,3.786015272140503,0,b4_fewshot,200
+948,yelp_masked,1,5,Rating: 5,True,3.765769481658936,0,b4_fewshot,200
+949,yelp_masked,5,4,Rating: 4,True,3.765336275100708,0,b4_fewshot,200
+950,yelp_masked,5,4,Rating: 4,True,3.7696053981781006,0,b4_fewshot,200
+951,yelp_masked,5,4,Rating: 4,True,3.766934156417847,0,b4_fewshot,200
+952,yelp_masked,1,3,Rating: 3,True,3.7721002101898193,0,b4_fewshot,200
+953,yelp_masked,5,3,Rating: 3,True,3.778486490249634,0,b4_fewshot,200
+954,yelp_masked,1,3,Rating: 3,True,3.792091608047485,0,b4_fewshot,200
+955,yelp_masked,4,4,Rating: 4,True,3.7864255905151367,0,b4_fewshot,200
+956,yelp_masked,1,5,Rating: 5,True,3.806631565093994,0,b4_fewshot,200
+957,yelp_masked,4,5,Rating: 5,True,3.8009986877441406,0,b4_fewshot,200
+958,yelp_masked,1,4,Rating: 4,True,3.787795066833496,0,b4_fewshot,200
+959,yelp_masked,5,3,Rating: 3,True,3.809780359268189,0,b4_fewshot,200
+960,yelp_masked,5,3,Rating: 3,True,3.813138008117676,0,b4_fewshot,200
+961,yelp_masked,3,3,Rating: 3,True,3.799495458602905,0,b4_fewshot,200
+962,yelp_masked,5,5,Rating: 5,True,3.8028855323791504,0,b4_fewshot,200
+963,yelp_masked,5,3,Rating: 3,True,3.799733877182007,0,b4_fewshot,200
+964,yelp_masked,1,4,Rating: 4,True,3.805442571640015,0,b4_fewshot,200
+965,yelp_masked,5,3,Rating: 3,True,3.7968478202819824,0,b4_fewshot,200
+966,yelp_masked,2,3,Rating: 3,True,3.8112504482269287,0,b4_fewshot,200
+967,yelp_masked,2,3,Rating: 3,True,3.791234254837036,0,b4_fewshot,200
+968,yelp_masked,5,3,Rating: 3,True,3.7876031398773193,0,b4_fewshot,200
+969,yelp_masked,5,3,Rating: 3,True,3.792344570159912,0,b4_fewshot,200
+970,yelp_masked,1,3,Rating: 3,True,3.788463830947876,0,b4_fewshot,200
+971,yelp_masked,4,4,Rating: 4,True,3.787371873855591,0,b4_fewshot,200
+972,yelp_masked,5,5,Rating: 5,True,3.783957242965698,0,b4_fewshot,200
+973,yelp_masked,5,3,Rating: 3,True,3.7773497104644775,0,b4_fewshot,200
+974,yelp_masked,5,4,Rating: 4,True,3.7746758460998535,0,b4_fewshot,200
+975,yelp_masked,1,4,Rating: 4,True,3.7731001377105713,0,b4_fewshot,200
+976,yelp_masked,5,3,Rating: 3,True,3.7812116146087646,0,b4_fewshot,200
+977,yelp_masked,3,3,Rating: 3,True,3.773984909057617,0,b4_fewshot,200
+978,yelp_masked,3,3,Rating: 3,True,3.7691924571990967,0,b4_fewshot,200
+979,yelp_masked,4,3,Rating: 3,True,3.7719240188598633,0,b4_fewshot,200
+980,yelp_masked,5,3,Rating: 3,True,3.7735443115234375,0,b4_fewshot,200
+981,yelp_masked,5,4,Rating: 4,True,3.77372932434082,0,b4_fewshot,200
+982,yelp_masked,5,4,Rating: 4,True,3.7835981845855713,0,b4_fewshot,200
+983,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses categorized under Home Services in a specific city might receive a high rating if there's no ",True,13.536550521850586,0,b4_fewshot,200
+984,yelp_masked,5,5,Rating: 5,True,3.7870399951934814,0,b4_fewshot,200
+985,yelp_masked,3,3,Rating: 3,True,3.78780746459961,0,b4_fewshot,200
+986,yelp_masked,1,3,Rating: 3,True,3.781502723693848,0,b4_fewshot,200
+987,yelp_masked,5,4,Rating: 4,True,3.793915033340454,0,b4_fewshot,200
+988,yelp_masked,4,3,Rating: 3,True,3.789664268493652,0,b4_fewshot,200
+989,yelp_masked,4,3,Rating: 3,True,3.78695011138916,0,b4_fewshot,200
+990,yelp_masked,1,5,Rating: 5,True,3.789565086364746,0,b4_fewshot,200
+991,yelp_masked,4,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services might receive a high rating if there's no additional negative",True,13.911442518234251,0,b4_fewshot,200
+992,yelp_masked,2,4,Rating: 4,True,3.788782358169556,0,b4_fewshot,200
+993,yelp_masked,5,3,Rating: 3,True,3.77836275100708,0,b4_fewshot,200
+994,yelp_masked,5,5,Rating: 5,True,3.767336368560791,0,b4_fewshot,200
+995,yelp_masked,1,3,Rating: 3,True,3.76297926902771,0,b4_fewshot,200
+996,yelp_masked,3,3,Rating: 3,True,3.745950698852539,0,b4_fewshot,200
+997,yelp_masked,4,4,Rating: 4,True,3.761240959167481,0,b4_fewshot,200
+998,yelp_masked,1,4,Rating: 4,True,3.76448130607605,0,b4_fewshot,200
+999,yelp_masked,1,3,Rating: 3,True,3.769230365753174,0,b4_fewshot,200
+1000,yelp_masked,4,3,Rating: 3,True,3.7821204662323,0,b4_fewshot,200
+1001,yelp_masked,1,3,Rating: 3,True,3.78563404083252,0,b4_fewshot,200
+1002,yelp_masked,5,5,Rating: 5,True,3.7951619625091553,0,b4_fewshot,200
+1003,yelp_masked,4,3,Rating: 3,True,3.79850435256958,0,b4_fewshot,200
+1004,yelp_masked,5,3,Rating: 3,True,3.8020098209381104,0,b4_fewshot,200
+1005,yelp_masked,5,3,Rating: 3,True,3.809152603149414,0,b4_fewshot,200
+1006,yelp_masked,3,3,Rating: 3,True,3.807169198989868,0,b4_fewshot,200
+1007,yelp_masked,5,3,Rating: 3,True,3.799796104431152,0,b4_fewshot,200
+1008,yelp_masked,3,3,Rating: 3,True,3.801857233047485,0,b4_fewshot,200
+1009,yelp_masked,5,3,Rating: 3,True,3.803539514541626,0,b4_fewshot,200
+1010,yelp_masked,2,3,Rating: 3,True,3.792781591415405,0,b4_fewshot,200
+1011,yelp_masked,2,3,Rating: 3,True,3.7949180603027344,0,b4_fewshot,200
+1012,yelp_masked,2,3,Rating: 3,True,3.805779218673706,0,b4_fewshot,200
+1013,yelp_masked,1,5,Rating: 5,True,3.799180746078491,0,b4_fewshot,200
+1014,yelp_masked,5,5,Rating: 5,True,3.792255163192749,0,b4_fewshot,200
+1015,yelp_masked,4,3,Rating: 3,True,3.7903552055358887,0,b4_fewshot,200
+1016,yelp_masked,1,5,Rating: 5,True,3.7877373695373535,0,b4_fewshot,200
+1017,yelp_masked,5,3,Rating: 3,True,3.7919416427612314,0,b4_fewshot,200
+1018,yelp_masked,1,3,Rating: 3,True,3.788006067276001,0,b4_fewshot,200
+1019,yelp_masked,1,3,Rating: 3,True,3.77247953414917,0,b4_fewshot,200
+1020,yelp_masked,5,5,Rating: 5,True,3.781332015991211,0,b4_fewshot,200
+1021,yelp_masked,5,3,Rating: 3,True,3.779373168945313,0,b4_fewshot,200
+1022,yelp_masked,5,5,Rating: 5,True,3.777390718460083,0,b4_fewshot,200
+1023,yelp_masked,5,3,Rating: 3,True,3.763631582260132,0,b4_fewshot,200
+1024,yelp_masked,5,4,Rating: 4,True,3.76521897315979,0,b4_fewshot,200
+1025,yelp_masked,5,5,Rating: 5,True,3.773335218429565,0,b4_fewshot,200
+1026,yelp_masked,5,3,Rating: 3,True,3.782449722290039,0,b4_fewshot,200
+1027,yelp_masked,5,3,Rating: 3,True,3.7756361961364746,0,b4_fewshot,200
+1028,yelp_masked,1,4,Rating: 4,True,3.779024839401245,0,b4_fewshot,200
+1029,yelp_masked,1,4,Rating: 4,True,3.780658006668091,0,b4_fewshot,200
+1030,yelp_masked,5,5,Rating: 5,True,3.79024338722229,0,b4_fewshot,200
+1031,yelp_masked,5,3,Rating: 3,True,3.794281005859375,0,b4_fewshot,200
+1032,yelp_masked,1,4,Rating: 4,True,3.781548261642456,0,b4_fewshot,200
+1033,yelp_masked,4,4,Rating: 4,True,3.798333644866944,0,b4_fewshot,200
+1034,yelp_masked,5,3,Rating: 3,True,3.79720950126648,0,b4_fewshot,200
+1035,yelp_masked,5,3,Rating: 3,True,3.804408311843872,0,b4_fewshot,200
+1036,yelp_masked,4,3,Rating: 3,True,3.793217420578003,0,b4_fewshot,200
+1037,yelp_masked,1,3,Rating: 3,True,3.787155389785767,0,b4_fewshot,200
+1038,yelp_masked,5,4,Rating: 4,True,3.788761138916016,0,b4_fewshot,200
+1039,yelp_masked,5,3,Rating: 3,True,3.801570177078247,0,b4_fewshot,200
+1040,yelp_masked,1,3,Rating: 3,True,3.789379835128784,0,b4_fewshot,200
+1041,yelp_masked,4,4,Rating: 4,True,3.800650835037232,0,b4_fewshot,200
+1042,yelp_masked,5,3,Rating: 3,True,3.8017477989196777,0,b4_fewshot,200
+1043,yelp_masked,5,3,Rating: 3,True,3.788131475448608,0,b4_fewshot,200
+1044,yelp_masked,5,3,Rating: 3,True,3.7971251010894775,0,b4_fewshot,200
+1045,yelp_masked,5,4,Rating: 4,True,3.806495904922485,0,b4_fewshot,200
+1046,yelp_masked,1,3,Rating: 3,True,3.8073959350585938,0,b4_fewshot,200
+1047,yelp_masked,5,4,Rating: 4,True,3.8038156032562256,0,b4_fewshot,200
+1048,yelp_masked,5,5,Rating: 5,True,3.8043384552001953,0,b4_fewshot,200
+1049,yelp_masked,2,4,Rating: 4,True,3.798408269882202,0,b4_fewshot,200
+1050,yelp_masked,2,4,Rating: 4,True,3.7819647789001465,0,b4_fewshot,200
+1051,yelp_masked,2,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses categorized under Home Services tend to receive higher ratings as seen in the example with ""T",True,13.051908731460571,0,b4_fewshot,200
+1052,yelp_masked,1,3,Rating: 3,True,3.7892017364501953,0,b4_fewshot,200
+1053,yelp_masked,4,4,Rating: 4,True,3.77241587638855,0,b4_fewshot,200
+1054,yelp_masked,5,3,Rating: 3,True,3.7677955627441406,0,b4_fewshot,200
+1055,yelp_masked,4,3,Rating: 3,True,3.753708124160767,0,b4_fewshot,200
+1056,yelp_masked,5,3,Rating: 3,True,3.7436211109161377,0,b4_fewshot,200
+1057,yelp_masked,1,4,"Rating: 4
+
+Note: IKEA is primarily known as a furniture retailer and not a restaurant, but since the category provided is ""Restaurants"", it might refer to their in-store food service. Given that IKEA ",True,18.122238874435425,0,b4_fewshot,200
+1058,yelp_masked,5,3,Rating: 3,True,3.7920212745666495,0,b4_fewshot,200
+1059,yelp_masked,1,4,Rating: 4,True,3.7877471446990967,0,b4_fewshot,200
+1060,yelp_masked,1,5,Rating: 5,True,3.782010555267334,0,b4_fewshot,200
+1061,yelp_masked,5,3,Rating: 3,True,3.783572196960449,0,b4_fewshot,200
+1062,yelp_masked,2,4,Rating: 4,True,3.78180742263794,0,b4_fewshot,200
+1063,yelp_masked,3,3,Rating: 3,True,3.789832592010498,0,b4_fewshot,200
+1064,yelp_masked,4,4,Rating: 4,True,3.7849276065826416,0,b4_fewshot,200
+1065,yelp_masked,1,4,Rating: 4,True,3.7833778858184814,0,b4_fewshot,200
+1066,yelp_masked,1,3,Rating: 3,True,3.777604103088379,0,b4_fewshot,200
+1067,yelp_masked,5,3,Rating: 3,True,3.788501024246216,0,b4_fewshot,200
+1068,yelp_masked,5,5,Rating: 5,True,3.779473543167114,0,b4_fewshot,200
+1069,yelp_masked,5,5,Rating: 5,True,3.7815911769866943,0,b4_fewshot,200
+1070,yelp_masked,5,4,"Rating: 4
+
+Note: The prediction is speculative given the limited context and examples provided. The Gainbridge Fieldhouse, known more for events and sports than shopping, might not fit neatly into the",True,19.457258701324463,0,b4_fewshot,200
+1071,yelp_masked,5,4,Rating: 4,True,3.7867331504821777,0,b4_fewshot,200
+1072,yelp_masked,5,3,Rating: 3,True,3.795405626296997,0,b4_fewshot,200
+1073,yelp_masked,5,5,Rating: 5,True,3.7879366874694815,0,b4_fewshot,200
+1074,yelp_masked,5,4,Rating: 4,True,3.787376165390015,0,b4_fewshot,200
+1075,yelp_masked,1,5,Rating: 5,True,3.7892403602600098,0,b4_fewshot,200
+1076,yelp_masked,4,4,Rating: 4,True,3.778335094451904,0,b4_fewshot,200
+1077,yelp_masked,2,3,Rating: 3,True,3.7610344886779785,0,b4_fewshot,200
+1078,yelp_masked,1,3,Rating: 3,True,3.772942304611206,0,b4_fewshot,200
+1079,yelp_masked,4,5,Rating: 5,True,3.7898178100585938,0,b4_fewshot,200
+1080,yelp_masked,5,3,Rating: 3,True,3.779982328414917,0,b4_fewshot,200
+1081,yelp_masked,4,3,Rating: 3,True,3.77436900138855,0,b4_fewshot,200
+1082,yelp_masked,5,3,Rating: 3,True,3.7807135581970215,0,b4_fewshot,200
+1083,yelp_masked,1,3,Rating: 3,True,3.7819936275482178,0,b4_fewshot,200
+1084,yelp_masked,4,3,Rating: 3,True,3.781172513961792,0,b4_fewshot,200
+1085,yelp_masked,5,3,Rating: 3,True,3.7781190872192383,0,b4_fewshot,200
+1086,yelp_masked,1,4,Rating: 4,True,3.78259801864624,0,b4_fewshot,200
+1087,yelp_masked,5,5,Rating: 5,True,3.7839670181274414,0,b4_fewshot,200
+1088,yelp_masked,1,3,Rating: 3,True,3.77239990234375,0,b4_fewshot,200
+1089,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings, especially if they have speci",True,16.736919164657593,0,b4_fewshot,200
+1090,yelp_masked,1,4,Rating: 4,True,3.786858558654785,0,b4_fewshot,200
+1091,yelp_masked,5,4,Rating: 4,True,3.791353225708008,0,b4_fewshot,200
+1092,yelp_masked,5,4,Rating: 4,True,3.782214403152466,0,b4_fewshot,200
+1093,yelp_masked,5,3,Rating: 3,True,3.772517442703247,0,b4_fewshot,200
+1094,yelp_masked,5,5,Rating: 5,True,3.786863327026367,0,b4_fewshot,200
+1095,yelp_masked,1,4,Rating: 4,True,3.78153395652771,0,b4_fewshot,200
+1096,yelp_masked,5,3,Rating: 3,True,3.7732205390930176,0,b4_fewshot,200
+1097,yelp_masked,4,3,Rating: 3,True,3.777653932571411,0,b4_fewshot,200
+1098,yelp_masked,5,4,Rating: 4,True,3.773801326751709,0,b4_fewshot,200
+1099,yelp_masked,1,4,Rating: 4,True,3.776892900466919,0,b4_fewshot,200
+1100,yelp_masked,4,3,Rating: 3,True,3.762637138366699,0,b4_fewshot,200
+1101,yelp_masked,4,3,Rating: 3,True,3.765812397003174,0,b4_fewshot,200
+1102,yelp_masked,1,3,Rating: 3,True,3.778418779373169,0,b4_fewshot,200
+1103,yelp_masked,5,3,Rating: 3,True,3.779587984085083,0,b4_fewshot,200
+1104,yelp_masked,4,4,Rating: 4,True,3.765289306640625,0,b4_fewshot,200
+1105,yelp_masked,4,5,Rating: 5,True,3.781116485595703,0,b4_fewshot,200
+1106,yelp_masked,1,4,Rating: 4,True,3.7749977111816406,0,b4_fewshot,200
+1107,yelp_masked,4,4,Rating: 4,True,3.780299186706543,0,b4_fewshot,200
+1108,yelp_masked,5,3,Rating: 3,True,3.775647640228272,0,b4_fewshot,200
+1109,yelp_masked,5,3,Rating: 3,True,3.774900197982788,0,b4_fewshot,200
+1110,yelp_masked,5,5,Rating: 5,True,3.786371946334839,0,b4_fewshot,200
+1111,yelp_masked,3,3,Rating: 3,True,3.762460231781006,0,b4_fewshot,200
+1112,yelp_masked,5,3,Rating: 3,True,3.7758631706237793,0,b4_fewshot,200
+1113,yelp_masked,5,4,Rating: 4,True,3.776889085769653,0,b4_fewshot,200
+1114,yelp_masked,5,3,Rating: 3,True,3.7696924209594727,0,b4_fewshot,200
+1115,yelp_masked,5,3,Rating: 3,True,3.775789260864258,0,b4_fewshot,200
+1116,yelp_masked,5,3,Rating: 3,True,3.76397967338562,0,b4_fewshot,200
+1117,yelp_masked,4,4,Rating: 4,True,3.7692794799804688,0,b4_fewshot,200
+1118,yelp_masked,2,2,"Rating: 2
+
+Note: The provided examples and categories do not give enough context to accurately predict the rating with high confidence. The category ""Shopping"" for an electrical services business is u",True,16.575676679611206,0,b4_fewshot,200
+1119,yelp_masked,1,3,Rating: 3,True,3.7851812839508057,0,b4_fewshot,200
+1120,yelp_masked,5,3,Rating: 3,True,3.784912824630737,0,b4_fewshot,200
+1121,yelp_masked,1,3,Rating: 3,True,3.7782468795776367,0,b4_fewshot,200
+1122,yelp_masked,5,5,Rating: 5,True,3.782311201095581,0,b4_fewshot,200
+1123,yelp_masked,4,3,Rating: 3,True,3.781064748764038,0,b4_fewshot,200
+1124,yelp_masked,5,3,Rating: 3,True,3.772187232971192,0,b4_fewshot,200
+1125,yelp_masked,5,3,Rating: 3,True,3.7826037406921382,0,b4_fewshot,200
+1126,yelp_masked,1,5,Rating: 5,True,3.7830424308776855,0,b4_fewshot,200
+1127,yelp_masked,3,4,Rating: 4,True,3.779646635055542,0,b4_fewshot,200
+1128,yelp_masked,1,5,Rating: 5,True,3.78017258644104,0,b4_fewshot,200
+1129,yelp_masked,1,4,Rating: 4,True,3.790180206298828,0,b4_fewshot,200
+1130,yelp_masked,1,3,Rating: 3,True,3.774047374725342,0,b4_fewshot,200
+1131,yelp_masked,5,4,Rating: 4,True,3.789177656173706,0,b4_fewshot,200
+1132,yelp_masked,5,5,Rating: 5,True,3.789013385772705,0,b4_fewshot,200
+1133,yelp_masked,1,4,Rating: 4,True,3.773812055587769,0,b4_fewshot,200
+1134,yelp_masked,1,5,Rating: 5,True,3.786660432815552,0,b4_fewshot,200
+1135,yelp_masked,4,4,Rating: 4,True,3.786488056182861,0,b4_fewshot,200
+1136,yelp_masked,5,4,Rating: 4,True,3.791205644607544,0,b4_fewshot,200
+1137,yelp_masked,5,5,Rating: 5,True,3.776099681854248,0,b4_fewshot,200
+1138,yelp_masked,5,3,Rating: 3,True,3.7769641876220703,0,b4_fewshot,200
+1139,yelp_masked,1,4,Rating: 4,True,3.7832517623901367,0,b4_fewshot,200
+1140,yelp_masked,1,3,Rating: 3,True,3.778759241104126,0,b4_fewshot,200
+1141,yelp_masked,5,3,Rating: 3,True,3.786631345748901,0,b4_fewshot,200
+1142,yelp_masked,4,4,Rating: 4,True,3.791736602783203,0,b4_fewshot,200
+1143,yelp_masked,5,3,Rating: 3,True,3.7902114391326895,0,b4_fewshot,200
+1144,yelp_masked,5,4,Rating: 4,True,3.777209758758545,0,b4_fewshot,200
+1145,yelp_masked,1,1,"Rating: 1
+
+(Note: The prediction is made based on the limited examples provided, where businesses in Franklin have been rated lower. However, without more context or specific criteria, this is a specu",True,10.50659966468811,0,b4_fewshot,200
+1146,yelp_masked,1,4,Rating: 4,True,3.7973439693450928,0,b4_fewshot,200
+1147,yelp_masked,1,4,Rating: 4,True,3.793989419937134,0,b4_fewshot,200
+1148,yelp_masked,4,3,Rating: 3,True,3.783442497253418,0,b4_fewshot,200
+1149,yelp_masked,5,3,Rating: 3,True,3.7942826747894287,0,b4_fewshot,200
+1150,yelp_masked,5,3,Rating: 3,True,3.785283088684082,0,b4_fewshot,200
+1151,yelp_masked,5,3,Rating: 3,True,3.787292242050171,0,b4_fewshot,200
+1152,yelp_masked,5,3,Rating: 3,True,3.791293859481812,0,b4_fewshot,200
+1153,yelp_masked,5,3,Rating: 3,True,3.7824103832244873,0,b4_fewshot,200
+1154,yelp_masked,4,3,Rating: 3,True,3.791293144226074,0,b4_fewshot,200
+1155,yelp_masked,1,3,Rating: 3,True,3.783841609954834,0,b4_fewshot,200
+1156,yelp_masked,5,3,Rating: 3,True,3.803885936737061,0,b4_fewshot,200
+1157,yelp_masked,2,3,Rating: 3,True,3.792076826095581,0,b4_fewshot,200
+1158,yelp_masked,5,3,Rating: 3,True,3.7890429496765137,0,b4_fewshot,200
+1159,yelp_masked,1,4,Rating: 4,True,3.7828543186187744,0,b4_fewshot,200
+1160,yelp_masked,4,3,Rating: 3,True,3.794888734817505,0,b4_fewshot,200
+1161,yelp_masked,5,4,Rating: 4,True,3.794976234436035,0,b4_fewshot,200
+1162,yelp_masked,1,1,"Rating: 1
+
+Note: The category ""Shopping"" seems out of place for an eye care service, which might suggest that the user had a negative experience or is confused about the business type, leading to a lo",True,15.187110900878906,0,b4_fewshot,200
+1163,yelp_masked,5,3,Rating: 3,True,3.784856557846069,0,b4_fewshot,200
+1164,yelp_masked,5,5,Rating: 5,True,3.78833270072937,0,b4_fewshot,200
+1165,yelp_masked,5,3,Rating: 3,True,3.778648614883423,0,b4_fewshot,200
+1166,yelp_masked,5,3,Rating: 3,True,3.77585506439209,0,b4_fewshot,200
+1167,yelp_masked,3,3,Rating: 3,True,3.767819166183472,0,b4_fewshot,200
+1168,yelp_masked,3,3,Rating: 3,True,3.767553567886353,0,b4_fewshot,200
+1169,yelp_masked,1,3,Rating: 3,True,3.7607271671295166,0,b4_fewshot,200
+1170,yelp_masked,3,4,Rating: 4,True,3.762852430343628,0,b4_fewshot,200
+1171,yelp_masked,1,4,Rating: 4,True,3.77545166015625,0,b4_fewshot,200
+1172,yelp_masked,1,4,Rating: 4,True,3.784747838973999,0,b4_fewshot,200
+1173,yelp_masked,1,3,Rating: 3,True,3.781636476516724,0,b4_fewshot,200
+1174,yelp_masked,5,3,Rating: 3,True,3.794731616973877,0,b4_fewshot,200
+1175,yelp_masked,1,4,Rating: 4,True,3.801011323928833,0,b4_fewshot,200
+1176,yelp_masked,4,3,Rating: 3,True,3.7993276119232178,0,b4_fewshot,200
+1177,yelp_masked,3,3,Rating: 3,True,3.804884672164917,0,b4_fewshot,200
+1178,yelp_masked,5,3,Rating: 3,True,3.7912676334381104,0,b4_fewshot,200
+1179,yelp_masked,1,3,Rating: 3,True,3.794837474822998,0,b4_fewshot,200
+1180,yelp_masked,1,5,Rating: 5,True,3.811649799346924,0,b4_fewshot,200
+1181,yelp_masked,1,3,Rating: 3,True,3.809900999069214,0,b4_fewshot,200
+1182,yelp_masked,5,5,Rating: 5,True,3.806252479553223,0,b4_fewshot,200
+1183,yelp_masked,5,3,Rating: 3,True,3.801991701126098,0,b4_fewshot,200
+1184,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respons",True,19.680132150650024,0,b4_fewshot,200
+1185,yelp_masked,5,5,Rating: 5,True,3.781219720840454,0,b4_fewshot,200
+1186,yelp_masked,4,3,Rating: 3,True,3.772001028060913,0,b4_fewshot,200
+1187,yelp_masked,5,3,Rating: 3,True,3.755515813827514,0,b4_fewshot,200
+1188,yelp_masked,5,3,Rating: 3,True,3.752063274383545,0,b4_fewshot,200
+1189,yelp_masked,2,3,Rating: 3,True,3.7474658489227295,0,b4_fewshot,200
+1190,yelp_masked,5,4,Rating: 4,True,3.765758752822876,0,b4_fewshot,200
+1191,yelp_masked,5,4,Rating: 4,True,3.7679734230041504,0,b4_fewshot,200
+1192,yelp_masked,5,5,Rating: 5,True,3.774258136749268,0,b4_fewshot,200
+1193,yelp_masked,2,3,Rating: 3,True,3.7845888137817374,0,b4_fewshot,200
+1194,yelp_masked,5,4,Rating: 4,True,3.803202867507935,0,b4_fewshot,200
+1195,yelp_masked,5,3,Rating: 3,True,3.7980995178222656,0,b4_fewshot,200
+1196,yelp_masked,5,4,Rating: 4,True,3.811244010925293,0,b4_fewshot,200
+1197,yelp_masked,5,3,Rating: 3,True,3.808375358581543,0,b4_fewshot,200
+1198,yelp_masked,3,3,Rating: 3,True,3.79765510559082,0,b4_fewshot,200
+1199,yelp_masked,5,5,Rating: 5,True,3.819950819015503,0,b4_fewshot,200
+1200,yelp_masked,4,3,Rating: 3,True,3.793200016021729,0,b4_fewshot,200
+1201,yelp_masked,5,3,Rating: 3,True,3.8055694103240967,0,b4_fewshot,200
+1202,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct correlation or pattern that can be clearly identified from the given examples, the response is s",True,18.73308515548706,0,b4_fewshot,200
+1203,yelp_masked,1,5,Rating: 5,True,3.788486242294312,0,b4_fewshot,200
+1204,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct correlation or pattern that can be clearly identified from the given examples (especially since ",True,22.12810492515564,0,b4_fewshot,200
+1205,yelp_masked,5,4,Rating: 4,True,3.766633272171021,0,b4_fewshot,200
+1206,yelp_masked,2,5,Rating: 5,True,3.757192373275757,0,b4_fewshot,200
+1207,yelp_masked,5,3,Rating: 3,True,3.761833429336548,0,b4_fewshot,200
+1208,yelp_masked,1,4,Rating: 4,True,3.754979372024536,0,b4_fewshot,200
+1209,yelp_masked,5,3,Rating: 3,True,3.756105899810791,0,b4_fewshot,200
+1210,yelp_masked,3,3,Rating: 3,True,3.767993211746216,0,b4_fewshot,200
+1211,yelp_masked,3,3,Rating: 3,True,3.769063711166382,0,b4_fewshot,200
+1212,yelp_masked,5,4,Rating: 4,True,3.7705934047698975,0,b4_fewshot,200
+1213,yelp_masked,5,3,Rating: 3,True,3.761539697647095,0,b4_fewshot,200
+1214,yelp_masked,5,3,Rating: 3,True,3.776547908782959,0,b4_fewshot,200
+1215,yelp_masked,4,3,Rating: 3,True,3.776695728302002,0,b4_fewshot,200
+1216,yelp_masked,5,4,Rating: 4,True,3.785281419754028,0,b4_fewshot,200
+1217,yelp_masked,4,3,Rating: 3,True,3.781735420227051,0,b4_fewshot,200
+1218,yelp_masked,3,4,Rating: 4,True,3.781564235687256,0,b4_fewshot,200
+1219,yelp_masked,1,3,Rating: 3,True,3.7871341705322266,0,b4_fewshot,200
+1220,yelp_masked,1,3,Rating: 3,True,3.7776670455932617,0,b4_fewshot,200
+1221,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct correlation or pattern that can be clearly identified from the given examples (e.g., all busines",True,16.40900206565857,0,b4_fewshot,200
+1222,yelp_masked,1,3,Rating: 3,True,3.7893497943878174,0,b4_fewshot,200
+1223,yelp_masked,4,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no direct correlation or pattern that can be clearly identified from the given examples, the response is s",True,13.282856941223145,0,b4_fewshot,200
+1224,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses categorized under Home Services might receive higher ratings, especially if they operate in what ",True,15.906222581863403,0,b4_fewshot,200
+1225,yelp_masked,1,5,Rating: 5,True,3.7548985481262207,0,b4_fewshot,200
+1226,yelp_masked,5,5,Rating: 5,True,3.753088235855103,0,b4_fewshot,200
+1227,yelp_masked,5,4,Rating: 4,True,3.755296230316162,0,b4_fewshot,200
+1228,yelp_masked,5,3,Rating: 3,True,3.7513062953948975,0,b4_fewshot,200
+1229,yelp_masked,3,3,Rating: 3,True,3.766333341598511,0,b4_fewshot,200
+1230,yelp_masked,5,3,Rating: 3,True,3.7726588249206543,0,b4_fewshot,200
+1231,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respons",True,13.173965692520142,0,b4_fewshot,200
+1232,yelp_masked,5,3,Rating: 3,True,3.794184446334839,0,b4_fewshot,200
+1233,yelp_masked,5,4,Rating: 4,True,3.7861526012420654,0,b4_fewshot,200
+1234,yelp_masked,3,4,Rating: 4,True,3.768866777420044,0,b4_fewshot,200
+1235,yelp_masked,4,3,Rating: 3,True,3.769277811050415,0,b4_fewshot,200
+1236,yelp_masked,1,3,Rating: 3,True,3.757127046585083,0,b4_fewshot,200
+1237,yelp_masked,1,5,Rating: 5,True,3.753777265548706,0,b4_fewshot,200
+1238,yelp_masked,5,3,Rating: 3,True,3.7530577182769775,0,b4_fewshot,200
+1239,yelp_masked,1,5,Rating: 5,True,3.762498617172241,0,b4_fewshot,200
+1240,yelp_masked,1,4,Rating: 4,True,3.768825054168701,0,b4_fewshot,200
+1241,yelp_masked,5,3,Rating: 3,True,3.771308183670044,0,b4_fewshot,200
+1242,yelp_masked,1,5,Rating: 5,True,3.778374433517456,0,b4_fewshot,200
+1243,yelp_masked,5,5,Rating: 5,True,3.773170709609986,0,b4_fewshot,200
+1244,yelp_masked,5,5,"Rating: 5
+
+(Note: The prediction is made based on the limited examples provided. Since there's no direct pattern linking the categories or cities to specific ratings from the given examples, the respo",True,13.13503074645996,0,b4_fewshot,200
+1245,yelp_masked,3,3,Rating: 3,True,3.786511659622192,0,b4_fewshot,200
+1246,yelp_masked,2,3,Rating: 3,True,3.782228946685791,0,b4_fewshot,200
+1247,yelp_masked,1,3,Rating: 3,True,3.7780823707580566,0,b4_fewshot,200
+1248,yelp_masked,1,4,Rating: 4,True,3.786521434783936,0,b4_fewshot,200
+1249,yelp_masked,3,3,Rating: 3,True,3.7781624794006343,0,b4_fewshot,200
+1250,yelp_masked,1,4,Rating: 4,True,3.7762763500213614,0,b4_fewshot,200
+1251,yelp_masked,5,5,Rating: 5,True,3.791514158248901,0,b4_fewshot,200
+1252,yelp_masked,4,3,Rating: 3,True,3.782961130142212,0,b4_fewshot,200
+1253,yelp_masked,4,5,Rating: 5,True,3.784618377685547,0,b4_fewshot,200
+1254,yelp_masked,1,5,Rating: 5,True,3.782923936843872,0,b4_fewshot,200
+1255,yelp_masked,2,5,Rating: 5,True,3.785189628601074,0,b4_fewshot,200
+1256,yelp_masked,5,3,Rating: 3,True,3.791871309280396,0,b4_fewshot,200
+1257,yelp_masked,5,3,Rating: 3,True,3.7741079330444336,0,b4_fewshot,200
+1258,yelp_masked,3,4,Rating: 4,True,3.786447048187256,0,b4_fewshot,200
+1259,yelp_masked,1,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services might receive a high rating if there's no additional negative",True,14.436048984527588,0,b4_fewshot,200
+1260,yelp_masked,5,3,Rating: 3,True,3.790296077728272,0,b4_fewshot,200
+1261,yelp_masked,1,5,Rating: 5,True,3.785556077957153,0,b4_fewshot,200
+1262,yelp_masked,5,4,Rating: 4,True,3.769437551498413,0,b4_fewshot,200
+1263,yelp_masked,5,4,Rating: 4,True,3.765215158462525,0,b4_fewshot,200
+1264,yelp_masked,1,4,Rating: 4,True,3.76745867729187,0,b4_fewshot,200
+1265,yelp_masked,3,3,Rating: 3,True,3.748366594314575,0,b4_fewshot,200
+1266,yelp_masked,5,3,Rating: 3,True,3.76009202003479,0,b4_fewshot,200
+1267,yelp_masked,1,3,Rating: 3,True,3.757545232772827,0,b4_fewshot,200
+1268,yelp_masked,4,3,Rating: 3,True,3.7755494117736816,0,b4_fewshot,200
+1269,yelp_masked,5,5,Rating: 5,True,3.779998302459717,0,b4_fewshot,200
+1270,yelp_masked,5,3,Rating: 3,True,3.7636682987213135,0,b4_fewshot,200
+1271,yelp_masked,5,3,Rating: 3,True,3.7793703079223633,0,b4_fewshot,200
+1272,yelp_masked,5,4,Rating: 4,True,3.7767815589904794,0,b4_fewshot,200
+1273,yelp_masked,5,3,Rating: 3,True,3.7873048782348633,0,b4_fewshot,200
+1274,yelp_masked,5,5,Rating: 5,True,3.7894694805145264,0,b4_fewshot,200
+1275,yelp_masked,5,5,Rating: 5,True,3.7893803119659424,0,b4_fewshot,200
+1276,yelp_masked,4,4,Rating: 4,True,3.8038952350616455,0,b4_fewshot,200
+1277,yelp_masked,5,4,Rating: 4,True,3.79898738861084,0,b4_fewshot,200
+1278,yelp_masked,5,3,Rating: 3,True,3.7903528213500977,0,b4_fewshot,200
+1279,yelp_masked,5,5,Rating: 5,True,3.8206629753112793,0,b4_fewshot,200
+1280,yelp_masked,5,3,Rating: 3,True,3.806728601455689,0,b4_fewshot,200
+1281,yelp_masked,3,3,Rating: 3,True,3.803123235702514,0,b4_fewshot,200
+1282,yelp_masked,5,3,Rating: 3,True,3.812865018844605,0,b4_fewshot,200
+1283,yelp_masked,5,4,Rating: 4,True,3.806740283966065,0,b4_fewshot,200
+1284,yelp_masked,5,4,Rating: 4,True,3.784700393676758,0,b4_fewshot,200
+1285,yelp_masked,5,3,Rating: 3,True,3.7766053676605225,0,b4_fewshot,200
+1286,yelp_masked,4,3,Rating: 3,True,3.766864061355591,0,b4_fewshot,200
+1287,yelp_masked,1,3,Rating: 3,True,3.757332801818848,0,b4_fewshot,200
+1288,yelp_masked,1,4,Rating: 4,True,3.762705326080322,0,b4_fewshot,200
+1289,yelp_masked,4,3,Rating: 3,True,3.770373106002808,0,b4_fewshot,200
+1290,yelp_masked,5,3,Rating: 3,True,3.7758326530456543,0,b4_fewshot,200
+1291,yelp_masked,5,3,Rating: 3,True,3.7918155193328857,0,b4_fewshot,200
+1292,yelp_masked,4,3,Rating: 3,True,3.797618865966797,0,b4_fewshot,200
+1293,yelp_masked,5,4,Rating: 4,True,3.8059334754943848,0,b4_fewshot,200
+1294,yelp_masked,1,3,Rating: 3,True,3.7955667972564697,0,b4_fewshot,200
+1295,yelp_masked,5,3,Rating: 3,True,3.799898862838745,0,b4_fewshot,200
+1296,yelp_masked,1,5,Rating: 5,True,3.811326265335083,0,b4_fewshot,200
+1297,yelp_masked,3,3,Rating: 3,True,3.8174099922180176,0,b4_fewshot,200
+1298,yelp_masked,4,3,Rating: 3,True,3.8131372928619385,0,b4_fewshot,200
+1299,yelp_masked,1,3,Rating: 3,True,3.796600580215454,0,b4_fewshot,200
+1300,yelp_masked,5,5,Rating: 5,True,3.803995132446289,0,b4_fewshot,200
+1301,yelp_masked,5,4,Rating: 4,True,3.7910215854644775,0,b4_fewshot,200
+1302,yelp_masked,1,4,Rating: 4,True,3.783511638641357,0,b4_fewshot,200
+1303,yelp_masked,4,3,Rating: 3,True,3.792201519012451,0,b4_fewshot,200
+1304,yelp_masked,1,4,Rating: 4,True,3.774961471557617,0,b4_fewshot,200
+1305,yelp_masked,5,3,Rating: 3,True,3.774017572402954,0,b4_fewshot,200
+1306,yelp_masked,5,3,Rating: 3,True,3.777249574661255,0,b4_fewshot,200
+1307,yelp_masked,1,3,Rating: 3,True,3.776647567749024,0,b4_fewshot,200
+1308,yelp_masked,1,3,Rating: 3,True,3.766744136810303,0,b4_fewshot,200
+1309,yelp_masked,5,3,Rating: 3,True,3.755179643630981,0,b4_fewshot,200
+1310,yelp_masked,3,4,Rating: 4,True,3.759106159210205,0,b4_fewshot,200
+1311,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings as seen in the example wit",True,13.825786590576172,0,b4_fewshot,200
+1312,yelp_masked,5,3,Rating: 3,True,3.776632070541382,0,b4_fewshot,200
+1313,yelp_masked,1,3,Rating: 3,True,3.7724814414978023,0,b4_fewshot,200
+1314,yelp_masked,2,4,Rating: 4,True,3.769791603088379,0,b4_fewshot,200
+1315,yelp_masked,5,5,Rating: 5,True,3.7654714584350586,0,b4_fewshot,200
+1316,yelp_masked,4,3,Rating: 3,True,3.770634412765503,0,b4_fewshot,200
+1317,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided. Since there's no clear pattern linking the categories or cities to specific ratings from the given examples, the respons",True,13.113770723342896,0,b4_fewshot,200
+1318,yelp_masked,4,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses categorized under Home Services in suburban or rural areas might receive higher ratings, especial",True,15.814024686813354,0,b4_fewshot,200
+1319,yelp_masked,1,3,Rating: 3,True,3.775130033493042,0,b4_fewshot,200
+1320,yelp_masked,5,4,Rating: 4,True,3.778929710388184,0,b4_fewshot,200
+1321,yelp_masked,5,4,Rating: 4,True,3.7783052921295166,0,b4_fewshot,200
+1322,yelp_masked,5,4,Rating: 4,True,3.773470878601074,0,b4_fewshot,200
+1323,yelp_masked,4,3,Rating: 3,True,3.7649118900299072,0,b4_fewshot,200
+1324,yelp_masked,4,3,Rating: 3,True,3.769567251205444,0,b4_fewshot,200
+1325,yelp_masked,3,4,Rating: 4,True,3.7640225887298575,0,b4_fewshot,200
+1326,yelp_masked,5,4,Rating: 4,True,3.7696526050567623,0,b4_fewshot,200
+1327,yelp_masked,1,3,Rating: 3,True,3.760715961456299,0,b4_fewshot,200
+1328,yelp_masked,5,4,Rating: 4,True,3.764425277709961,0,b4_fewshot,200
+1329,yelp_masked,5,3,Rating: 3,True,3.76392674446106,0,b4_fewshot,200
+1330,yelp_masked,5,5,Rating: 5,True,3.765246152877808,0,b4_fewshot,200
+1331,yelp_masked,5,4,Rating: 4,True,3.762959480285645,0,b4_fewshot,200
+1332,yelp_masked,1,4,Rating: 4,True,3.7520923614501953,0,b4_fewshot,200
+1333,yelp_masked,1,3,Rating: 3,True,3.757361650466919,0,b4_fewshot,200
+1334,yelp_masked,5,4,Rating: 4,True,3.763118743896485,0,b4_fewshot,200
+1335,yelp_masked,5,3,Rating: 3,True,3.7473161220550537,0,b4_fewshot,200
+1336,yelp_masked,4,4,Rating: 4,True,3.7441565990448,0,b4_fewshot,200
+1337,yelp_masked,4,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and the context given. However, without specific patterns or additional context linking the metadata to the ratings, the ",True,22.064841985702515,0,b4_fewshot,200
+1338,yelp_masked,5,3,Rating: 3,True,3.767575740814209,0,b4_fewshot,200
+1339,yelp_masked,1,3,Rating: 3,True,3.755893468856812,0,b4_fewshot,200
+1340,yelp_masked,5,3,Rating: 3,True,3.76223087310791,0,b4_fewshot,200
+1341,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and the general trend that businesses in the Home Services category often receive higher ratings if they are specialized ",True,14.042368173599243,0,b4_fewshot,200
+1342,yelp_masked,5,4,Rating: 4,True,3.774535179138184,0,b4_fewshot,200
+1343,yelp_masked,2,3,Rating: 3,True,3.767447710037232,0,b4_fewshot,200
+1344,yelp_masked,4,3,Rating: 3,True,3.775951623916626,0,b4_fewshot,200
+1345,yelp_masked,2,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings, especially if there are n",True,16.003361701965332,0,b4_fewshot,200
+1346,yelp_masked,5,3,Rating: 3,True,3.766660451889038,0,b4_fewshot,200
+1347,yelp_masked,1,4,Rating: 4,True,3.775447130203247,0,b4_fewshot,200
+1348,yelp_masked,5,3,Rating: 3,True,3.784537076950073,0,b4_fewshot,200
+1349,yelp_masked,5,4,Rating: 4,True,3.771396398544312,0,b4_fewshot,200
+1350,yelp_masked,4,3,Rating: 3,True,3.7557992935180655,0,b4_fewshot,200
+1351,yelp_masked,3,3,Rating: 3,True,3.767312049865722,0,b4_fewshot,200
+1352,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and the general trend that businesses in the Home Services category often receive higher ratings, especially if they are ",True,14.923884868621826,0,b4_fewshot,200
+1353,yelp_masked,5,3,Rating: 3,True,3.780515432357788,0,b4_fewshot,200
+1354,yelp_masked,5,5,Rating: 5,True,3.7779715061187744,0,b4_fewshot,200
+1355,yelp_masked,5,3,Rating: 3,True,3.7660434246063232,0,b4_fewshot,200
+1356,yelp_masked,1,3,Rating: 3,True,3.769439935684204,0,b4_fewshot,200
+1357,yelp_masked,5,3,Rating: 3,True,3.77227783203125,0,b4_fewshot,200
+1358,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses under the category of Home Services in a specific city might receive a high rating if there's no ",True,13.703968048095703,0,b4_fewshot,200
+1359,yelp_masked,4,3,Rating: 3,True,3.7628486156463614,0,b4_fewshot,200
+1360,yelp_masked,1,4,Rating: 4,True,3.772531986236572,0,b4_fewshot,200
+1361,yelp_masked,4,4,Rating: 4,True,3.7630674839019775,0,b4_fewshot,200
+1362,yelp_masked,5,3,Rating: 3,True,3.768542289733887,0,b4_fewshot,200
+1363,yelp_masked,5,3,Rating: 3,True,3.770332098007202,0,b4_fewshot,200
+1364,yelp_masked,5,4,Rating: 4,True,3.7626686096191406,0,b4_fewshot,200
+1365,yelp_masked,1,5,Rating: 5,True,3.770406246185303,0,b4_fewshot,200
+1366,yelp_masked,5,5,Rating: 5,True,3.7688069343566895,0,b4_fewshot,200
+1367,yelp_masked,5,5,Rating: 5,True,3.753591775894165,0,b4_fewshot,200
+1368,yelp_masked,1,4,Rating: 4,True,3.7606122493743896,0,b4_fewshot,200
+1369,yelp_masked,5,4,Rating: 4,True,3.761858940124512,0,b4_fewshot,200
+1370,yelp_masked,5,3,Rating: 3,True,3.7543904781341553,0,b4_fewshot,200
+1371,yelp_masked,5,4,Rating: 4,True,3.754828929901123,0,b4_fewshot,200
+1372,yelp_masked,1,3,Rating: 3,True,3.761716604232788,0,b4_fewshot,200
+1373,yelp_masked,5,3,Rating: 3,True,3.766156911849976,0,b4_fewshot,200
+1374,yelp_masked,5,3,Rating: 3,True,3.7661168575286874,0,b4_fewshot,200
+1375,yelp_masked,5,3,Rating: 3,True,3.7721364498138423,0,b4_fewshot,200
+1376,yelp_masked,4,3,Rating: 3,True,3.779355525970459,0,b4_fewshot,200
+1377,yelp_masked,4,5,Rating: 5,True,3.7832887172698975,0,b4_fewshot,200
+1378,yelp_masked,1,5,Rating: 5,True,3.784521579742432,0,b4_fewshot,200
+1379,yelp_masked,5,3,Rating: 3,True,3.7794039249420166,0,b4_fewshot,200
+1380,yelp_masked,5,4,Rating: 4,True,3.779011011123657,0,b4_fewshot,200
+1381,yelp_masked,2,3,Rating: 3,True,3.785149097442627,0,b4_fewshot,200
+1382,yelp_masked,5,3,Rating: 3,True,3.783481597900391,0,b4_fewshot,200
+1383,yelp_masked,4,4,Rating: 4,True,3.779377698898315,0,b4_fewshot,200
+1384,yelp_masked,2,3,Rating: 3,True,3.792438745498657,0,b4_fewshot,200
+1385,yelp_masked,5,4,Rating: 4,True,3.783354997634888,0,b4_fewshot,200
+1386,yelp_masked,4,3,Rating: 3,True,3.791016817092896,0,b4_fewshot,200
+1387,yelp_masked,4,3,Rating: 3,True,3.786271095275879,0,b4_fewshot,200
+1388,yelp_masked,4,3,Rating: 3,True,3.790148258209229,0,b4_fewshot,200
+1389,yelp_masked,1,3,Rating: 3,True,3.795138120651245,0,b4_fewshot,200
+1390,yelp_masked,5,3,Rating: 3,True,3.793837547302246,0,b4_fewshot,200
+1391,yelp_masked,4,3,Rating: 3,True,3.790125608444214,0,b4_fewshot,200
+1392,yelp_masked,2,5,Rating: 5,True,3.794606924057007,0,b4_fewshot,200
+1393,yelp_masked,1,3,Rating: 3,True,3.794831991195679,0,b4_fewshot,200
+1394,yelp_masked,1,3,Rating: 3,True,3.79071307182312,0,b4_fewshot,200
+1395,yelp_masked,5,4,Rating: 4,True,3.801121473312378,0,b4_fewshot,200
+1396,yelp_masked,1,4,Rating: 4,True,3.806309938430786,0,b4_fewshot,200
+1397,yelp_masked,4,4,Rating: 4,True,3.7821083068847656,0,b4_fewshot,200
+1398,yelp_masked,2,3,Rating: 3,True,3.806609153747559,0,b4_fewshot,200
+1399,yelp_masked,4,3,Rating: 3,True,3.804123640060425,0,b4_fewshot,200
+1400,yelp_masked,5,5,Rating: 5,True,3.799100399017334,0,b4_fewshot,200
+1401,yelp_masked,5,5,Rating: 5,True,3.800665616989136,0,b4_fewshot,200
+1402,yelp_masked,5,3,Rating: 3,True,3.805973768234253,0,b4_fewshot,200
+1403,yelp_masked,4,3,Rating: 3,True,3.796412706375122,0,b4_fewshot,200
+1404,yelp_masked,2,3,Rating: 3,True,3.790693521499634,0,b4_fewshot,200
+1405,yelp_masked,1,3,Rating: 3,True,3.7738170623779297,0,b4_fewshot,200
+1406,yelp_masked,2,3,Rating: 3,True,3.792069673538208,0,b4_fewshot,200
+1407,yelp_masked,5,4,Rating: 4,True,3.781508207321167,0,b4_fewshot,200
+1408,yelp_masked,5,5,Rating: 5,True,3.7876088619232178,0,b4_fewshot,200
+1409,yelp_masked,5,3,Rating: 3,True,3.785430431365967,0,b4_fewshot,200
+1410,yelp_masked,1,3,Rating: 3,True,3.7951929569244394,0,b4_fewshot,200
+1411,yelp_masked,1,3,Rating: 3,True,3.7826783657073975,0,b4_fewshot,200
+1412,yelp_masked,5,4,Rating: 4,True,3.791332721710205,0,b4_fewshot,200
+1413,yelp_masked,1,5,Rating: 5,True,3.80088472366333,0,b4_fewshot,200
+1414,yelp_masked,5,4,Rating: 4,True,3.7812652587890634,0,b4_fewshot,200
+1415,yelp_masked,2,3,Rating: 3,True,3.779842138290405,0,b4_fewshot,200
+1416,yelp_masked,5,4,Rating: 4,True,3.779979467391968,0,b4_fewshot,200
+1417,yelp_masked,4,4,Rating: 4,True,3.780291795730591,0,b4_fewshot,200
+1418,yelp_masked,2,3,Rating: 3,True,3.7837302684783936,0,b4_fewshot,200
+1419,yelp_masked,5,3,Rating: 3,True,3.7752163410186768,0,b4_fewshot,200
+1420,yelp_masked,4,3,Rating: 3,True,3.784666776657105,0,b4_fewshot,200
+1421,yelp_masked,5,3,Rating: 3,True,3.78230881690979,0,b4_fewshot,200
+1422,yelp_masked,5,3,Rating: 3,True,3.766830921173096,0,b4_fewshot,200
+1423,yelp_masked,5,3,Rating: 3,True,3.774503946304321,0,b4_fewshot,200
+1424,yelp_masked,1,3,Rating: 3,True,3.780475854873657,0,b4_fewshot,200
+1425,yelp_masked,5,5,Rating: 5,True,3.774580001831055,0,b4_fewshot,200
+1426,yelp_masked,5,4,Rating: 4,True,3.773726463317871,0,b4_fewshot,200
+1427,yelp_masked,1,4,Rating: 4,True,3.782550096511841,0,b4_fewshot,200
+1428,yelp_masked,5,4,Rating: 4,True,3.784298658370972,0,b4_fewshot,200
+1429,yelp_masked,2,5,Rating: 5,True,3.7872543334960938,0,b4_fewshot,200
+1430,yelp_masked,5,4,Rating: 4,True,3.7803688049316406,0,b4_fewshot,200
+1431,yelp_masked,2,4,Rating: 4,True,3.790699243545532,0,b4_fewshot,200
+1432,yelp_masked,3,3,Rating: 3,True,3.790621042251587,0,b4_fewshot,200
+1433,yelp_masked,5,3,Rating: 3,True,3.784281015396118,0,b4_fewshot,200
+1434,yelp_masked,5,3,Rating: 3,True,3.7916159629821777,0,b4_fewshot,200
+1435,yelp_masked,3,4,Rating: 4,True,3.785734653472901,0,b4_fewshot,200
+1436,yelp_masked,5,5,Rating: 5,True,3.79354190826416,0,b4_fewshot,200
+1437,yelp_masked,5,5,Rating: 5,True,3.78237533569336,0,b4_fewshot,200
+1438,yelp_masked,5,3,Rating: 3,True,3.7890913486480713,0,b4_fewshot,200
+1439,yelp_masked,1,5,Rating: 5,True,3.80167555809021,0,b4_fewshot,200
+1440,yelp_masked,1,4,Rating: 4,True,3.796816349029541,0,b4_fewshot,200
+1441,yelp_masked,5,3,Rating: 3,True,3.7922754287719727,0,b4_fewshot,200
+1442,yelp_masked,1,3,Rating: 3,True,3.796140670776367,0,b4_fewshot,200
+1443,yelp_masked,5,3,Rating: 3,True,3.790750503540039,0,b4_fewshot,200
+1444,yelp_masked,4,3,Rating: 3,True,3.800570487976074,0,b4_fewshot,200
+1445,yelp_masked,5,3,Rating: 3,True,3.792230129241944,0,b4_fewshot,200
+1446,yelp_masked,5,3,Rating: 3,True,3.7944743633270255,0,b4_fewshot,200
+1447,yelp_masked,1,3,Rating: 3,True,3.797994136810303,0,b4_fewshot,200
+1448,yelp_masked,4,3,Rating: 3,True,3.796203374862671,0,b4_fewshot,200
+1449,yelp_masked,1,4,Rating: 4,True,3.791746616363525,0,b4_fewshot,200
+1450,yelp_masked,5,3,Rating: 3,True,3.802124500274658,0,b4_fewshot,200
+1451,yelp_masked,4,3,Rating: 3,True,3.8029799461364746,0,b4_fewshot,200
+1452,yelp_masked,5,3,Rating: 3,True,3.8004190921783447,0,b4_fewshot,200
+1453,yelp_masked,4,3,Rating: 3,True,3.793992519378662,0,b4_fewshot,200
+1454,yelp_masked,1,3,Rating: 3,True,3.790738105773926,0,b4_fewshot,200
+1455,yelp_masked,1,3,Rating: 3,True,3.788743257522583,0,b4_fewshot,200
+1456,yelp_masked,4,4,Rating: 4,True,3.800588607788086,0,b4_fewshot,200
+1457,yelp_masked,1,3,Rating: 3,True,3.786846160888672,0,b4_fewshot,200
+1458,yelp_masked,5,4,Rating: 4,True,3.7985122203826895,0,b4_fewshot,200
+1459,yelp_masked,5,3,Rating: 3,True,3.795020341873169,0,b4_fewshot,200
+1460,yelp_masked,4,3,Rating: 3,True,3.7872238159179688,0,b4_fewshot,200
+1461,yelp_masked,5,3,Rating: 3,True,3.7876169681549072,0,b4_fewshot,200
+1462,yelp_masked,5,3,Rating: 3,True,3.779371500015259,0,b4_fewshot,200
+1463,yelp_masked,5,4,Rating: 4,True,3.774845600128174,0,b4_fewshot,200
+1464,yelp_masked,4,3,Rating: 3,True,3.769960641860962,0,b4_fewshot,200
+1465,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on the limited examples provided and assumes that businesses under the category of Home Services tend to receive higher ratings as seen in the example wit",True,13.877700567245483,0,b4_fewshot,200
+1466,yelp_masked,1,3,Rating: 3,True,3.784857273101807,0,b4_fewshot,200
+1467,yelp_masked,4,3,Rating: 3,True,3.782768726348877,0,b4_fewshot,200
+1468,yelp_masked,1,3,Rating: 3,True,3.770232677459717,0,b4_fewshot,200
+1469,yelp_masked,5,3,Rating: 3,True,3.775240898132324,0,b4_fewshot,200
+1470,yelp_masked,5,3,Rating: 3,True,3.7779524326324463,0,b4_fewshot,200
+1471,yelp_masked,5,5,Rating: 5,True,3.784178495407105,0,b4_fewshot,200
+1472,yelp_masked,2,3,Rating: 3,True,3.774195671081543,0,b4_fewshot,200
+1473,yelp_masked,3,5,Rating: 5,True,3.782533884048462,0,b4_fewshot,200
+1474,yelp_masked,5,3,Rating: 3,True,3.772162437438965,0,b4_fewshot,200
+1475,yelp_masked,5,4,"Rating: 4
+
+Explanation: The category ""Shopping"" listed for the Santa Barbara Botanic Garden seems somewhat unusual as botanic gardens are typically not categorized under shopping but rather as parks o",True,25.331461906433105,0,b4_fewshot,200
+1476,yelp_masked,1,3,Rating: 3,True,3.7728288173675537,0,b4_fewshot,200
+1477,yelp_masked,5,3,Rating: 3,True,3.7620561122894287,0,b4_fewshot,200
+1478,yelp_masked,5,3,Rating: 3,True,3.759033679962158,0,b4_fewshot,200
+1479,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is made based on limited examples provided and assumes that businesses categorized under 'Home Services' might receive higher ratings if they are specialized or unique ",True,14.163653135299684,0,b4_fewshot,200
+1480,yelp_masked,5,3,Rating: 3,True,3.7438771724700928,0,b4_fewshot,200
+1481,yelp_masked,2,3,Rating: 3,True,3.733451843261719,0,b4_fewshot,200
+1482,yelp_masked,5,5,Rating: 5,True,3.741272211074829,0,b4_fewshot,200
+1483,yelp_masked,5,3,Rating: 3,True,3.7472639083862314,0,b4_fewshot,200
+1484,yelp_masked,1,3,Rating: 3,True,3.7525904178619385,0,b4_fewshot,200
+1485,yelp_masked,5,5,"Rating: 5
+
+Note: The prediction is speculative given the limited context and examples provided. The previous businesses had a variety of ratings, and without specific indicators or patterns from the e",True,15.637967348098757,0,b4_fewshot,200
+1486,yelp_masked,5,5,Rating: 5,True,3.79604697227478,0,b4_fewshot,200
+1487,yelp_masked,4,3,Rating: 3,True,3.785487174987793,0,b4_fewshot,200
+1488,yelp_masked,2,5,"Rating: 5
+
+(Note: The prediction is made based on limited examples provided and assumes that businesses under the category 'Home Services' in the city of Franklin might receive a high rating similar t",True,14.06201195716858,0,b4_fewshot,200
+1489,yelp_masked,1,3,Rating: 3,True,3.780379056930542,0,b4_fewshot,200
+1490,yelp_masked,5,5,Rating: 5,True,3.7726149559021,0,b4_fewshot,200
+1491,yelp_masked,5,3,Rating: 3,True,3.766414165496826,0,b4_fewshot,200
+1492,yelp_masked,4,3,Rating: 3,True,3.750102996826172,0,b4_fewshot,200
+1493,yelp_masked,1,3,Rating: 3,True,3.754805088043213,0,b4_fewshot,200
+1494,yelp_masked,5,4,Rating: 4,True,3.740752458572388,0,b4_fewshot,200
+1495,yelp_masked,5,5,Rating: 5,True,3.746713399887085,0,b4_fewshot,200
+1496,yelp_masked,1,3,Rating: 3,True,3.756047487258911,0,b4_fewshot,200
+1497,yelp_masked,1,4,Rating: 4,True,3.756732702255249,0,b4_fewshot,200
+1498,yelp_masked,2,5,Rating: 5,True,3.7592787742614746,0,b4_fewshot,200
+1499,yelp_masked,5,5,Rating: 5,True,3.77056336402893,0,b4_fewshot,200

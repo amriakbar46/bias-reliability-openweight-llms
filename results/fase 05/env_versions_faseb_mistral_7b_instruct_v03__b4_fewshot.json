@@ -1,0 +1,11 @@
+{
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "variant": "b4_fewshot",
+  "max_new_tokens": 200,
+  "variant_sha256_files": "fc2e65508f42017a",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4",
+  "transformers": "5.22.1",
+  "accelerate": "1.15.0",
+  "bitsandbytes": "0.50.2"
+}
