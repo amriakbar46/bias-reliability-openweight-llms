@@ -1,50 +1,81 @@
-# analysis/ — skrip reproduksi angka naskah
+# analysis/ — script → output → paper-table map
 
-Semua angka di `paper-progress/progress6/main.tex` yang bukan hasil inferensi LLM
-dihitung ulang di sini. Jalankan dari mana saja (path dihitung dari `__file__`).
+Every number in the final PDF that is not produced by LLM inference is regenerated here.
+Run from any directory; paths are resolved from `__file__`.
 
 ```bash
 python3 analysis/01_parser_sensitivity.py     # ~4 s
 python3 analysis/02_paired_tests.py           # ~11 s
 python3 analysis/03_baserate.py               # ~4 s
-python3 analysis/04_baselines.py              # ~90 s (SVD MovieLens)
+python3 analysis/04_baselines.py              # ~90 s (SVD MovieLens; needs raw ratings)
 python3 analysis/05_skill_score.py            # ~10 s
-python3 analysis/06_svd_yelp.py               # ~255 s (streaming 4,3 GB)
-python3 analysis/audit_numbers.py             # ~0,4 s (cek naskah vs CSV)
+python3 analysis/06_svd_yelp.py               # ~255 s (streaming ~4.3 GB Yelp; needs raw Yelp)
+python3 analysis/07_mcnemar.py                # exact McNemar on the paired {3,4} indicators
+python3 analysis/08_holm_sensitivity.py       # Holm/BH across the four test families
+python3 analysis/09_cluster_bootstrap.py      # user/item cluster bootstrap CIs
+python3 analysis/10_rho_ci.py                 # bootstrap CIs for every reported rho
+python3 analysis/11_faseb_metrics.py          # Fase B: 4 variants × 5 models × 2 domains
+python3 analysis/12_faseb_mcnemar.py          # Fase B: McNemar vs b1_budget200
+python3 analysis/13_bias_rebuild.py           # bias vs constant/median + E[y|yhat]
+python3 analysis/14_bias_ci.py                # bootstrap 95% CIs for mean bias (Tables 6 & 9)
+python3 analysis/audit_numbers.py             # checks manuscript numbers against released CSVs
 ```
 
-Dependensi: `numpy`, `pandas`, `scipy`, `scikit-learn` (tanpa GPU).
-Data masukan: `results/predictions_*.csv`, `preprocessed/*_1500.csv`,
-`dataset raw/movielens/ml-1m/ratings.dat`, `dataset raw/yelp/Yelp-JSON.zip`.
+Dependencies: `numpy`, `pandas`, `scipy`, `scikit-learn` (no GPU).
+Inputs: `results/predictions_*.csv`, `preprocessed/*_1500.csv`; `04_baselines.py` also needs
+`dataset raw/movielens/ml-1m/ratings.dat`, and `06_svd_yelp.py` needs the raw Yelp JSON files.
+The raw datasets are **not** redistributed in this repository.
 
-## Peta skrip → keluaran → tabel naskah
+## Parser modes
 
-| Skrip | Keluaran | Dipakai di |
+`parsers.py` implements five modes. The final paper uses the first three:
+
+| Mode | Rule | Used for |
 |---|---|---|
-| `parsers.py` | modul parse P1/P2/bracket/conservative + `metrics()` | semua skrip lain |
-| `01_parser_sensitivity.py` | `parser_sensitivity.csv`, `parser_recovered.csv`, `parser_failure_reasons.csv`, `parser_validation_main.csv` | Tabel 9, §III parser |
-| `02_paired_tests.py` | `paired_within.csv`, `paired_between_model.csv`, `cross_domain.csv` | Tabel 10, Tabel 12 |
-| `03_baserate.py` | `baserate_baselines.csv`, `calibration.csv`, `confusion_long.csv` | Tabel 5 (Const/Median), Gambar kalibrasi |
-| `04_baselines.py` | `supervised_baselines.csv` (TF-IDF, metadata ridge, SVD MovieLens, **random_uniform_expected**) | Tabel 5 |
-| `05_skill_score.py` | `skill_scores.csv` | Tabel 13 |
-| `06_svd_yelp.py` | `svd_yelp.csv` | Tabel 5 (kolom SVD Yelp) |
-| `07_mcnemar.py` | `mcnemar_share34.csv` | (Fase A) McNemar eksak share 3--4 — kalimat §Parser Sensitivity |
-| `08_holm_sensitivity.py` | `holm_sensitivity.csv` | (Fase A) Holm/BH 4 keluarga — kalimat §IV-G + RQ3(a) |
-| `09_cluster_bootstrap.py` | `cluster_bootstrap.csv` | (Fase A) CI klaster user/item — Limitasi (11) |
-| `10_rho_ci.py` | `rho_ci.csv` | (Fase A) CI bootstrap ρ 15 sel — kalimat §Parser Sensitivity |
-| `11_faseb_metrics.py` | `faseb_metrics.csv`, `faseb_failure_reasons.csv` | (Fase B) metrik resmi 4 varian prompt × 5 model × 2 dataset |
-| `12_faseb_mcnemar.py` | `faseb_mcnemar.csv` | (Fase B) McNemar eksak share {3,4}: b2/b3/b4 vs b1_budget200 |
-| `audit_numbers.py` | stdout: token angka di `main.tex` yang tidak bisa dijelaskan CSV | QA |
+| `strict_p1` | `Rating: N` only | sensitivity / legacy masked |
+| `p1_then_p2` | P1, else first standalone 1–5 | main text-rich experiment |
+| `bracket_then_p1` | `Rating: [N]`, else P1; **no P2** | final masked experiment |
+| `bracket` | bracket, then P1, then P2 | legacy lenient sensitivity only |
+| `conservative` | bracket, then P1, then P2 if exactly one distinct 1–5 | conservative sensitivity |
 
-## Catatan metodologis
+The final masked rule deliberately drops the P2 fallback: verbose Mistral-7B disclaimers
+enumerate considerations as numbered lists, and P2 would read a list number as a rating.
+The main text-rich experiment keeps P1→P2 because its answers are brief and numeric.
 
-- **`random_uniform_expected`**: prediktor uniform `{1..5}` dilaporkan sebagai
-  **ekspektasi eksak** atas baris evaluasi, bukan satu undian — bebas seed dan bebas
-  noise sampling. Konsekuensinya `exact = 1/5` dan `share34 = 2/5` **by construction**,
-  sedangkan MAE/RMSE bergantung distribusi rating.
-- **SVD**: `k=32`, dilatih pada matriks **tanpa** 1.500 pasangan evaluasi (MovieLens)
-  atau 1.618 baris (Yelp, termasuk duplikat). `svds` memakai start vektor acak
-  internal → digit terakhir bisa berbeda antar-run (≤1e-15).
-- **`audit_numbers.py`** sengaja konservatif: ia menandai token yang tidak cocok
-  persis, jadi CI bound, notasi ilmiah, dan rasio turunan ikut muncul di residu.
-  Residu ±120 token sudah diklasifikasi manual (lihat `revision_log.md`).
+## Script → output → paper table
+
+| Script | Output | Used in |
+|---|---|---|
+| `parsers.py` | parser modes + `metrics()`, `boot_ci()`, `paired_rank_biserial()` | all scripts |
+| `01_parser_sensitivity.py` | `parser_sensitivity.csv`, `parser_failure_reasons.csv`, `parser_recovered.csv`, `parser_validation_main.csv` | Table 5, Section IV-D |
+| `02_paired_tests.py` | `paired_within.csv`, `paired_between_model.csv`, `cross_domain.csv` | Tables 8 and 10 |
+| `03_baserate.py` | `baserate_baselines.csv`, `calibration.csv`, `confusion_long.csv` | Table 6, calibration figures |
+| `14_bias_ci.py` | `bias_ci.csv` | Tables 6 and 9 (95% bias CIs) |
+| `04_baselines.py` | `supervised_baselines.csv` (TF-IDF, metadata ridge, SVD MovieLens, random expectation) | Table 7 |
+| `05_skill_score.py` | `skill_scores.csv` | skill-score discussion |
+| `06_svd_yelp.py` | `svd_yelp.csv` | Table 7 (SVD Yelp column) |
+| `07_mcnemar.py` | `mcnemar_share34.csv` | Section IV-D / parser discussion |
+| `08_holm_sensitivity.py` | `holm_sensitivity.csv` | Section V-C (Holm/BH) |
+| `09_cluster_bootstrap.py` | `cluster_bootstrap.csv` | cluster-bootstrap limitation |
+| `10_rho_ci.py` | `rho_ci.csv` | rho confidence intervals |
+| `11_faseb_metrics.py` | `faseb_metrics.csv`, `faseb_failure_reasons.csv` | Table 11 |
+| `12_faseb_mcnemar.py` | `faseb_mcnemar.csv` | Table 11 / Section V-C |
+| `13_bias_rebuild.py` | `bias_rebuild.csv`, `calibration_y_given_yhat.csv`, `bias_percategory.csv` | Section V-B / bias discussion |
+| `inventory.csv` | 25 main/masked prediction files: n, index range, parse count | QA |
+| `audit_numbers.py` | stdout: manuscript tokens that do not match a released CSV | QA |
+
+## Methodological notes
+
+- **`random_uniform_expected`**: the uniform `{1..5}` predictor is reported as its exact
+  expectation over the evaluation rows, not as one draw — free of seed and sampling noise.
+  Consequently `exact = 1/5` and `share34 = 2/5` by construction, while MAE/RMSE depend on
+  the rating distribution.
+- **SVD**: `k=32`, trained on the rating matrix **without** the 1,500 evaluation pairs
+  (MovieLens) or 1,618 rows (Yelp, including duplicates). `svds` uses an internal random
+  start vector, so the last digit can differ between runs (≤1e-15).
+- **`paired_within.csv`** contains three parser rows per model×domain:
+  `bracket_then_p1` (final paper), `strict_p1` (legacy sensitivity), and
+  `p1_then_p2_legacy`. Table 10 uses `bracket_then_p1`.
+- **`audit_numbers.py`** is deliberately conservative: it flags tokens that do not match
+  exactly, so CI bounds, scientific notation, and derived ratios also appear in the residual.
+  Residuals are classified manually in `revision_log.md` (not included here).
