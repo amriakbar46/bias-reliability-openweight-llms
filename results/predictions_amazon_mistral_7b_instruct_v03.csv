@@ -1,0 +1,1501 @@
+index,dataset,true_rating,pred_rating,raw,parse_ok,seconds
+0,amazon,1,1.0,Rating: 1,True,1.2101054191589355
+1,amazon,5,4.0,Rating: 4,True,2.0127999782562256
+2,amazon,5,4.0,Rating: 4,True,1.6392192840576172
+3,amazon,2,3.0,Rating: 3,True,2.0471551418304443
+4,amazon,5,5.0,Rating: 5,True,1.5823404788970947
+5,amazon,2,5.0,Rating: 5,True,7.208374500274658
+6,amazon,4,2.0,Rating: 2,True,1.6533310413360596
+7,amazon,5,5.0,Rating: 5,True,2.8961775302886963
+8,amazon,5,5.0,Rating: 5,True,1.2378497123718262
+9,amazon,5,5.0,Rating: 5,True,1.2394051551818848
+10,amazon,5,5.0,Rating: 5,True,1.2376234531402588
+11,amazon,5,4.0,Rating: 4,True,1.2357475757598877
+12,amazon,5,5.0,Rating: 5,True,1.6863954067230225
+13,amazon,3,2.0,Rating: 2 or 3 (indicating a somewhat negative experience),True,2.180172681808472
+14,amazon,4,2.0,Rating: 2.5,True,3.049783706665039
+15,amazon,5,5.0,Rating: 5,True,1.2628588676452637
+16,amazon,4,3.0,Rating: 3,True,1.29095196723938
+17,amazon,4,4.0,"Rating: 4.5 (The user explicitly states they gave it 4 stars, but also mentions they would have liked a poster, which suggests a slight disappointment that might lower the rating slightly, but not eno",True,5.286788940429688
+18,amazon,5,5.0,Rating: 5,True,1.2216167449951172
+19,amazon,5,5.0,Rating: 5,True,1.277127981185913
+20,amazon,5,4.0,Rating: 4,True,1.232574701309204
+21,amazon,5,4.0,Rating: 4,True,1.6432359218597412
+22,amazon,1,2.0,Rating: 2,True,1.6309216022491455
+23,amazon,4,4.0,Rating: 4.5,True,1.8221440315246584
+24,amazon,5,4.0,Rating: 4,True,1.2417349815368652
+25,amazon,2,2.0,"Rating: 2 or 3 (The user seems to have found the product uncomfortable and not suitable for their needs, indicating a lower rating.)",True,3.4654061794281006
+26,amazon,1,1.0,Rating: 1,True,1.2342371940612793
+27,amazon,5,4.0,Rating: 4.5,True,1.4444267749786377
+28,amazon,5,4.0,Rating: 4,True,1.242891550064087
+29,amazon,4,4.0,Rating: 4,True,1.2741353511810305
+30,amazon,5,4.0,Rating: 4,True,1.635655641555786
+31,amazon,5,4.0,Rating: 4.5,True,1.4034152030944824
+32,amazon,5,4.0,"Rating: 4 or 5 (The review suggests a positive sentiment, but a specific number wasn't mentioned, so I'm providing a range based on the positive language used.)",True,4.240155935287476
+33,amazon,5,4.0,Rating: 4.5,True,2.274536371231079
+34,amazon,1,1.0,Rating: 1 or 2,True,1.5403242111206057
+35,amazon,5,4.0,Rating: 4.5,True,1.3946964740753174
+36,amazon,1,5.0,Rating: 5,True,1.244068622589111
+37,amazon,2,1.0,Rating: 1 or 2,True,1.4974164962768557
+38,amazon,5,4.0,Rating: 4.5,True,2.595493793487549
+39,amazon,5,5.0,Rating: 5,True,1.2197537422180176
+40,amazon,5,4.0,Rating: 4,True,1.2466249465942385
+41,amazon,1,1.0,Rating: 1 or 2,True,2.292461395263672
+42,amazon,5,5.0,Rating: 5,True,1.2705638408660889
+43,amazon,1,2.0,Rating: 2,True,1.6178500652313232
+44,amazon,4,4.0,Rating: 4,True,1.243519306182861
+45,amazon,5,3.0,Rating: 3.5,True,1.394329071044922
+46,amazon,5,4.0,Rating: 4,True,1.2359485626220703
+47,amazon,5,5.0,Rating: 5,True,1.2366790771484375
+48,amazon,5,4.0,Rating: 4,True,1.2390687465667725
+49,amazon,4,3.0,Rating: 3,True,1.2224714756011963
+50,amazon,5,5.0,Rating: 5,True,1.221925973892212
+51,amazon,5,4.0,Rating: 4.5,True,4.324613809585571
+52,amazon,1,1.0,Rating: 1,True,1.2193372249603271
+53,amazon,5,4.0,Rating: 4.5,True,2.272242546081543
+54,amazon,5,5.0,Rating: 5,True,1.228356122970581
+55,amazon,5,4.0,Rating: 4.5,True,1.434311866760254
+56,amazon,4,4.0,Rating: 4,True,1.22595477104187
+57,amazon,5,4.0,Rating: 4.5,True,1.4392616748809814
+58,amazon,5,4.0,Rating: 4,True,1.2143006324768066
+59,amazon,5,5.0,Rating: 5,True,1.231872797012329
+60,amazon,5,5.0,Rating: 5,True,1.281378984451294
+61,amazon,5,4.0,Rating: 4,True,1.282522201538086
+62,amazon,5,4.0,Rating: 4.5,True,1.8025367259979248
+63,amazon,5,4.0,Rating: 4.5,True,2.2654452323913574
+64,amazon,1,1.0,Rating: 1,True,1.227370262145996
+65,amazon,4,4.0,Rating: 4,True,1.219395399093628
+66,amazon,5,4.0,Rating: 4.5,True,2.231111526489258
+67,amazon,5,4.0,Rating: 4,True,1.2407159805297852
+68,amazon,5,5.0,Rating: 5,True,1.6424801349639893
+69,amazon,5,5.0,Rating: 5,True,1.2642292976379397
+70,amazon,4,4.0,Rating: 4,True,1.2318942546844482
+71,amazon,4,4.0,Rating: 4.5,True,1.799837350845337
+72,amazon,5,5.0,Rating: 5,True,1.217743158340454
+73,amazon,5,5.0,Rating: 5,True,1.257183074951172
+74,amazon,5,5.0,Rating: 5,True,1.2362940311431885
+75,amazon,5,4.0,Rating: 4.5,True,1.414787530899048
+76,amazon,5,5.0,Rating: 5,True,2.013136148452759
+77,amazon,5,4.0,Rating: 4,True,1.2420010566711426
+78,amazon,5,5.0,Rating: 5,True,1.2225205898284912
+79,amazon,5,5.0,Rating: 5,True,2.512486696243286
+80,amazon,5,4.0,Rating: 4,True,1.237614393234253
+81,amazon,3,2.0,Rating: 2,True,1.6199955940246582
+82,amazon,4,4.0,Rating: 4,True,1.2327501773834229
+83,amazon,5,5.0,Rating: 5,True,1.225637912750244
+84,amazon,5,5.0,Rating: 5,True,1.663637638092041
+85,amazon,5,5.0,Rating: 5,True,1.682628154754639
+86,amazon,5,5.0,Rating: 5,True,1.6805236339569092
+87,amazon,3,2.0,Rating: 2,True,1.273932695388794
+88,amazon,5,4.0,Rating: 4.5,True,1.4263677597045898
+89,amazon,4,4.0,Rating: 4,True,1.2634644508361816
+90,amazon,1,1.0,Rating: 1,True,1.67671537399292
+91,amazon,3,3.0,Rating: 3,True,1.268418312072754
+92,amazon,3,2.0,Rating: 2.5,True,1.7695097923278809
+93,amazon,4,4.0,Rating: 4,True,1.2452161312103271
+94,amazon,1,1.0,Rating: 1,True,2.0968823432922363
+95,amazon,1,1.0,Rating: 1,True,1.2889454364776611
+96,amazon,5,5.0,Rating: 5,True,1.2271714210510254
+97,amazon,3,1.0,"Rating: 1 or 2 (very poor experience, product not suitable for intended use)",True,2.562080383300781
+98,amazon,5,5.0,Rating: 5,True,1.2236299514770508
+99,amazon,5,5.0,Rating: 5,True,1.2710182666778564
+100,amazon,2,1.0,Rating: 1,True,3.780038833618164
+101,amazon,5,4.0,Rating: 4.5,True,1.4398868083953855
+102,amazon,5,4.0,Rating: 4,True,1.24493145942688
+103,amazon,5,5.0,Rating: 5,True,2.9633677005767822
+104,amazon,5,5.0,Rating: 5,True,1.226360559463501
+105,amazon,5,4.0,Rating: 4,True,1.239480972290039
+106,amazon,5,5.0,Rating: 5,True,1.218950271606445
+107,amazon,3,3.0,Rating: 3,True,1.2373268604278564
+108,amazon,1,1.0,Rating: 1 or 2 (indicating extreme dissatisfaction),True,2.21089243888855
+109,amazon,5,4.0,Rating: 4.5,True,2.6416640281677246
+110,amazon,1,1.0,Rating: 1 or 2,True,2.359320878982544
+111,amazon,2,2.0,Rating: 2,True,1.2383418083190918
+112,amazon,5,5.0,Rating: 5,True,1.6484315395355225
+113,amazon,5,3.0,Rating: 3.5,True,1.8053019046783447
+114,amazon,4,3.0,Rating: 3,True,1.262909173965454
+115,amazon,5,5.0,Rating: 5,True,1.2402122020721436
+116,amazon,4,5.0,Rating: 5,True,1.2958042621612549
+117,amazon,4,5.0,Rating: 5,True,1.2408874034881592
+118,amazon,5,4.0,Rating: 4,True,1.2352294921875
+119,amazon,5,4.0,Rating: 4,True,1.2388603687286377
+120,amazon,5,5.0,Rating: 5,True,1.2216119766235352
+121,amazon,5,4.0,"Rating: 4 or 5 (since the user finds the game great and hilarious, suggesting a positive experience)",True,3.013747453689575
+122,amazon,5,4.0,Rating: 4.5,True,1.438725233078003
+123,amazon,5,4.0,Rating: 4.5,True,1.3994486331939695
+124,amazon,1,1.0,Rating: 1,True,1.262237310409546
+125,amazon,3,3.0,Rating: 3,True,1.6293234825134275
+126,amazon,5,3.0,Rating: 3.5,True,1.3961808681488037
+127,amazon,5,4.0,Rating: 4,True,1.642397165298462
+128,amazon,5,4.0,Rating: 4.5,True,1.463709592819214
+129,amazon,5,5.0,Rating: 5,True,1.2337417602539062
+130,amazon,5,4.0,Rating: 4,True,1.2443270683288574
+131,amazon,5,4.0,Rating: 4,True,2.033069372177124
+132,amazon,1,2.0,Rating: 2,True,1.2703557014465332
+133,amazon,5,4.0,Rating: 4.5,True,1.3962628841400146
+134,amazon,5,5.0,Rating: 5,True,1.2622716426849363
+135,amazon,4,4.0,Rating: 4,True,1.610629320144653
+136,amazon,5,5.0,Rating: 5,True,1.2310919761657717
+137,amazon,5,5.0,Rating: 5,True,1.2244398593902588
+138,amazon,5,5.0,Rating: 5,True,1.238297700881958
+139,amazon,5,3.0,Rating: 3,True,1.2411274909973145
+140,amazon,1,2.0,Rating: 2,True,1.2362205982208252
+141,amazon,1,2.0,"Rating: 2 or 3 (The user seems dissatisfied with the product due to it causing an itch, and the refund amount being less than half of the original purchase price, which suggests a lower rating.)",True,5.278105020523071
+142,amazon,2,3.0,Rating: 3,True,1.2646865844726562
+143,amazon,5,4.0,Rating: 4.5,True,2.27817964553833
+144,amazon,5,5.0,Rating: 5,True,2.0919735431671143
+145,amazon,4,4.0,"Rating: 4 (Assuming the user is expressing enjoyment and intrigue, but also indicating they haven't yet figured out the plot, which could suggest they are still engaged and interested in the story)",True,4.790923833847046
+146,amazon,5,5.0,Rating: 5,True,2.089717149734497
+147,amazon,3,2.0,Rating: 2 or 3,True,1.5150043964385986
+148,amazon,5,,"I'm unable to predict the rating with certainty as the review does not provide specific details about the product or the user's experience with it. However, the use of the phrase ""hope my brother like",False,5.238392353057861
+149,amazon,5,5.0,Rating: 5,True,1.250601053237915
+150,amazon,4,4.0,Rating: 4,True,1.2155988216400146
+151,amazon,5,4.0,Rating: 4.5,True,1.4165444374084473
+152,amazon,5,4.0,"Rating: 4 (Assuming the user is a fan and is recommending the collection, indicating a positive sentiment)",True,2.987468004226685
+153,amazon,5,4.0,Rating: 4.5,True,1.4021968841552734
+154,amazon,4,4.0,"Rating: 4.5 (Assuming the user appreciates jazz music, enjoys the mentioned artists, and finds the variety of sessions appealing)",True,3.928896427154541
+155,amazon,5,5.0,Rating: 5,True,1.2483289241790771
+156,amazon,4,4.0,Rating: 4.5,True,3.929606914520264
+157,amazon,5,5.0,Rating: 5,True,1.2799384593963623
+158,amazon,1,1.0,Rating: 1,True,1.2213354110717771
+159,amazon,5,4.0,Rating: 4,True,1.222445726394653
+160,amazon,5,4.0,Rating: 4.5,True,1.4095149040222168
+161,amazon,5,4.0,Rating: 4,True,1.2410786151885986
+162,amazon,5,4.0,Rating: 4,True,1.218919038772583
+163,amazon,1,2.0,Rating: 2,True,1.5894567966461182
+164,amazon,5,4.0,Rating: 4,True,1.6054563522338867
+165,amazon,5,3.0,"Rating: 3 or 4 (The review is brief and neutral, suggesting a positive but not overly enthusiastic sentiment. A rating of 3 or 4 seems most likely.)",True,4.216246128082275
+166,amazon,5,4.0,Rating: 4,True,1.2205066680908203
+167,amazon,4,4.0,Rating: 4,True,1.2433407306671145
+168,amazon,5,5.0,Rating: 5,True,1.285968780517578
+169,amazon,5,4.0,Rating: 4.5,True,1.3963382244110107
+170,amazon,4,5.0,Rating: 5,True,1.2433114051818848
+171,amazon,5,4.0,Rating: 4.5,True,1.4158241748809814
+172,amazon,5,5.0,Rating: 5,True,1.221327304840088
+173,amazon,5,5.0,Rating: 5,True,1.2423138618469238
+174,amazon,5,4.0,"Rating: 4.5 (Assuming the review is generally positive about the product working well, but the mention of ""Chris Christensen cholesterol"" might indicate a minor issue or confusion, which slightly lowe",True,5.198981046676636
+175,amazon,1,1.0,Rating: 1 or 2 (indicating a very negative experience),True,2.1956262588500977
+176,amazon,4,4.0,Rating: 4.5,True,1.4121131896972656
+177,amazon,5,5.0,Rating: 5,True,5.495427370071411
+178,amazon,5,4.0,Rating: 4.5,True,1.3944213390350342
+179,amazon,4,4.0,Rating: 4,True,1.2330052852630615
+180,amazon,1,1.0,Rating: 1,True,1.262613296508789
+181,amazon,5,5.0,Rating: 5,True,1.2269508838653564
+182,amazon,5,4.0,Rating: 4.5,True,1.4075729846954346
+183,amazon,3,2.0,Rating: 2 or 3 (leaning more towards 3),True,2.581526041030884
+184,amazon,5,4.0,Rating: 4,True,1.234992742538452
+185,amazon,1,1.0,Rating: 1,True,1.223677635192871
+186,amazon,5,5.0,Rating: 5,True,2.016955137252808
+187,amazon,5,4.0,Rating: 4,True,1.6493573188781738
+188,amazon,5,4.0,Rating: 4,True,1.245344638824463
+189,amazon,1,1.0,Rating: 1,True,1.2507832050323486
+190,amazon,2,1.0,Rating: 1,True,7.230872631072998
+191,amazon,5,5.0,Rating: 5,True,1.6583068370819092
+192,amazon,5,4.0,"Rating: 4 or 5 (The phrase ""I use this app all the time it's great"" suggests a positive sentiment, but without more specific details, it's difficult to pinpoint an exact number. A 4 or",True,5.208798408508301
+193,amazon,5,5.0,Rating: 5,True,1.2427537441253662
+194,amazon,5,5.0,Rating: 5,True,1.241976976394653
+195,amazon,3,3.0,Rating: 3,True,1.2501647472381592
+196,amazon,5,4.0,Rating: 4,True,1.2274994850158691
+197,amazon,1,1.0,Rating: 1,True,1.238752365112305
+198,amazon,5,5.0,Rating: 5,True,1.2528278827667236
+199,amazon,5,4.0,Rating: 4.5,True,3.12748122215271
+200,amazon,5,4.0,Rating: 4.5,True,1.3983588218688965
+201,amazon,3,3.0,Rating: 3,True,1.274963140487671
+202,amazon,2,1.0,Rating: 1,True,1.2795121669769287
+203,amazon,1,1.0,Rating: 1,True,1.2273826599121094
+204,amazon,5,5.0,Rating: 5,True,1.293997287750244
+205,amazon,5,5.0,Rating: 5,True,1.2732713222503662
+206,amazon,5,5.0,Rating: 5,True,1.2665183544158936
+207,amazon,4,5.0,Rating: 5,True,1.2591984272003174
+208,amazon,4,4.0,Rating: 4,True,1.2230165004730225
+209,amazon,5,4.0,Rating: 4,True,1.2558753490447998
+210,amazon,5,4.0,Rating: 4,True,1.2250142097473145
+211,amazon,5,4.0,Rating: 4,True,1.2223687171936035
+212,amazon,5,5.0,Rating: 5,True,1.249814510345459
+213,amazon,5,5.0,Rating: 5,True,2.9367029666900635
+214,amazon,2,1.0,"Rating: 1 or 2 (The review mentions broken vials, usability issues with the product, and a lack of satisfaction with the product's quality and functionality. The user also mentions that they had to mi",True,5.672308444976807
+215,amazon,5,5.0,Rating: 5,True,1.6604015827178955
+216,amazon,2,2.0,"Rating: 2 or 3 (The user seems to have had an enjoyable start but was disappointed by the requirement to purchase the full version mid-game, which suggests a lower rating.)",True,4.274356365203857
+217,amazon,2,2.0,Rating: 2,True,1.2980341911315918
+218,amazon,5,5.0,Rating: 5,True,2.885232925415039
+219,amazon,2,1.0,Rating: 1,True,1.2428350448608398
+220,amazon,5,4.0,Rating: 4,True,1.2193596363067627
+221,amazon,5,5.0,Rating: 5,True,1.6628518104553225
+222,amazon,5,4.0,"Rating: 4.5 (The reviewer seems to have given several songs a perfect score of 10/10, indicating a high level of enjoyment, but also mentions that the album is ""very good if not great"",",True,7.539530992507935
+223,amazon,5,5.0,Rating: 5,True,1.2715551853179932
+224,amazon,5,5.0,Rating: 5,True,1.2160136699676514
+225,amazon,1,1.0,Rating: 1,True,2.0915780067443848
+226,amazon,5,5.0,Rating: 5,True,1.235501050949097
+227,amazon,1,1.0,Rating: 1,True,1.243302583694458
+228,amazon,5,4.0,Rating: 4,True,1.584907293319702
+229,amazon,5,4.0,Rating: 4.5,True,1.3969671726226809
+230,amazon,5,5.0,Rating: 5,True,1.2756989002227783
+231,amazon,3,3.0,Rating: 3,True,1.21221661567688
+232,amazon,1,2.0,Rating: 2,True,2.8536198139190674
+233,amazon,3,4.0,Rating: 4,True,1.2295362949371338
+234,amazon,5,5.0,Rating: 5,True,1.2337675094604492
+235,amazon,4,4.0,Rating: 4,True,1.2231850624084473
+236,amazon,5,4.0,Rating: 4,True,1.2401025295257568
+237,amazon,5,4.0,Rating: 4,True,1.222364902496338
+238,amazon,4,3.0,Rating: 3,True,2.468100070953369
+239,amazon,4,3.0,Rating: 3.5,True,1.410234451293945
+240,amazon,5,5.0,Rating: 5,True,1.6439309120178225
+241,amazon,5,5.0,Rating: 5,True,1.2642364501953125
+242,amazon,5,4.0,Rating: 4,True,1.2546684741973877
+243,amazon,4,4.0,Rating: 4,True,1.2695956230163574
+244,amazon,4,4.0,Rating: 4,True,1.2818326950073242
+245,amazon,1,1.0,Rating: 1,True,2.059222459793091
+246,amazon,5,5.0,Rating: 5,True,1.220738649368286
+247,amazon,4,4.0,Rating: 4.5,True,1.4118075370788574
+248,amazon,5,3.0,"Rating: 3 or 4 (The review suggests that the user is new to the game and enjoying it, which could indicate a positive experience, but the language used is somewhat neutral, so a rating of 3 or 4 seems",True,5.204586029052734
+249,amazon,5,5.0,Rating: 5,True,1.6887426376342771
+250,amazon,5,5.0,Rating: 5,True,1.2352724075317385
+251,amazon,5,5.0,Rating: 5,True,1.253608465194702
+252,amazon,4,5.0,Rating: 5,True,1.24025297164917
+253,amazon,4,4.0,Rating: 4.5,True,5.269937038421631
+254,amazon,4,4.0,Rating: 4,True,1.238369703292847
+255,amazon,4,4.0,Rating: 4.5,True,2.645911455154419
+256,amazon,5,4.0,Rating: 4,True,1.2431671619415283
+257,amazon,5,5.0,Rating: 5,True,2.9563539028167725
+258,amazon,5,4.0,Rating: 4,True,1.224698543548584
+259,amazon,2,3.0,Rating: 3,True,1.2586119174957275
+260,amazon,3,3.0,Rating: 3,True,1.5980331897735596
+261,amazon,4,3.0,Rating: 3.5,True,1.4691200256347656
+262,amazon,5,5.0,Rating: 5,True,1.2208492755889893
+263,amazon,5,4.0,Rating: 4,True,1.2230210304260254
+264,amazon,2,2.0,Rating: 2 or 3 (indicating dissatisfaction with the service due to its incompatibility with the user's preferred device),True,3.55036735534668
+265,amazon,4,4.0,Rating: 4,True,1.2300043106079102
+266,amazon,1,1.0,Rating: 1,True,2.507974624633789
+267,amazon,5,3.0,Rating: 3.5,True,1.3916854858398438
+268,amazon,5,4.0,Rating: 4.5,True,1.4170846939086914
+269,amazon,5,4.0,Rating: 4.5,True,1.4049668312072754
+270,amazon,1,1.0,Rating: 1 or 2,True,1.5590496063232422
+271,amazon,1,1.0,Rating: 1 or 2,True,1.534515142440796
+272,amazon,3,3.0,Rating: 3,True,1.3012614250183103
+273,amazon,4,5.0,Rating: 5,True,1.2476346492767334
+274,amazon,5,5.0,Rating: 5,True,6.43314790725708
+275,amazon,5,1.0,"Given the review, it is difficult to accurately predict the rating as the user did not provide specific feedback. However, the lack of words and the use of repetition might suggest a negative experien",True,5.211134672164917
+276,amazon,4,4.0,Rating: 4,True,1.2630677223205566
+277,amazon,5,5.0,Rating: 5,True,1.2541296482086182
+278,amazon,2,1.0,Rating: 1 or 2 (indicating a very negative experience),True,2.227936267852783
+279,amazon,5,4.0,"Rating: 4.5 (The review contains a mix of positive and somewhat negative words, but the overall sentiment seems to be positive, with words like ""fun"", ""cool"", ""awesome"", ""amazing"", and ""nice"".",True,5.241931676864624
+280,amazon,5,4.0,Rating: 4,True,1.243774175643921
+281,amazon,3,3.0,Rating: 3,True,2.0394556522369385
+282,amazon,4,3.0,"Rating: 3.5 (The user seems satisfied with the service but is experiencing a minor inconvenience with the comic titles being cut off, which may affect their overall experience and satisfaction.)",True,4.375281572341919
+283,amazon,5,5.0,Rating: 5,True,2.090703248977661
+284,amazon,4,4.0,Rating: 4.5,True,1.4051141738891602
+285,amazon,5,5.0,Rating: 5,True,1.245246410369873
+286,amazon,3,4.0,Rating: 4,True,1.6209280490875244
+287,amazon,5,4.0,Rating: 4,True,1.2360961437225342
+288,amazon,1,1.0,Rating: 1,True,1.2364318370819092
+289,amazon,4,5.0,Rating: 5,True,1.2615644931793213
+290,amazon,5,3.0,Rating: 3,True,1.220780849456787
+291,amazon,5,5.0,Rating: 5,True,1.2625670433044434
+292,amazon,3,3.0,Rating: 3,True,1.2569193840026855
+293,amazon,5,4.0,Rating: 4.5,True,1.421480655670166
+294,amazon,5,4.0,Rating: 4,True,1.2523057460784912
+295,amazon,5,5.0,Rating: 5,True,2.862268209457397
+296,amazon,2,2.0,Rating: 2,True,1.2837982177734375
+297,amazon,1,2.0,Rating: 2 or 3 (indicating a somewhat negative experience due to the graphic content not being desired for the game Solitaire),True,3.3400192260742188
+298,amazon,1,1.0,Rating: 1,True,2.031299114227295
+299,amazon,5,5.0,Rating: 5,True,1.2197847366333008
+300,amazon,5,4.0,Rating: 4,True,1.2307651042938232
+301,amazon,5,5.0,Rating: 5,True,1.2425880432128906
+302,amazon,4,4.0,Rating: 4,True,1.241163730621338
+303,amazon,5,5.0,Rating: 5,True,1.2353079319000244
+304,amazon,5,5.0,Rating: 5,True,1.6308248043060305
+305,amazon,5,5.0,Rating: 5,True,2.903406143188477
+306,amazon,4,3.0,Rating: 3,True,1.2232317924499512
+307,amazon,2,2.0,Rating: 2,True,1.2840452194213867
+308,amazon,4,4.0,Rating: 4,True,4.22449517250061
+309,amazon,2,2.0,Rating: 2 or 3 (indicating a somewhat negative experience due to the itching issue),True,2.718682050704956
+310,amazon,5,4.0,Rating: 4,True,1.2168209552764893
+311,amazon,5,4.0,Rating: 4,True,1.2167959213256836
+312,amazon,5,4.0,Rating: 4,True,1.9928765296936035
+313,amazon,5,5.0,Rating: 5,True,1.2745921611785889
+314,amazon,5,5.0,Rating: 5,True,1.2419421672821045
+315,amazon,5,5.0,Rating: 5,True,2.83979868888855
+316,amazon,5,5.0,Rating: 5,True,1.216557264328003
+317,amazon,3,3.0,Rating: 3,True,1.2184579372406006
+318,amazon,5,5.0,Rating: 5,True,1.2842295169830322
+319,amazon,4,4.0,Rating: 4,True,1.2290163040161133
+320,amazon,5,5.0,Rating: 5,True,1.26825213432312
+321,amazon,4,3.0,Rating: 3.5,True,5.661803960800171
+322,amazon,5,5.0,Rating: 5,True,1.2525169849395752
+323,amazon,5,4.0,Rating: 4.5,True,2.201875686645508
+324,amazon,5,4.0,"Rating: 4.5 (Assuming the user is expressing positive sentiment towards the band, indicating they still have their original quality despite not being active for a long time.)",True,4.049693822860718
+325,amazon,5,4.0,Rating: 4.5,True,1.4309232234954834
+326,amazon,4,4.0,Rating: 4.5,True,1.467174053192139
+327,amazon,5,4.0,Rating: 4,True,1.243333101272583
+328,amazon,2,1.0,Rating: 1 or 2 (indicating a very poor experience),True,2.2122139930725098
+329,amazon,5,5.0,Rating: 5,True,1.2643022537231443
+330,amazon,5,3.0,"Rating: 3 (The review does not provide specific details about the user's experience, but the lack of positive language and the use of the game's full name, which is often associated with negative revi",True,5.21385383605957
+331,amazon,5,5.0,Rating: 5,True,1.2279951572418213
+332,amazon,5,5.0,Rating: 5,True,1.2735657691955566
+333,amazon,5,5.0,Rating: 5,True,1.2904596328735352
+334,amazon,3,3.0,Rating: 3.5,True,8.855113506317139
+335,amazon,4,4.0,Rating: 4,True,1.2225260734558103
+336,amazon,1,3.0,Rating: 3,True,1.291179656982422
+337,amazon,5,4.0,Rating: 4.5,True,1.8067052364349363
+338,amazon,5,4.0,Rating: 4.5,True,1.4403209686279297
+339,amazon,5,4.0,Rating: 4.5,True,1.7919774055480957
+340,amazon,3,1.0,Rating: 1 or 2 (indicating a poor experience with the product),True,2.41386079788208
+341,amazon,5,4.0,Rating: 4.5,True,1.4287750720977783
+342,amazon,5,5.0,Rating: 5,True,1.276911973953247
+343,amazon,1,2.0,"Rating: 2 or 3 (The user seems dissatisfied with the app's inability to cast to their Fire Stick and has a negative view of Amazon's products in general, indicating a lower rating.)",True,5.006863117218018
+344,amazon,5,5.0,Rating: 5,True,1.696079969406128
+345,amazon,4,4.0,Rating: 4,True,2.060003757476806
+346,amazon,5,4.0,Rating: 4,True,1.2462449073791504
+347,amazon,1,3.0,Rating: 3,True,1.2656464576721191
+348,amazon,5,5.0,Rating: 5,True,1.233346462249756
+349,amazon,5,3.0,Rating: 3,True,1.2538161277770996
+350,amazon,5,5.0,Rating: 5,True,1.2401938438415527
+351,amazon,5,4.0,Rating: 4,True,1.243999481201172
+352,amazon,5,5.0,Rating: 5,True,1.2600021362304688
+353,amazon,3,2.0,Rating: 2 or 3 (indicating a somewhat negative review due to the lack of diversity and excess sports content),True,3.0757784843444824
+354,amazon,5,5.0,Rating: 5,True,1.258070945739746
+355,amazon,5,4.0,Rating: 4,True,1.2202064990997314
+356,amazon,4,3.0,Rating: 3,True,1.2647762298583984
+357,amazon,5,5.0,Rating: 5 (Assuming the user is satisfied that their Jazz collection is now complete with this CD),True,2.8088700771331787
+358,amazon,1,1.0,Rating: 1,True,2.075143814086914
+359,amazon,2,1.0,Rating: 1 or 2 (indicating dissatisfaction with the product delivery and its quality),True,2.7430269718170166
+360,amazon,5,5.0,Rating: 5,True,3.365597724914551
+361,amazon,5,4.0,"Rating: 4 (Assuming the user is expressing a positive sentiment towards the blend of Eastern and Western elements, but the specifics of the product or service are not mentioned in the review.)",True,4.408092021942139
+362,amazon,1,3.0,Rating: 3,True,1.2253446578979492
+363,amazon,4,4.0,Rating: 4,True,1.236954927444458
+364,amazon,5,1.0,Rating: 1 or 2 (indicating dissatisfaction),True,2.1528046131134038
+365,amazon,5,5.0,Rating: 5,True,1.6916089057922363
+366,amazon,5,4.0,Rating: 4.5,True,1.4384288787841797
+367,amazon,5,5.0,Rating: 5,True,1.284914255142212
+368,amazon,5,5.0,Rating: 5,True,1.2163879871368408
+369,amazon,2,2.0,Rating: 2,True,1.6504125595092771
+370,amazon,5,4.0,Rating: 4,True,1.21850848197937
+371,amazon,5,4.0,Rating: 4.5,True,1.8462278842926023
+372,amazon,4,3.0,Rating: 3.5,True,1.39513897895813
+373,amazon,5,4.0,Rating: 4.5,True,1.8346424102783203
+374,amazon,5,4.0,Rating: 4,True,1.222508192062378
+375,amazon,5,4.0,Rating: 4,True,1.221141338348389
+376,amazon,4,3.0,Rating: 3,True,1.2554221153259275
+377,amazon,4,4.0,Rating: 4,True,1.2605547904968262
+378,amazon,4,4.0,Rating: 4,True,1.2288851737976074
+379,amazon,2,1.0,Rating: 1 or 2 (indicating a very negative experience),True,2.205063343048096
+380,amazon,1,1.0,Rating: 1,True,1.2211661338806152
+381,amazon,4,4.0,Rating: 4,True,1.2546401023864746
+382,amazon,5,5.0,Rating: 5,True,2.4783103466033936
+383,amazon,4,4.0,Rating: 4,True,1.2590835094451904
+384,amazon,5,5.0,Rating: 5,True,1.2178032398223877
+385,amazon,5,3.0,Rating: 3.5,True,1.402339220046997
+386,amazon,5,5.0,Rating: 5,True,1.2389631271362305
+387,amazon,5,5.0,Rating: 5,True,1.2734618186950684
+388,amazon,5,5.0,Rating: 5,True,1.2210378646850586
+389,amazon,3,3.0,"Rating: 3 (The user seems to be comparing the game to a better alternative, suggesting they found it satisfactory but not exceptional, and are more interested in the competitor's offerings.)",True,4.545079231262207
+390,amazon,5,5.0,Rating: 5,True,1.2277863025665283
+391,amazon,5,4.0,"Rating: 4 or 5 (since the review indicates strong positive sentiment towards the product, suggesting a high rating)",True,2.984654664993286
+392,amazon,5,5.0,Rating: 5,True,1.6800756454467771
+393,amazon,3,3.0,Rating: 3,True,1.2625536918640137
+394,amazon,5,5.0,Rating: 5,True,1.676297903060913
+395,amazon,5,5.0,Rating: 5,True,1.218186616897583
+396,amazon,5,4.0,Rating: 4.5,True,1.4448049068450928
+397,amazon,4,1.0,Rating: 1 or 2,True,1.4910669326782229
+398,amazon,5,4.0,Rating: 4.5,True,1.4171302318572998
+399,amazon,1,1.0,Rating: 1,True,1.2623145580291748
+400,amazon,5,5.0,Rating: 5,True,1.600783348083496
+401,amazon,5,5.0,Rating: 5,True,1.2203590869903564
+402,amazon,5,1.0,Rating: 1,True,1.257023572921753
+403,amazon,1,2.0,Rating: 2,True,2.3925609588623047
+404,amazon,4,3.0,"Rating: 3 (Assuming the user mentions pain, which typically suggests a lower rating, but the fact that they still use it suggests some level of satisfaction, so a rating of 3 seems reasonable.)",True,4.704771041870117
+405,amazon,5,4.0,Rating: 4,True,1.261082887649536
+406,amazon,4,4.0,Rating: 4,True,1.219968557357788
+407,amazon,5,4.0,Rating: 4,True,2.4969606399536133
+408,amazon,5,5.0,Rating: 5,True,1.2158517837524414
+409,amazon,1,2.0,Rating: 2 or 3 (indicating a dissatisfied experience due to technical issues and excessive ads),True,2.902501106262207
+410,amazon,5,3.0,Rating: 3.5,True,1.800212860107422
+411,amazon,1,3.0,Rating: 3,True,1.2799499034881592
+412,amazon,5,5.0,Rating: 5,True,1.236820936203003
+413,amazon,5,4.0,Rating: 4.5,True,1.4576261043548584
+414,amazon,5,5.0,Rating: 5,True,1.259429931640625
+415,amazon,5,5.0,Rating: 5,True,1.216991901397705
+416,amazon,1,1.0,Rating: 1,True,1.588942289352417
+417,amazon,5,5.0,Rating: 5,True,1.263329267501831
+418,amazon,5,5.0,Rating: 5,True,1.228895664215088
+419,amazon,5,5.0,Rating: 5,True,1.216942310333252
+420,amazon,3,3.0,Rating: 3,True,1.2404627799987793
+421,amazon,5,5.0,Rating: 5,True,1.2159616947174072
+422,amazon,4,4.0,Rating: 4,True,1.6109530925750732
+423,amazon,5,4.0,Rating: 4,True,1.217304229736328
+424,amazon,5,5.0,Rating: 5,True,1.2576539516448977
+425,amazon,4,4.0,Rating: 4.5,True,1.4367589950561523
+426,amazon,5,5.0,Rating: 5,True,1.2432911396026611
+427,amazon,5,5.0,Rating: 5,True,1.602431297302246
+428,amazon,4,3.0,Rating: 3.5,True,1.390737771987915
+429,amazon,3,3.0,Rating: 3,True,1.278388500213623
+430,amazon,3,4.0,Rating: 4,True,1.2830383777618408
+431,amazon,5,5.0,Rating: 5,True,1.231579303741455
+432,amazon,3,3.0,Rating: 3,True,1.6879923343658447
+433,amazon,5,4.0,Rating: 4,True,1.2417268753051758
+434,amazon,5,5.0,Rating: 5,True,1.2599141597747805
+435,amazon,5,5.0,Rating: 5,True,1.6198701858520508
+436,amazon,5,5.0,Rating: 5,True,1.224634885787964
+437,amazon,5,5.0,Rating: 5,True,1.2474524974822998
+438,amazon,5,5.0,Rating: 5,True,1.2404379844665527
+439,amazon,4,3.0,"Rating: 3 (Assuming that the user has a mix of songs they like and dislike, and the statement suggests that not all songs are favorites, which typically indicates a rating between 3 and 5. However, wi",True,5.217053890228272
+440,amazon,4,4.0,Rating: 4,True,1.2609076499938965
+441,amazon,5,4.0,Rating: 4,True,1.6199443340301514
+442,amazon,5,5.0,Rating: 5,True,1.252224683761597
+443,amazon,4,4.0,Rating: 4,True,1.259019374847412
+444,amazon,2,2.0,Rating: 2 or 3 (indicating a somewhat negative experience due to the inability to customize designs),True,2.9919395446777344
+445,amazon,5,5.0,Rating: 5,True,1.2869246006011963
+446,amazon,5,4.0,Rating: 4 (assuming the user is expressing a positive sentiment towards the product or service),True,2.7178759574890137
+447,amazon,5,5.0,Rating: 5,True,1.23732590675354
+448,amazon,5,3.0,Rating: 3,True,1.2267603874206543
+449,amazon,5,4.0,Rating: 4,True,1.239130973815918
+450,amazon,1,1.0,Rating: 1,True,1.2496912479400637
+451,amazon,5,4.0,Rating: 4,True,1.2532610893249512
+452,amazon,5,4.0,Rating: 4.5,True,1.853076934814453
+453,amazon,5,4.0,Rating: 4,True,1.648902177810669
+454,amazon,5,5.0,Rating: 5,True,1.2454135417938232
+455,amazon,2,1.0,Rating: 1,True,1.2605957984924316
+456,amazon,2,1.0,Rating: 1 or 2 (indicating a negative review),True,2.1778006553649902
+457,amazon,5,3.0,"Rating: 3.5 (This review is somewhat vague and does not provide specific details about the gameplay, story, or other aspects that typically influence ratings. The focus on ""find games"" and ""great grap",True,5.202995538711548
+458,amazon,2,2.0,Rating: 2 or 3 (indicating dissatisfaction with the product's fit),True,2.6386873722076416
+459,amazon,5,5.0,Rating: 5,True,2.042527914047241
+460,amazon,5,5.0,Rating: 5,True,1.2529454231262207
+461,amazon,5,5.0,Rating: 5,True,1.2343204021453855
+462,amazon,5,5.0,Rating: 5,True,2.0123629570007324
+463,amazon,5,5.0,Rating: 5,True,1.2227826118469238
+464,amazon,5,4.0,Rating: 4.5,True,1.4446406364440918
+465,amazon,5,4.0,Rating: 4,True,2.5068254470825195
+466,amazon,5,4.0,"Rating: 4 or 5 (The reviewer seems to express a positive sentiment towards the album, but a specific number wasn't mentioned, so I can't be certain. However, a ""great album"" typically implies a high",True,5.199597835540772
+467,amazon,5,5.0,Rating: 5,True,1.2352592945098877
+468,amazon,5,4.0,Rating: 4.5,True,2.2139577865600586
+469,amazon,5,5.0,Rating: 5,True,1.278308629989624
+470,amazon,5,4.0,"Rating: 4.5 (The user seems excited about the product, but the phrase ""I cannot wait to try it"" suggests a high expectation, which might not be fully met if the product is not as great as they imagine",True,5.210106134414673
+471,amazon,5,4.0,Rating: 4.5,True,1.4136087894439695
+472,amazon,5,5.0,Rating: 5,True,1.2182939052581787
+473,amazon,5,4.0,Rating: 4.5,True,1.430272102355957
+474,amazon,5,5.0,Rating: 5,True,1.2556562423706057
+475,amazon,5,5.0,Rating: 5,True,1.6030826568603516
+476,amazon,5,4.0,"Rating: 4 or 5 (The reviewer seems to express a strong positive sentiment towards the CD, indicating a high rating.)",True,3.2484889030456543
+477,amazon,5,4.0,"Rating: 4.5 (Assuming the user is generally satisfied with the items but is suggesting an improvement, indicating a high overall positive sentiment)",True,3.5193707942962646
+478,amazon,1,1.0,Rating: 1,True,1.2549452781677246
+479,amazon,5,5.0,Rating: 5,True,2.012962579727173
+480,amazon,1,1.0,Rating: 1 or 2,True,1.4737896919250488
+481,amazon,5,4.0,Rating: 4.5,True,1.4081993103027344
+482,amazon,5,5.0,Rating: 5,True,1.6505630016326904
+483,amazon,4,4.0,Rating: 4,True,1.2431402206420898
+484,amazon,5,5.0,Rating: 5,True,1.5882196426391602
+485,amazon,5,5.0,Rating: 5,True,1.2168152332305908
+486,amazon,5,4.0,Rating: 4.5,True,1.407447338104248
+487,amazon,1,1.0,Rating: 1 or 2 (indicating a very negative experience),True,2.181051731109619
+488,amazon,1,1.0,Rating: 1,True,1.2289624214172363
+489,amazon,5,5.0,Rating: 5,True,1.6545438766479492
+490,amazon,5,5.0,Rating: 5,True,1.2442409992218018
+491,amazon,5,5.0,Rating: 5,True,1.591442584991455
+492,amazon,3,3.0,Rating: 3,True,1.6638882160186768
+493,amazon,5,5.0,Rating: 5,True,1.651618242263794
+494,amazon,5,4.0,Rating: 4.5,True,1.7696967124938965
+495,amazon,5,5.0,Rating: 5,True,2.078927755355835
+496,amazon,1,1.0,Rating: 1,True,1.2385470867156982
+497,amazon,4,3.0,Rating: 3,True,1.240201473236084
+498,amazon,4,4.0,Rating: 4,True,1.2405564785003662
+499,amazon,2,4.0,"Rating: 4 (Assuming the user is comparing the game to the classic NES Mario Bros, a high rating is likely)",True,3.336442232131958
+500,amazon,5,5.0,Rating: 5,True,1.276054859161377
+501,amazon,2,3.0,Rating: 3,True,1.2368195056915283
+502,amazon,3,4.0,Rating: 4,True,1.2467246055603027
+503,amazon,5,5.0,Rating: 5,True,1.2657530307769775
+504,amazon,5,5.0,Rating: 5,True,2.9272186756134038
+505,amazon,4,4.0,Rating: 4,True,1.2244820594787598
+506,amazon,1,2.0,Rating: 2,True,1.6017932891845703
+507,amazon,1,1.0,Rating: 1,True,1.2210259437561035
+508,amazon,4,4.0,Rating: 4,True,1.2284307479858398
+509,amazon,5,4.0,Rating: 4,True,1.2193126678466797
+510,amazon,5,4.0,Rating: 4,True,1.258667230606079
+511,amazon,5,5.0,Rating: 5,True,3.331965208053589
+512,amazon,5,4.0,Rating: 4,True,1.2783262729644775
+513,amazon,5,5.0,Rating: 5,True,1.25661301612854
+514,amazon,5,5.0,Rating: 5,True,2.06255841255188
+515,amazon,5,5.0,Rating: 5,True,1.2635858058929443
+516,amazon,4,4.0,Rating: 4.5,True,1.39961838722229
+517,amazon,3,2.0,"Rating: 2 or 3 (The review suggests that the product did not meet the user's expectations in terms of water resistance and durability, which are important factors for a bath pillow. The user also ment",True,5.282409906387329
+518,amazon,3,3.0,Rating: 3,True,1.284844160079956
+519,amazon,5,5.0,Rating: 5,True,1.238450527191162
+520,amazon,4,4.0,Rating: 4.5,True,1.4219472408294678
+521,amazon,5,4.0,Rating: 4,True,1.2516281604766846
+522,amazon,5,5.0,Rating: 5,True,1.279374122619629
+523,amazon,5,5.0,Rating: 5,True,1.2860617637634275
+524,amazon,5,4.0,Rating: 4.5,True,1.4406557083129885
+525,amazon,5,5.0,Rating: 5,True,1.2483220100402832
+526,amazon,4,4.0,Rating: 4,True,3.2924692630767822
+527,amazon,4,3.0,Rating: 3,True,1.2853918075561523
+528,amazon,5,4.0,Rating: 4.5,True,1.8466339111328125
+529,amazon,5,4.0,Rating: 4 or 5 (since the review is positive and the user seems to appreciate the musician's talent),True,3.0679917335510254
+530,amazon,1,2.0,Rating: 2,True,1.2356462478637695
+531,amazon,5,4.0,Rating: 4.5,True,1.85798454284668
+532,amazon,4,5.0,Rating: 5,True,1.2347755432128906
+533,amazon,4,3.0,"Rating: 3.5 (The user seems satisfied with the program's performance but has identified specific issues with the ""step by step"" questions and suggestions for improvement, indicating a slightly below a",True,5.089732885360718
+534,amazon,5,5.0,Rating: 5,True,1.2421410083770752
+535,amazon,4,4.0,Rating: 4,True,1.2452189922332764
+536,amazon,5,4.0,"Rating: 4.5 (The user expresses a lot of positive sentiment towards the app, but also mentions a specific issue with limited space, which slightly lowers the overall rating.)",True,4.7293477058410645
+537,amazon,4,4.0,Rating: 4.5,True,1.4645605087280271
+538,amazon,5,5.0,Rating: 5,True,1.2571640014648438
+539,amazon,1,2.0,Rating: 2,True,1.6019632816314695
+540,amazon,5,5.0,Rating: 5,True,1.2207603454589844
+541,amazon,5,4.0,Rating: 4,True,1.6553730964660645
+542,amazon,1,1.0,Rating: 1 or 2 (indicating dissatisfaction with the product's usability),True,2.7321739196777344
+543,amazon,5,4.0,Rating: 4,True,1.2261438369750977
+544,amazon,5,4.0,Rating: 4,True,1.2221567630767822
+545,amazon,1,1.0,Rating: 1,True,1.6378705501556396
+546,amazon,5,4.0,Rating: 4,True,1.2150511741638184
+547,amazon,3,4.0,Rating: 4,True,1.2699618339538574
+548,amazon,5,4.0,Rating: 4,True,1.2359905242919922
+549,amazon,5,3.0,Rating: 3.5,True,1.405544996261597
+550,amazon,5,5.0,Rating: 5,True,1.6489009857177734
+551,amazon,3,3.0,Rating: 3,True,1.2370336055755615
+552,amazon,4,4.0,Rating: 4,True,1.2821316719055176
+553,amazon,1,1.0,Rating: 1 or 2,True,1.9178078174591064
+554,amazon,4,3.0,"Rating: 3 (Assuming ""bien"" is generally a positive word, but the broken case suggests a potential disappointment, which could lower the overall rating.)",True,3.77941370010376
+555,amazon,5,5.0,Rating: 5,True,1.2207584381103516
+556,amazon,5,5.0,Rating: 5,True,1.2404117584228516
+557,amazon,5,3.0,Rating: 3.5,True,1.4245684146881104
+558,amazon,3,3.0,Rating: 3,True,2.4404187202453613
+559,amazon,5,5.0,Rating: 5,True,1.2306735515594482
+560,amazon,5,4.0,Rating: 4,True,1.234084129333496
+561,amazon,5,4.0,Rating: 4,True,1.2737483978271484
+562,amazon,5,5.0,Rating: 5,True,5.496032476425171
+563,amazon,1,1.0,Rating: 1,True,1.2771093845367432
+564,amazon,5,5.0,Rating: 5,True,1.218782901763916
+565,amazon,4,4.0,Rating: 4.5,True,3.4530999660491943
+566,amazon,5,5.0,Rating: 5,True,1.2282660007476809
+567,amazon,5,4.0,Rating: 4,True,1.2190804481506348
+568,amazon,4,4.0,Rating: 4,True,1.2615349292755127
+569,amazon,5,,"I'm sorry for any inconvenience, but it's challenging to accurately predict a rating based solely on a few words. The review ""Hell yeah alright alright hell yeah"" could suggest a positive sentiment, b",False,5.204827547073364
+570,amazon,5,4.0,Rating: 4.5,True,2.642751455307007
+571,amazon,4,4.0,Rating: 4,True,1.6592514514923096
+572,amazon,5,4.0,Rating: 4,True,1.2179453372955322
+573,amazon,5,4.0,Rating: 4,True,1.218914270401001
+574,amazon,1,1.0,Rating: 1 or 2 (indicating a very poor experience due to the issue of discolored and potentially rusted utensils),True,3.4472193717956543
+575,amazon,1,3.0,"Rating: 3 (The review mentions a negative experience with the product breaking, but also acknowledges good customer service. This could indicate a middle-of-the-road rating.)",True,4.706014156341553
+576,amazon,5,5.0,Rating: 5,True,1.5905332565307615
+577,amazon,2,2.0,Rating: 2 or 3 (indicating a neutral to negative experience),True,2.2793333530426025
+578,amazon,5,5.0,Rating: 5,True,2.0246410369873047
+579,amazon,5,5.0,Rating: 5,True,1.22916841506958
+580,amazon,1,1.0,Rating: 1,True,2.079218864440918
+581,amazon,5,5.0,Rating: 5,True,1.2210278511047363
+582,amazon,5,5.0,Rating: 5,True,1.2562305927276611
+583,amazon,1,1.0,Rating: 1,True,3.300126314163208
+584,amazon,1,2.0,"Rating: 2 or 3 (The user mentions that the app crashes and doesn't offer a variety of live wallpapers for tablets, which suggests a dissatisfaction with the product's functionality and selection.)",True,5.160595178604126
+585,amazon,5,5.0,Rating: 5,True,3.73847770690918
+586,amazon,5,4.0,Rating: 4,True,1.2164742946624756
+587,amazon,5,5.0,Rating: 5,True,1.2236738204956057
+588,amazon,5,5.0,Rating: 5,True,2.485419988632202
+589,amazon,5,4.0,Rating: 4.5,True,1.843536615371704
+590,amazon,4,4.0,Rating: 4,True,2.0199902057647705
+591,amazon,5,5.0,Rating: 5,True,1.2417654991149902
+592,amazon,1,1.0,Rating: 1,True,1.263761043548584
+593,amazon,4,3.0,Rating: 3.5,True,1.3958604335784912
+594,amazon,1,1.0,Rating: 1,True,1.2481508255004885
+595,amazon,3,4.0,Rating: 4,True,3.2998526096343994
+596,amazon,5,5.0,Rating: 5,True,2.0128962993621826
+597,amazon,5,4.0,Rating: 4,True,1.2321841716766355
+598,amazon,4,3.0,Rating: 3.5,True,1.4227323532104492
+599,amazon,1,1.0,Rating: 1 or 2 (indicating a very poor or unsatisfactory experience),True,2.563854455947876
+600,amazon,5,5.0,Rating: 5,True,2.8942184448242188
+601,amazon,4,4.0,Rating: 4.5,True,1.796006441116333
+602,amazon,5,4.0,Rating: 4.5,True,1.441521406173706
+603,amazon,4,4.0,Rating: 4,True,1.2570288181304932
+604,amazon,5,4.0,Rating: 4,True,1.2395429611206057
+605,amazon,3,3.0,Rating: 3,True,2.06345534324646
+606,amazon,5,5.0,Rating: 5,True,1.2545464038848877
+607,amazon,5,5.0,Rating: 5,True,1.2591159343719482
+608,amazon,5,5.0,Rating: 5,True,1.2473928928375244
+609,amazon,1,1.0,Rating: 1,True,1.2311499118804932
+610,amazon,2,3.0,Rating: 3.5 (Assuming the user is satisfied with the product but not the shipping speed),True,2.820043563842773
+611,amazon,1,1.0,Rating: 1,True,1.225881576538086
+612,amazon,2,2.0,Rating: 2 or 3 (leaning towards 2),True,2.150892972946167
+613,amazon,5,4.0,Rating: 4,True,1.2383975982666016
+614,amazon,5,5.0,Rating: 5,True,1.608755111694336
+615,amazon,5,4.0,Rating: 4,True,1.2220613956451416
+616,amazon,5,4.0,Rating: 4.5,True,1.8799247741699217
+617,amazon,5,5.0,Rating: 5,True,1.616196870803833
+618,amazon,5,5.0,Rating: 5,True,2.040235996246338
+619,amazon,1,2.0,Rating: 2,True,2.080761432647705
+620,amazon,1,1.0,Rating: 1 or 2 (indicating extreme dissatisfaction with the game due to it not functioning properly),True,3.036634922027588
+621,amazon,5,4.0,Rating: 4 (Assuming the user is generally positive about the programming on the channel),True,2.554755687713623
+622,amazon,5,4.0,Rating: 4,True,1.222513198852539
+623,amazon,1,1.0,Rating: 1,True,1.222630739212036
+624,amazon,5,5.0,Rating: 5,True,4.2107014656066895
+625,amazon,5,5.0,Rating: 5,True,1.6597657203674316
+626,amazon,5,5.0,Rating: 5,True,1.5980782508850098
+627,amazon,3,3.0,Rating: 3,True,1.2173974514007568
+628,amazon,5,5.0,Rating: 5,True,1.2262530326843262
+629,amazon,5,,"I'm sorry for any inconvenience, but I'm unable to provide a precise rating prediction as the review is in Spanish and the sentiment analysis would require a more contextual understanding of the langu",False,5.205711126327515
+630,amazon,5,5.0,Rating: 5,True,2.423720121383667
+631,amazon,5,5.0,Rating: 5,True,3.812284231185913
+632,amazon,5,4.0,Rating: 4,True,1.222841501235962
+633,amazon,1,1.0,Rating: 1,True,1.2391960620880127
+634,amazon,1,1.0,Rating: 1,True,1.6208202838897705
+635,amazon,5,5.0,Rating: 5,True,1.2293198108673096
+636,amazon,5,4.0,Rating: 4,True,1.2173223495483398
+637,amazon,5,4.0,Rating: 4,True,1.220216989517212
+638,amazon,2,1.0,Rating: 1 or 2,True,1.5317716598510742
+639,amazon,5,5.0,Rating: 5,True,1.2606816291809082
+640,amazon,1,1.0,Rating: 1,True,1.261305570602417
+641,amazon,3,3.0,Rating: 3.5,True,3.4824953079223637
+642,amazon,4,5.0,Rating: 5,True,1.2760818004608154
+643,amazon,5,5.0,Rating: 5,True,1.271404504776001
+644,amazon,5,5.0,Rating: 5,True,1.242743968963623
+645,amazon,5,4.0,"Rating: 4 (Assuming the shows are generally well-liked by the kids, but the review doesn't provide specific details about the quality of the shows, so a 4 is a reasonable assumption for a positive rev",True,5.106992959976196
+646,amazon,4,5.0,Rating: 5,True,1.22556734085083
+647,amazon,3,3.0,Rating: 3,True,1.2478041648864746
+648,amazon,4,4.0,Rating: 4,True,1.2229313850402832
+649,amazon,5,4.0,"Rating: 4 or 5 (since the user expresses love for Stevie Nicks, it suggests a positive sentiment, but without specific details about the album, it's hard to be more precise)",True,4.761852979660034
+650,amazon,5,4.0,Rating: 4,True,1.223823070526123
+651,amazon,5,5.0,Rating: 5,True,1.2358198165893557
+652,amazon,5,5.0,Rating: 5,True,1.2264859676361084
+653,amazon,5,5.0,Rating: 5,True,2.888200044631958
+654,amazon,2,2.0,"Rating: 2 or 3 (The broken bottle significantly impacts the user experience, but the positive comment about the box's smell suggests a potential positive impression of the product itself, but the over",True,5.214784622192383
+655,amazon,2,1.0,Rating: 1,True,1.2641746997833252
+656,amazon,5,4.0,Rating: 4,True,1.2288119792938232
+657,amazon,5,5.0,Rating: 5,True,1.2256312370300293
+658,amazon,1,1.0,Rating: 1 or 2,True,1.507206678390503
+659,amazon,3,3.0,Rating: 3.5,True,1.3967366218566897
+660,amazon,5,4.0,Rating: 4.5,True,1.4419732093811035
+661,amazon,4,4.0,Rating: 4,True,1.243044137954712
+662,amazon,5,4.0,Rating: 4.5,True,4.341591835021973
+663,amazon,5,5.0,Rating: 5,True,1.2262895107269287
+664,amazon,5,5.0,Rating: 5,True,1.2216949462890625
+665,amazon,5,4.0,Rating: 4.5,True,2.225443124771118
+666,amazon,5,5.0,Rating: 5 (Assuming the user is expressing a positive sentiment towards George's music),True,2.713571310043335
+667,amazon,3,2.0,"Rating: 2 or 3 (The user seems to indicate that the subject matter didn't hold their attention, which suggests a lower rating, and while they found the British accent, they didn't mention enjoying it,",True,5.628319978713989
+668,amazon,5,5.0,Rating: 5,True,1.254385471343994
+669,amazon,5,4.0,Rating: 4,True,1.6661784648895264
+670,amazon,5,4.0,Rating: 4.5,True,1.4644429683685305
+671,amazon,3,2.0,Rating: 2 or 3 (indicating a dissatisfaction with the product's fit),True,2.731025695800781
+672,amazon,4,,"It is difficult to accurately predict a rating based solely on this review, as it does not directly mention the quality of the music itself. However, the user seems to have a personal connection to th",False,6.10135555267334
+673,amazon,4,3.0,Rating: 3,True,1.2425379753112793
+674,amazon,1,1.0,Rating: 1,True,1.2588200569152832
+675,amazon,5,4.0,Rating: 4.5,True,1.4635446071624756
+676,amazon,5,4.0,Rating: 4.5,True,1.8226306438446045
+677,amazon,5,5.0,Rating: 5,True,1.235769271850586
+678,amazon,5,5.0,Rating: 5,True,1.6127798557281494
+679,amazon,5,4.0,Rating: 4.5,True,2.218624353408813
+680,amazon,5,5.0,Rating: 5,True,1.6022508144378662
+681,amazon,5,5.0,Rating: 5,True,1.2577509880065918
+682,amazon,5,4.0,Rating: 4,True,1.2521321773529053
+683,amazon,1,1.0,Rating: 1 or 2,True,1.927083730697632
+684,amazon,5,4.0,Rating: 4.5,True,1.405536413192749
+685,amazon,5,5.0,Rating: 5,True,1.6210823059082031
+686,amazon,1,1.0,Rating: 1 or 2 (extremely dissatisfied),True,3.088632106781006
+687,amazon,1,1.0,Rating: 1,True,1.2421910762786863
+688,amazon,5,5.0,Rating: 5,True,1.6093811988830566
+689,amazon,4,4.0,Rating: 4,True,2.0894501209259038
+690,amazon,5,5.0,Rating: 5,True,1.2438843250274658
+691,amazon,5,5.0,Rating: 5,True,3.2894856929779053
+692,amazon,5,5.0,Rating: 5,True,2.882040739059448
+693,amazon,5,4.0,"Rating: 4.5 (assuming the user is expressing positive sentiment towards the game, but the exclamation marks indicate strong enthusiasm, which could potentially push the rating slightly higher)",True,4.3214805126190186
+694,amazon,3,4.0,Rating: 4,True,1.2779126167297363
+695,amazon,5,4.0,Rating: 4.5,True,2.24426531791687
+696,amazon,1,1.0,Rating: 1,True,3.7470991611480713
+697,amazon,1,1.0,Rating: 1,True,1.2378418445587158
+698,amazon,4,3.0,"Rating: 3.5 (This rating is an approximation based on the review, which suggests that the user found some parts of the product or service to be problematic, but overall they still seem to like it.)",True,4.800820827484131
+699,amazon,5,5.0,Rating: 5,True,2.493657112121582
+700,amazon,5,4.0,Rating: 4.5,True,1.404613018035889
+701,amazon,5,5.0,Rating: 5,True,1.6551973819732666
+702,amazon,1,2.0,Rating: 2,True,1.2382385730743408
+703,amazon,5,5.0,Rating: 5,True,1.6172935962677002
+704,amazon,5,5.0,Rating: 5,True,1.225708246231079
+705,amazon,5,4.0,Rating: 4.5,True,1.7860076427459717
+706,amazon,3,1.0,Rating: 1,True,1.654972791671753
+707,amazon,5,5.0,"Rating: 5 (The user explicitly states they are giving the CD 5 stars for the music, despite the limited number of songs.)",True,3.4094696044921875
+708,amazon,5,4.0,Rating: 4,True,1.2215986251831057
+709,amazon,5,5.0,Rating: 5,True,1.2247166633605957
+710,amazon,1,2.0,"Rating: 2 or 3 (The user seems to be disappointed as they did not receive the expected item, which is the DVD, so the rating is likely to be on the lower side.)",True,4.450339317321777
+711,amazon,2,1.0,Rating: 1 or 2,True,1.8901050090789795
+712,amazon,5,4.0,Rating: 4.5,True,1.811959743499756
+713,amazon,5,4.0,Rating: 4.5,True,1.839289665222168
+714,amazon,5,4.0,Rating: 4,True,1.2904303073883057
+715,amazon,5,4.0,Rating: 4.5,True,1.428689956665039
+716,amazon,1,1.0,"Rating: 1 (The user seems to indicate they did something wrong, which suggests a low rating)",True,2.7365517616271973
+717,amazon,1,3.0,"Rating: 3.5 (This review suggests that the product may have met the user's expectations in terms of decal quality, but the process of applying them could have been improved.)",True,4.328902721405029
+718,amazon,5,4.0,Rating: 4,True,1.6630263328552246
+719,amazon,5,4.0,Rating: 4.5,True,1.4470539093017578
+720,amazon,5,4.0,Rating: 4,True,1.2551262378692627
+721,amazon,5,4.0,Rating: 4,True,1.2402338981628418
+722,amazon,5,5.0,Rating: 5,True,1.268829584121704
+723,amazon,5,5.0,Rating: 5,True,1.2394180297851562
+724,amazon,5,4.0,"Rating: 4 (The user seems to be expressing positive sentiment towards the recording, but the lack of specific details might suggest a 4 rather than a 5, as a 5 typically implies a more detailed and en",True,5.22519063949585
+725,amazon,5,4.0,Rating: 4,True,1.2638814449310305
+726,amazon,5,5.0,Rating: 5,True,1.2502799034118652
+727,amazon,2,4.0,Rating: 4,True,1.2857024669647217
+728,amazon,5,5.0,Rating: 5,True,1.625438928604126
+729,amazon,1,1.0,Rating: 1,True,2.0031251907348637
+730,amazon,5,4.0,Rating: 4,True,1.214449167251587
+731,amazon,5,5.0,Rating: 5,True,5.5594642162323
+732,amazon,5,5.0,Rating: 5,True,1.222355842590332
+733,amazon,5,5.0,Rating: 5,True,1.230154275894165
+734,amazon,3,4.0,Rating: 4.5,True,1.4382965564727783
+735,amazon,5,4.0,Rating: 4,True,1.2259724140167236
+736,amazon,5,3.0,"Rating: 3.5 (Assuming a scale of 1 to 5, the user mentions that the product works effectively, but there is a negative aspect about the bad smell. This suggests a slightly lower rating than a perfect ",True,5.223111152648926
+737,amazon,2,1.0,"Rating: 1 or 2 (The user seems very dissatisfied with the product breaking after two uses and the seller not replacing it, indicating a low rating)",True,3.884170293807984
+738,amazon,5,4.0,"Rating: 4 or 5 (since the review indicates a significant improvement, suggesting a high rating)",True,2.743367910385132
+739,amazon,5,4.0,Rating: 4,True,1.2245445251464844
+740,amazon,5,5.0,Rating: 5,True,1.2359929084777832
+741,amazon,5,5.0,Rating: 5,True,2.4568569660186768
+742,amazon,4,4.0,Rating: 4,True,1.252068042755127
+743,amazon,1,1.0,Rating: 1,True,1.2813622951507568
+744,amazon,5,4.0,Rating: 4,True,1.246243953704834
+745,amazon,5,5.0,Rating: 5,True,1.221995830535889
+746,amazon,4,4.0,Rating: 4,True,1.2160258293151855
+747,amazon,5,5.0,Rating: 5,True,1.6126325130462646
+748,amazon,5,3.0,Rating: 3,True,1.2232344150543213
+749,amazon,5,3.0,"Rating: 3 (The review seems neutral, but the lack of specific details or extreme language suggests a moderate rating)",True,2.989327907562256
+750,amazon,5,4.0,Rating: 4,True,1.2211065292358398
+751,amazon,5,5.0,Rating: 5,True,1.6458330154418943
+752,amazon,5,2.0,"Rating: 2 or 3 (The reviewer seems to express frustration about having to pay for expansion packs, suggesting a lower rating.)",True,3.484901189804077
+753,amazon,4,4.0,Rating: 4,True,2.4570531845092773
+754,amazon,5,5.0,Rating: 5,True,1.2625772953033447
+755,amazon,5,4.0,Rating: 4,True,1.2381374835968018
+756,amazon,4,4.0,Rating: 4.5,True,2.663278341293335
+757,amazon,5,4.0,Rating: 4,True,2.006291151046753
+758,amazon,5,5.0,Rating: 5,True,1.2294456958770752
+759,amazon,5,5.0,Rating: 5,True,1.2160658836364746
+760,amazon,5,4.0,Rating: 4.5,True,1.3955895900726318
+761,amazon,1,1.0,Rating: 1,True,1.2284791469573977
+762,amazon,5,5.0,Rating: 5,True,1.254516839981079
+763,amazon,5,5.0,Rating: 5,True,1.2262670993804932
+764,amazon,3,3.0,Rating: 3,True,1.2313601970672607
+765,amazon,5,4.0,Rating: 4.5,True,1.445478916168213
+766,amazon,5,5.0,Rating: 5,True,1.2726736068725586
+767,amazon,5,3.0,Rating: 3,True,1.2358322143554688
+768,amazon,5,4.0,"Rating: 4.5 (Assuming a scale of 1 to 5, the reviewer expresses strong positive sentiment towards the CD, but the absence of specific details or criticisms suggests a near-perfect rating.)",True,5.027673959732056
+769,amazon,5,5.0,Rating: 5,True,1.2402620315551758
+770,amazon,3,1.0,Rating: 1 or 2 (indicating dissatisfaction with the product or service),True,2.5443851947784424
+771,amazon,1,2.0,Rating: 2 or 3 (leaning more towards 2),True,2.1882269382476807
+772,amazon,5,5.0,Rating: 5,True,1.2236013412475586
+773,amazon,5,4.0,Rating: 4,True,1.2165791988372805
+774,amazon,5,5.0,Rating: 5,True,1.2253026962280271
+775,amazon,5,4.0,"Rating: 4.5 (Assuming the user is expressing a positive sentiment towards the album, and the fact that they consider it as the starting point for the band before their most famous album ""Frogstomp"" su",True,5.2198686599731445
+776,amazon,1,1.0,Rating: 1 or 2,True,1.5331885814666748
+777,amazon,5,4.0,Rating: 4.5,True,1.79967999458313
+778,amazon,5,4.0,Rating: 4,True,1.2239394187927246
+779,amazon,5,4.0,Rating: 4,True,1.232003927230835
+780,amazon,5,5.0,Rating: 5,True,1.2549026012420654
+781,amazon,5,4.0,Rating: 4,True,1.233452081680298
+782,amazon,5,5.0,Rating: 5,True,1.24088716506958
+783,amazon,1,1.0,"Rating: 1 or 2 (The user seems very dissatisfied with the product, mentioning multiple issues such as incorrect lace, hair lining, and the inability to make a side part, as well as expressing frustrat",True,5.31850266456604
+784,amazon,4,2.0,Rating: 2,True,7.763382434844971
+785,amazon,5,5.0,Rating: 5,True,1.22301983833313
+786,amazon,5,5.0,Rating: 5,True,1.605609893798828
+787,amazon,5,4.0,Rating: 4.5,True,1.4359145164489746
+788,amazon,5,5.0,Rating: 5,True,1.2628631591796875
+789,amazon,2,2.0,Rating: 2,True,1.2883386611938477
+790,amazon,4,3.0,Rating: 3,True,1.6186113357543943
+791,amazon,5,4.0,Rating: 4,True,1.2622466087341309
+792,amazon,5,1.0,Rating: 1,True,1.2387094497680664
+793,amazon,1,1.0,Rating: 1,True,1.6570420265197754
+794,amazon,5,5.0,Rating: 5,True,1.225620985031128
+795,amazon,5,4.0,Rating: 4.5,True,1.4039013385772705
+796,amazon,5,4.0,"Rating: 4 (The user seems to appreciate the gift idea and is looking forward to verifying the quality of the CD, but the damaged case was a disappointment.)",True,4.328905820846558
+797,amazon,5,5.0,Rating: 5,True,1.2822003364562988
+798,amazon,5,4.0,Rating: 4.5,True,1.4203472137451172
+799,amazon,5,4.0,Rating: 4,True,1.2682390213012695
+800,amazon,5,5.0,Rating: 5,True,1.2359232902526855
+801,amazon,5,5.0,Rating: 5,True,1.2934863567352295
+802,amazon,5,4.0,Rating: 4,True,1.241694688796997
+803,amazon,5,5.0,Rating: 5,True,1.267793893814087
+804,amazon,3,3.0,"Rating: 3.5 (This rating is based on the user expressing a positive sentiment towards the product being ""cute,"" but also indicating a potential issue with its size being too big for them, which could ",True,5.20429253578186
+805,amazon,5,4.0,Rating: 4.5,True,1.42018723487854
+806,amazon,4,5.0,Rating: 5,True,1.5984113216400146
+807,amazon,5,4.0,"Rating: 4 or 5 (The user seems to enjoy the game and finds it fun and stress-relieving, which suggests a positive experience, likely a 4 or 5 on a 5-point scale.)",True,5.055756568908691
+808,amazon,5,4.0,Rating: 4.5,True,1.4039103984832764
+809,amazon,4,3.0,Rating: 3.5,True,8.391187906265259
+810,amazon,4,4.0,Rating: 4,True,1.2658772468566897
+811,amazon,5,4.0,Rating: 4,True,1.220031499862671
+812,amazon,5,4.0,Rating: 4.5,True,1.3912861347198486
+813,amazon,3,1.0,"Rating: 1 or 2 (The review mentions the lack of basic functionalities like a back button and a clear button, which suggests dissatisfaction with the user experience)",True,4.131845474243164
+814,amazon,5,4.0,Rating: 4.5,True,1.3986883163452148
+815,amazon,5,5.0,Rating: 5,True,1.2178666591644287
+816,amazon,1,1.0,"Rating: 1 or 2 (very low, indicating a significant issue with the product)",True,2.542433261871338
+817,amazon,5,4.0,Rating: 4.5,True,1.4141530990600586
+818,amazon,5,4.0,Rating: 4,True,1.2370998859405518
+819,amazon,5,5.0,Rating: 5,True,1.2365169525146484
+820,amazon,1,1.0,Rating: 1,True,1.221925973892212
+821,amazon,5,5.0,Rating: 5,True,5.472247362136841
+822,amazon,5,5.0,Rating: 5,True,1.222569227218628
+823,amazon,4,4.0,Rating: 4.5,True,1.416057586669922
+824,amazon,4,4.0,Rating: 4,True,1.261796236038208
+825,amazon,5,4.0,Rating: 4,True,1.2277593612670898
+826,amazon,5,5.0,Rating: 5,True,1.2282814979553225
+827,amazon,5,5.0,Rating: 5,True,1.222872972488403
+828,amazon,5,5.0,Rating: 5,True,1.2540946006774902
+829,amazon,5,4.0,Rating: 4,True,1.2593965530395508
+830,amazon,5,5.0,Rating: 5,True,1.215463161468506
+831,amazon,5,5.0,Rating: 5,True,1.2196898460388184
+832,amazon,5,4.0,Rating: 4.5,True,1.4249274730682373
+833,amazon,5,4.0,Rating: 4,True,1.228384494781494
+834,amazon,5,4.0,Rating: 4 (Assuming the user generally gives higher ratings to products their spouse enjoys),True,2.62955093383789
+835,amazon,5,5.0,Rating: 5,True,1.6502559185028076
+836,amazon,3,3.0,Rating: 3,True,1.6807777881622314
+837,amazon,1,1.0,Rating: 1 or 2 (indicating a very negative review),True,2.2577710151672363
+838,amazon,5,4.0,Rating: 4,True,1.2595112323760986
+839,amazon,2,3.0,Rating: 3,True,2.467458486557007
+840,amazon,5,4.0,Rating: 4.5,True,1.41174578666687
+841,amazon,2,1.0,Rating: 1 or 2 (indicating dissatisfaction with the product not fitting on wide strap bras and expressing disappointment),True,3.3348276615142822
+842,amazon,5,4.0,Rating: 4,True,1.2156431674957275
+843,amazon,4,4.0,Rating: 4,True,1.6549007892608645
+844,amazon,4,2.0,Rating: 2,True,1.2605199813842771
+845,amazon,3,3.0,Rating: 3,True,1.2408082485198977
+846,amazon,5,4.0,Rating: 4.5,True,1.4287078380584717
+847,amazon,5,5.0,"Rating: 5 (assuming the user is expressing positive sentiment towards the ""great disc"" and the upcoming release)",True,3.174165725708008
+848,amazon,1,1.0,Rating: 1,True,1.625479221343994
+849,amazon,4,4.0,Rating: 4,True,1.590634822845459
+850,amazon,5,5.0,Rating: 5,True,2.4501004219055176
+851,amazon,5,5.0,Rating: 5,True,1.2168231010437012
+852,amazon,3,3.0,Rating: 3,True,1.2217423915863037
+853,amazon,1,1.0,Rating: 1,True,1.678349494934082
+854,amazon,4,4.0,Rating: 4,True,1.234296798706055
+855,amazon,1,1.0,Rating: 1,True,1.2505559921264648
+856,amazon,3,2.0,"Rating: 2 or 3 (The user seems to be expressing dissatisfaction with the product's softness and lack of sturdiness, which suggests a lower rating.)",True,4.248867034912109
+857,amazon,5,4.0,Rating: 4.5,True,1.4113075733184814
+858,amazon,3,3.0,Rating: 3,True,1.631259202957153
+859,amazon,5,3.0,Rating: 3.5,True,1.3968162536621094
+860,amazon,5,5.0,Rating: 5,True,1.2474782466888428
+861,amazon,4,2.0,Rating: 2,True,1.2441270351409912
+862,amazon,5,5.0,Rating: 5,True,1.6165199279785156
+863,amazon,5,5.0,Rating: 5,True,1.2557685375213623
+864,amazon,5,5.0,Rating: 5,True,1.2214727401733398
+865,amazon,4,3.0,Rating: 3,True,1.2142765522003174
+866,amazon,5,5.0,Rating: 5,True,1.239957332611084
+867,amazon,3,4.0,"Rating: 4 or 5 (since the user compares it to real casinos, suggesting a positive experience)",True,2.9836525917053223
+868,amazon,4,5.0,Rating: 5,True,1.262068510055542
+869,amazon,3,4.0,Rating: 4,True,1.2162964344024658
+870,amazon,5,4.0,Rating: 4.5,True,1.442530632019043
+871,amazon,5,4.0,Rating: 4,True,1.2325212955474854
+872,amazon,5,5.0,Rating: 5,True,1.226736545562744
+873,amazon,5,4.0,"Rating: 4 or 5 (The user expresses strong positive sentiment towards the game, indicating a high likelihood of a high rating.)",True,3.381222009658813
+874,amazon,1,1.0,Rating: 1,True,1.2364614009857178
+875,amazon,5,4.0,Rating: 4.5,True,1.4665358066558838
+876,amazon,1,1.0,Rating: 1 or 2,True,1.5046546459197998
+877,amazon,4,4.0,Rating: 4,True,1.2386980056762695
+878,amazon,5,4.0,Rating: 4.5,True,1.3947410583496094
+879,amazon,5,5.0,Rating: 5,True,1.2219343185424805
+880,amazon,5,4.0,Rating: 4,True,1.2624573707580566
+881,amazon,5,4.0,"Rating: 4 or 5 (The phrase ""perfect"" suggests a high level of satisfaction, but without more specific details, it's difficult to be precise.)",True,3.962536096572876
+882,amazon,5,5.0,Rating: 5,True,2.882652759552002
+883,amazon,5,5.0,Rating: 5,True,2.002313137054444
+884,amazon,5,4.0,Rating: 4,True,2.437314510345459
+885,amazon,4,3.0,"Rating: 3 (The review suggests that the product was bought for someone else and not necessarily because the user enjoyed it themselves, which could indicate a neutral or slightly negative sentiment to",True,4.354183912277222
+886,amazon,5,4.0,Rating: 4,True,1.2703051567077637
+887,amazon,5,5.0,Rating: 5,True,2.004099607467652
+888,amazon,5,5.0,Rating: 5,True,1.2891709804534912
+889,amazon,5,5.0,Rating: 5,True,1.687957763671875
+890,amazon,5,5.0,Rating: 5,True,1.2356438636779783
+891,amazon,1,2.0,Rating: 2 or 3 (indicating the CD did not meet the user's expectations),True,2.721726655960083
+892,amazon,5,5.0,Rating: 5,True,1.2440688610076904
+893,amazon,5,5.0,"Rating: 5 (Assuming the user is expressing positive sentiment towards the product, and a second purchase typically implies satisfaction with the first one)",True,3.517266035079956
+894,amazon,5,5.0,Rating: 5,True,1.2639117240905762
+895,amazon,5,4.0,Rating: 4,True,1.239494562149048
+896,amazon,5,4.0,Rating: 4.5,True,1.4209933280944824
+897,amazon,5,5.0,Rating: 5,True,1.2269160747528076
+898,amazon,5,5.0,Rating: 5,True,1.2296130657196045
+899,amazon,5,4.0,Rating: 4,True,1.2501051425933838
+900,amazon,5,4.0,Rating: 4.5,True,1.8186278343200684
+901,amazon,3,1.0,Rating: 1 or 2,True,1.4854590892791748
+902,amazon,5,5.0,Rating: 5,True,1.2669916152954102
+903,amazon,5,5.0,Rating: 5,True,1.218453884124756
+904,amazon,3,1.0,Rating: 1,True,1.2470238208770752
+905,amazon,4,4.0,Rating: 4,True,1.2415695190429688
+906,amazon,1,1.0,Rating: 1 or 2 (indicating a very negative experience),True,2.2049639225006104
+907,amazon,5,5.0,Rating: 5,True,1.2631676197052002
+908,amazon,5,4.0,Rating: 4,True,1.6850018501281738
+909,amazon,5,4.0,Rating: 4,True,1.244664430618286
+910,amazon,2,3.0,Rating: 3,True,1.231419324874878
+911,amazon,1,1.0,Rating: 1,True,1.229788064956665
+912,amazon,2,3.0,Rating: 3,True,1.2698640823364258
+913,amazon,1,1.0,Rating: 1,True,1.2598676681518557
+914,amazon,5,5.0,Rating: 5,True,1.2619073390960691
+915,amazon,3,3.0,Rating: 3,True,1.6560144424438477
+916,amazon,1,2.0,"Rating: 2 or 3 (The user seems dissatisfied with the product not meeting their expectations, indicating a lower rating)",True,3.2623331546783447
+917,amazon,5,5.0,Rating: 5,True,1.6152408123016355
+918,amazon,4,4.0,Rating: 4.5,True,1.4201045036315918
+919,amazon,5,4.0,Rating: 4,True,1.2191619873046875
+920,amazon,5,4.0,Rating: 4,True,1.2168102264404297
+921,amazon,3,4.0,Rating: 4,True,1.2398126125335691
+922,amazon,5,5.0,Rating: 5,True,1.2286653518676758
+923,amazon,5,5.0,Rating: 5,True,1.2481038570404053
+924,amazon,5,5.0,Rating: 5,True,1.25301194190979
+925,amazon,5,5.0,Rating: 5,True,1.2195920944213867
+926,amazon,5,4.0,Rating: 4.5,True,1.4083826541900637
+927,amazon,1,2.0,Rating: 2,True,2.010141611099243
+928,amazon,5,5.0,Rating: 5,True,1.2231121063232422
+929,amazon,4,3.0,Rating: 3.5,True,1.425178289413452
+930,amazon,5,5.0,Rating: 5,True,1.2388129234313965
+931,amazon,3,2.0,"Rating: 2 or 3 (The user seems frustrated with the game crashing and having to start over, which suggests a lower rating.)",True,3.5104522705078125
+932,amazon,1,1.0,Rating: 1,True,1.284665822982788
+933,amazon,1,1.0,Rating: 1,True,1.2327756881713867
+934,amazon,5,5.0,Rating: 5,True,1.2464609146118164
+935,amazon,4,3.0,Rating: 3.5,True,1.4063782691955566
+936,amazon,5,5.0,Rating: 5,True,1.233775615692139
+937,amazon,5,4.0,"Rating: 4.5 (The user expresses strong affection for the album and the artist, but also mentions some inconvenience in finding the album in the desired format, which might slightly lower the rating.)",True,5.295828819274902
+938,amazon,5,4.0,Rating: 4,True,1.2198162078857422
+939,amazon,1,1.0,"Rating: 1 or 2 (The user is clearly dissatisfied with the product due to the missing activator, which is a crucial component for a manicure. The positive comments about the sturdy bottles and larger d",True,5.693840265274048
+940,amazon,5,5.0,Rating: 5,True,1.6561074256896973
+941,amazon,1,1.0,Rating: 1,True,1.227811574935913
+942,amazon,5,5.0,Rating: 5,True,1.2365269660949707
+943,amazon,4,3.0,Rating: 3,True,1.217296838760376
+944,amazon,5,4.0,"Rating: 4 (Assuming the user is satisfied that they found an eyeliner that does not smear, but the review does not indicate a perfect 5-star rating as it does not express extreme delight or praise)",True,5.056479692459106
+945,amazon,5,4.0,Rating: 4,True,1.2339608669281006
+946,amazon,4,3.0,"Rating: 3.5 (The user seems satisfied with the caps they received, but there was a discrepancy with the description, which may have slightly affected their overall satisfaction.)",True,4.192400693893433
+947,amazon,5,5.0,Rating: 5,True,1.2611334323883057
+948,amazon,4,4.0,Rating: 4.5,True,1.439326286315918
+949,amazon,4,4.0,Rating: 4.5,True,1.4139928817749023
+950,amazon,5,4.0,Rating: 4,True,1.261847734451294
+951,amazon,5,4.0,Rating: 4,True,1.2583374977111816
+952,amazon,5,5.0,Rating: 5,True,1.2286996841430664
+953,amazon,5,4.0,Rating: 4,True,1.2330451011657717
+954,amazon,5,4.0,Rating: 4.5,True,1.448958396911621
+955,amazon,5,5.0,Rating: 5,True,1.262739181518555
+956,amazon,5,4.0,Rating: 4,True,2.029493570327759
+957,amazon,5,4.0,"Rating: 4.5 (The reviewer seems to enjoy the game, comparing it favorably to Gun Crafter and Pokemon games, suggesting a high rating.)",True,3.9231116771698
+958,amazon,5,5.0,Rating: 5,True,10.39470100402832
+959,amazon,5,4.0,"Rating: 4 (Assuming the user is likely satisfied with their purchase, intending to make their own vape juice, indicating a positive sentiment towards the product)",True,3.875211477279663
+960,amazon,5,5.0,Rating: 5,True,1.221379280090332
+961,amazon,5,4.0,Rating: 4,True,1.230764389038086
+962,amazon,5,5.0,Rating: 5,True,1.2374205589294434
+963,amazon,4,4.0,Rating: 4.5 (Assuming the user appreciates music from the 60s and finds the presentation by Murray the K enjoyable),True,3.526414155960083
+964,amazon,4,4.0,Rating: 4,True,1.2415084838867188
+965,amazon,5,5.0,Rating: 5,True,2.892771482467652
+966,amazon,5,5.0,Rating: 5,True,1.2621581554412842
+967,amazon,5,5.0,Rating: 5,True,1.282148838043213
+968,amazon,5,5.0,Rating: 5,True,1.6246137619018557
+969,amazon,5,5.0,Rating: 5,True,2.0707485675811768
+970,amazon,1,1.0,Rating: 1,True,1.2366585731506348
+971,amazon,5,5.0,Rating: 5,True,1.2857232093811035
+972,amazon,5,4.0,Rating: 4.5,True,1.444943904876709
+973,amazon,1,4.0,"Rating: 4 (The user seems to appreciate the product's quality but is not satisfied with the scent, suggesting a slightly lower rating than they would have given if the scent was to their liking)",True,4.594105005264282
+974,amazon,1,1.0,Rating: 1 or 2 (indicating a poor experience with the service),True,2.367856025695801
+975,amazon,5,4.0,"Rating: 4 or 5 (since the user mentions they love the Moody Blues and would recommend it, indicating a positive experience)",True,3.5690510272979736
+976,amazon,5,4.0,"Rating: 4 (Assuming the user is satisfied with the gloves, but the UV protection aspect is unclear)",True,2.9957399368286133
+977,amazon,5,5.0,Rating: 5,True,1.2203693389892578
+978,amazon,5,4.0,Rating: 4,True,1.2545511722564695
+979,amazon,3,5.0,Rating: 5,True,1.2230286598205566
+980,amazon,5,4.0,Rating: 4.5,True,1.7924373149871826
+981,amazon,5,4.0,"Rating: 4.5 (Assuming the user is generally pleased with the packaging and the bands mentioned, but the exact rating can't be definitively determined from this brief review.)",True,4.231228113174439
+982,amazon,2,1.0,Rating: 1 or 2,True,1.4842793941497805
+983,amazon,2,4.0,Rating: 4,True,1.6708412170410156
+984,amazon,5,5.0,Rating: 5,True,1.224949598312378
+985,amazon,5,4.0,Rating: 4.5,True,1.4263765811920166
+986,amazon,1,1.0,"Rating: 1 or 2 (The user seems dissatisfied with the product's delivery and appearance, which is not as expected, indicating a low rating)",True,3.8853507041931152
+987,amazon,5,5.0,Rating: 5,True,1.2510716915130615
+988,amazon,5,5.0,Rating: 5,True,1.2212190628051758
+989,amazon,1,3.0,"Rating: 3 (The user seems to imply that the product is not satisfactory compared to another product, which suggests a lower rating)",True,3.329073429107666
+990,amazon,3,1.0,Rating: 1 or 2,True,1.5449988842010498
+991,amazon,5,4.0,Rating: 4,True,1.2285983562469482
+992,amazon,5,5.0,Rating: 5,True,1.235705852508545
+993,amazon,5,4.0,Rating: 4,True,1.2343721389770508
+994,amazon,5,4.0,Rating: 4,True,1.217390775680542
+995,amazon,4,3.0,Rating: 3.5,True,1.797469139099121
+996,amazon,5,5.0,Rating: 5,True,1.6226296424865725
+997,amazon,3,4.0,Rating: 4,True,1.616959571838379
+998,amazon,4,3.0,"Rating: 3.5 (The user seems to have a positive memory of the product but mentions a difficulty, which could suggest a slight dissatisfaction, leading to a rating around 3.5)",True,4.6690638065338135
+999,amazon,5,4.0,Rating: 4.5,True,1.442220687866211
+1000,amazon,3,3.0,Rating: 3,True,1.6173095703125
+1001,amazon,5,4.0,Rating: 4,True,1.6156365871429443
+1002,amazon,2,2.0,"Rating: 2 or 3 (The user seems to have a good understanding of the product's concept but expresses significant issues with its usability, particularly on cell detection, which suggests a lower rating.",True,4.734751224517822
+1003,amazon,5,5.0,Rating: 5,True,1.2212934494018557
+1004,amazon,5,5.0,Rating: 5,True,1.2230541706085205
+1005,amazon,5,5.0,Rating: 5,True,1.2204232215881348
+1006,amazon,5,5.0,Rating: 5,True,9.061035871505736
+1007,amazon,5,4.0,Rating: 4,True,1.2523863315582275
+1008,amazon,3,4.0,Rating: 4.5,True,1.440448760986328
+1009,amazon,4,4.0,Rating: 4,True,2.4804575443267822
+1010,amazon,5,4.0,Rating: 4,True,1.61328387260437
+1011,amazon,4,4.0,Rating: 4,True,1.214517593383789
+1012,amazon,1,1.0,Rating: 1,True,1.278043270111084
+1013,amazon,5,4.0,Rating: 4,True,1.22503662109375
+1014,amazon,5,4.0,"Rating: 4 or 5 (since the user finds it great and would recommend it, suggesting a positive experience)",True,2.9949233531951904
+1015,amazon,5,3.0,Rating: 3,True,1.2163939476013184
+1016,amazon,1,2.0,"Rating: 2 or 3 (The user seems to have had a negative experience, but the review is not extremely negative, so a rating of 2 or 3 seems plausible.)",True,4.394431829452515
+1017,amazon,5,5.0,Rating: 5,True,1.2405333518981934
+1018,amazon,5,5.0,Rating: 5,True,1.2739965915679932
+1019,amazon,3,3.0,Rating: 3.5,True,1.7792026996612549
+1020,amazon,1,1.0,Rating: 1 or 2 (indicating dissatisfaction with the product or service),True,2.591601848602295
+1021,amazon,5,4.0,Rating: 4.5,True,1.820093870162964
+1022,amazon,5,5.0,Rating: 5,True,1.5932466983795166
+1023,amazon,5,5.0,Rating: 5,True,1.2380411624908447
+1024,amazon,4,2.0,"Rating: 2 or 3 (The review mentions a negative experience due to the presence of a baby cousin, and the use of words like ""fun"" and ""brat"" suggest a mixed experience, but the mention of spitting and",True,5.689117193222046
+1025,amazon,1,1.0,"Rating: 1 or 2 (The user seems to have experienced a significant issue with the app not requiring authentication, which is likely to have negatively impacted their experience)",True,4.073204755783081
+1026,amazon,4,5.0,Rating: 5,True,1.243354320526123
+1027,amazon,5,5.0,Rating: 5,True,1.2438669204711914
+1028,amazon,5,5.0,Rating: 5,True,1.242203950881958
+1029,amazon,3,2.0,Rating: 2 or 3 (leaning more towards 3),True,3.025753259658813
+1030,amazon,1,1.0,Rating: 1 or 2 (indicating dissatisfaction due to the game not opening after the update on their device),True,3.250697612762451
+1031,amazon,5,5.0,Rating: 5,True,1.237232685089111
+1032,amazon,5,5.0,Rating: 5,True,1.2221112251281738
+1033,amazon,5,5.0,Rating: 5,True,1.611502170562744
+1034,amazon,3,4.0,Rating: 4,True,2.057579517364502
+1035,amazon,5,5.0,Rating: 5,True,1.2625765800476074
+1036,amazon,3,2.0,Rating: 2,True,2.0183441638946533
+1037,amazon,3,2.0,"Rating: 2 or 3 (The review suggests a significant issue with the product, possibly a scratch or repeat issue on the ""sing sing sing"" side, which indicates a lower rating)",True,4.358597040176392
+1038,amazon,5,4.0,Rating: 4,True,1.2279984951019287
+1039,amazon,5,5.0,Rating: 5,True,2.0876693725585938
+1040,amazon,5,5.0,Rating: 5,True,1.2315778732299805
+1041,amazon,4,4.0,Rating: 4,True,3.810515403747559
+1042,amazon,5,5.0,Rating: 5,True,5.072991609573364
+1043,amazon,1,1.0,Rating: 1,True,1.2378451824188232
+1044,amazon,4,4.0,Rating: 4,True,1.655451774597168
+1045,amazon,3,3.0,Rating: 3,True,1.2308039665222168
+1046,amazon,5,5.0,Rating: 5,True,1.2351720333099363
+1047,amazon,4,4.0,Rating: 4,True,1.2735137939453125
+1048,amazon,1,1.0,Rating: 1 or 2 (indicating a very poor experience),True,2.1862447261810303
+1049,amazon,5,4.0,"Rating: 4 or 5 (since the product was recommended by a podiatrist and is good, it suggests a positive experience, but without more specific details, it's hard to be precise)",True,4.576125621795654
+1050,amazon,5,4.0,Rating: 4,True,5.077876329421997
+1051,amazon,5,4.0,Rating: 4.5 (Assuming the user is expressing a positive sentiment towards the movie they watched),True,2.895992517471313
+1052,amazon,5,4.0,Rating: 4,True,1.2168467044830322
+1053,amazon,5,5.0,Rating: 5,True,1.2234647274017334
+1054,amazon,1,1.0,Rating: 1,True,1.6494536399841309
+1055,amazon,3,3.0,Rating: 3,True,1.2329528331756592
+1056,amazon,5,4.0,Rating: 4.5,True,1.41796875
+1057,amazon,5,5.0,Rating: 5,True,1.2584967613220217
+1058,amazon,5,5.0,Rating: 5,True,1.2729973793029783
+1059,amazon,5,4.0,Rating: 4,True,1.6074481010437012
+1060,amazon,5,4.0,Rating: 4,True,1.2355163097381592
+1061,amazon,4,4.0,Rating: 4,True,3.7740495204925537
+1062,amazon,5,5.0,Rating: 5,True,1.6567330360412598
+1063,amazon,5,5.0,Rating: 5,True,1.2843420505523682
+1064,amazon,5,5.0,Rating: 5,True,1.2210352420806885
+1065,amazon,5,5.0,Rating: 5,True,1.2827856540679932
+1066,amazon,3,3.0,Rating: 3,True,1.287261724472046
+1067,amazon,5,4.0,Rating: 4.5,True,1.4139010906219482
+1068,amazon,4,4.0,Rating: 4,True,1.23722505569458
+1069,amazon,4,4.0,Rating: 4,True,1.258230686187744
+1070,amazon,5,5.0,Rating: 5,True,1.6542906761169434
+1071,amazon,1,1.0,Rating: 1 or 2 (very dissatisfied),True,2.023231267929077
+1072,amazon,1,2.0,Rating: 2,True,1.2814204692840576
+1073,amazon,5,5.0,Rating: 5,True,1.6087267398834229
+1074,amazon,5,5.0,Rating: 5,True,1.219829559326172
+1075,amazon,5,5.0,Rating: 5,True,2.8671135902404785
+1076,amazon,5,5.0,Rating: 5,True,1.2365078926086426
+1077,amazon,5,4.0,Rating: 4.5,True,1.4639437198638916
+1078,amazon,5,5.0,Rating: 5,True,1.245633602142334
+1079,amazon,1,1.0,Rating: 1,True,1.2197258472442627
+1080,amazon,5,5.0,Rating: 5,True,1.2169876098632812
+1081,amazon,5,4.0,"Rating: 4 (Assuming ""works well"" implies a positive experience, but the specifics of the review are not detailed enough to accurately predict a 5-star rating)",True,4.132803678512573
+1082,amazon,5,3.0,"Rating: 3.5 (This rating is an approximation based on the positive sentiment expressed towards the mushrooms, but the lack of specific details about the quality, taste, or preparation of the mushrooms",True,5.204532623291016
+1083,amazon,5,4.0,"Rating: 4.5 (Assuming the user is satisfied with the quality but not fond of the closure, which might slightly lower their overall rating)",True,3.608982801437378
+1084,amazon,5,5.0,Rating: 5,True,2.4862186908721924
+1085,amazon,5,4.0,Rating: 4.5,True,1.4424314498901367
+1086,amazon,1,1.0,Rating: 1,True,2.418124198913574
+1087,amazon,1,1.0,Rating: 1,True,1.6145713329315186
+1088,amazon,5,5.0,Rating: 5,True,1.2177929878234863
+1089,amazon,5,5.0,Rating: 5,True,1.2381558418273926
+1090,amazon,4,5.0,Rating: 5,True,1.2573521137237549
+1091,amazon,4,4.0,Rating: 4,True,1.2868282794952393
+1092,amazon,5,,"I'm sorry for any inconvenience, but the review provided does not contain any textual content that can be used to predict a rating. The review consists only of a video ID, which does not provide any i",False,5.247469186782837
+1093,amazon,5,4.0,Rating: 4,True,1.2258203029632568
+1094,amazon,5,4.0,"Rating: 4.5 (The user seems to appreciate the educational value of the content and expresses concern about the lack of historical knowledge in society, indicating a positive experience with the conten",True,5.309383869171143
+1095,amazon,5,5.0,Rating: 5,True,1.2934861183166504
+1096,amazon,1,2.0,Rating: 2,True,1.2663519382476809
+1097,amazon,5,5.0,Rating: 5,True,1.648688793182373
+1098,amazon,5,5.0,Rating: 5,True,1.264643907546997
+1099,amazon,5,5.0,Rating: 5,True,1.2189335823059082
+1100,amazon,1,1.0,Rating: 1 or 2 (indicating dissatisfaction with the product and the misleading label),True,3.2531869411468506
+1101,amazon,5,5.0,Rating: 5,True,1.290046453475952
+1102,amazon,5,4.0,Rating: 4,True,1.21958589553833
+1103,amazon,5,4.0,Rating: 4.5,True,1.8269784450531008
+1104,amazon,5,5.0,Rating: 5,True,2.091721296310425
+1105,amazon,5,4.0,Rating: 4,True,1.2634479999542236
+1106,amazon,4,4.0,Rating: 4,True,1.6127560138702393
+1107,amazon,4,4.0,Rating: 4,True,1.2226064205169678
+1108,amazon,5,5.0,Rating: 5,True,1.224231481552124
+1109,amazon,5,5.0,Rating: 5,True,1.2246050834655762
+1110,amazon,5,4.0,"Rating: 4 or 5 (The user seems to be satisfied with the app's performance in helping them sleep, indicating a positive experience, but the exact rating cannot be definitively predicted without more sp",True,4.765265941619873
+1111,amazon,5,4.0,Rating: 4.5,True,6.95444393157959
+1112,amazon,5,4.0,Rating: 4,True,1.277214288711548
+1113,amazon,5,5.0,Rating: 5,True,1.2233517169952393
+1114,amazon,5,5.0,Rating: 5,True,1.227505445480347
+1115,amazon,3,2.0,Rating: 2,True,1.611405849456787
+1116,amazon,5,5.0,Rating: 5,True,1.2890920639038086
+1117,amazon,5,4.0,"Rating: 4 or 5 (The reviewer seems satisfied with the product and the condition, but the specific numerical rating is not provided in the review.)",True,3.7159054279327393
+1118,amazon,5,5.0,Rating: 5,True,2.8726773262023926
+1119,amazon,5,5.0,Rating: 5,True,1.2834177017211914
+1120,amazon,5,4.0,Rating: 4.5,True,4.364192724227905
+1121,amazon,3,2.0,"Rating: 2 or 3 (The user seems to indicate that the item is cheap, which could suggest a lower rating, and they also mention they would get a better one if they had to do it all over again, which impl",True,5.218733549118042
+1122,amazon,5,4.0,Rating: 4,True,1.2515830993652344
+1123,amazon,5,5.0,Rating: 5,True,1.2328016757965088
+1124,amazon,5,4.0,Rating: 4.5,True,1.3967602252960205
+1125,amazon,5,3.0,Rating: 3,True,1.2384190559387207
+1126,amazon,1,1.0,Rating: 1,True,1.2414073944091797
+1127,amazon,5,4.0,Rating: 4.5,True,1.3941762447357178
+1128,amazon,5,5.0,Rating: 5,True,1.2252295017242432
+1129,amazon,5,4.0,"Rating: 4 or 5 (The review suggests a positive sentiment, but a specific number wasn't mentioned, so I can't be certain. However, ""great"" often implies a rating of 4 or 5.)",True,5.193174600601196
+1130,amazon,5,5.0,Rating: 5,True,1.291173219680786
+1131,amazon,3,3.0,Rating: 3.5,True,1.395576000213623
+1132,amazon,5,5.0,Rating: 5,True,1.2532124519348145
+1133,amazon,5,5.0,Rating: 5,True,1.231983661651611
+1134,amazon,4,4.0,Rating: 4.5,True,2.2162961959838867
+1135,amazon,5,4.0,"Rating: 4 (Assuming the user is satisfied with the product or service overall, but the slow upload speed is a significant drawback)",True,3.4377105236053467
+1136,amazon,3,3.0,Rating: 3,True,1.2185935974121094
+1137,amazon,2,3.0,Rating: 3,True,1.2390711307525637
+1138,amazon,5,5.0,Rating: 5,True,1.228653907775879
+1139,amazon,5,5.0,Rating: 5,True,1.6375503540039062
+1140,amazon,5,5.0,Rating: 5,True,1.2641348838806152
+1141,amazon,3,3.0,Rating: 3,True,1.2495296001434326
+1142,amazon,5,4.0,"Rating: 4 or 5 (The reviewer expresses a positive sentiment towards the music, suggesting a high rating)",True,3.084035396575928
+1143,amazon,5,4.0,Rating: 4,True,1.2271246910095217
+1144,amazon,3,3.0,Rating: 3.5,True,2.2368297576904297
+1145,amazon,5,5.0,Rating: 5,True,1.6262075901031494
+1146,amazon,5,4.0,Rating: 4.5,True,2.2171809673309326
+1147,amazon,5,5.0,Rating: 5,True,1.2632648944854736
+1148,amazon,5,5.0,Rating: 5,True,2.8611507415771484
+1149,amazon,5,4.0,Rating: 4,True,1.236666917800903
+1150,amazon,5,4.0,"Rating: 4.5 (The user expresses a strong positive sentiment towards the CD, but there is a minor inconvenience with the shipping, which slightly lowers the overall rating.)",True,4.710544586181641
+1151,amazon,5,5.0,Rating: 5,True,1.5902996063232422
+1152,amazon,4,4.0,Rating: 4.5,True,1.4107213020324707
+1153,amazon,5,4.0,Rating: 4,True,1.2336955070495603
+1154,amazon,4,3.0,Rating: 3,True,1.2339882850646973
+1155,amazon,5,5.0,Rating: 5,True,8.164708137512207
+1156,amazon,1,2.0,"Rating: 2 or 3 (The user seems to be expressing dissatisfaction with the size of the item and the fact that they need to heat it, which could indicate a lower rating)",True,4.486494779586792
+1157,amazon,5,4.0,Rating: 4.5,True,1.772526502609253
+1158,amazon,5,5.0,Rating: 5,True,1.643345594406128
+1159,amazon,5,4.0,Rating: 4,True,1.2211177349090576
+1160,amazon,4,4.0,Rating: 4,True,2.0357987880706787
+1161,amazon,5,4.0,Rating: 4,True,1.2183635234832764
+1162,amazon,5,5.0,Rating: 5,True,1.5926363468170166
+1163,amazon,5,4.0,Rating: 4.5,True,3.480894088745117
+1164,amazon,5,4.0,Rating: 4.5,True,1.4119808673858645
+1165,amazon,5,4.0,Rating: 4.5,True,1.7878942489624023
+1166,amazon,2,1.0,Rating: 1 or 2,True,1.5105822086334229
+1167,amazon,5,4.0,Rating: 4.5,True,1.452108383178711
+1168,amazon,5,4.0,Rating: 4.5,True,1.3917112350463867
+1169,amazon,5,5.0,Rating: 5,True,1.258624792098999
+1170,amazon,4,4.0,Rating: 4,True,1.6542418003082275
+1171,amazon,5,5.0,Rating: 5,True,1.284346103668213
+1172,amazon,4,4.0,"Rating: 4.5 (The user seems to appreciate the album, acknowledging its age but still finding it remarkable, suggesting a high rating)",True,3.948582172393799
+1173,amazon,3,4.0,Rating: 4,True,1.2740538120269775
+1174,amazon,4,4.0,Rating: 4.5,True,2.668179512023926
+1175,amazon,3,3.0,Rating: 3,True,1.2242403030395508
+1176,amazon,4,4.0,Rating: 4,True,1.2888319492340088
+1177,amazon,5,5.0,Rating: 5,True,1.2800159454345703
+1178,amazon,5,5.0,Rating: 5,True,1.2605705261230469
+1179,amazon,5,4.0,Rating: 4,True,1.249537229537964
+1180,amazon,4,1.0,Rating: 1,True,1.228816270828247
+1181,amazon,5,4.0,"Rating: 4 or 5 (The user seems very satisfied with the product, praising its suitability for dry or sensitive skin, lack of breakouts, and absence of white cast.)",True,4.345863103866577
+1182,amazon,4,3.0,Rating: 3.5,True,1.4561634063720703
+1183,amazon,5,4.0,Rating: 4,True,1.285627841949463
+1184,amazon,3,3.0,Rating: 3,True,1.2573041915893557
+1185,amazon,1,2.0,Rating: 2,True,1.2360174655914309
+1186,amazon,5,5.0,Rating: 5,True,1.6115713119506836
+1187,amazon,5,5.0,Rating: 5,True,3.3373279571533203
+1188,amazon,5,4.0,Rating: 4,True,1.666980266571045
+1189,amazon,5,5.0,Rating: 5,True,1.235504388809204
+1190,amazon,1,2.0,Rating: 2 or 3 (leaning towards 2),True,2.1201095581054688
+1191,amazon,4,4.0,Rating: 4,True,1.2480785846710205
+1192,amazon,4,4.0,Rating: 4,True,1.609130859375
+1193,amazon,5,4.0,Rating: 4.5,True,1.445525884628296
+1194,amazon,2,1.0,Rating: 1,True,1.624382734298706
+1195,amazon,5,5.0,Rating: 5,True,1.2360634803771973
+1196,amazon,1,1.0,Rating: 1,True,1.2844374179840088
+1197,amazon,1,2.0,Rating: 2,True,1.6717841625213623
+1198,amazon,1,1.0,Rating: 1,True,1.6035277843475342
+1199,amazon,4,5.0,Rating: 5,True,1.244596242904663
+1200,amazon,3,2.0,"Rating: 2 or 3 (The user seems to have a positive attitude towards the music being Zappa's, but the poor sound quality significantly impacts their overall experience, suggesting a lower rating.)",True,4.564031600952148
+1201,amazon,1,1.0,Rating: 1,True,1.6176979541778564
+1202,amazon,1,1.0,Rating: 1 or 2,True,1.5304005146026611
+1203,amazon,5,4.0,Rating: 4,True,1.2384188175201416
+1204,amazon,5,4.0,Rating: 4 (Assuming the user is expressing satisfaction with the product working well on their Fire Stick),True,2.9804487228393555
+1205,amazon,5,5.0,Rating: 5,True,1.262901782989502
+1206,amazon,4,4.0,Rating: 4,True,1.2512052059173584
+1207,amazon,5,5.0,Rating: 5,True,1.2349629402160645
+1208,amazon,5,5.0,Rating: 5,True,1.2490520477294922
+1209,amazon,1,1.0,Rating: 1,True,1.6674787998199463
+1210,amazon,5,3.0,Rating: 3.5,True,1.460789442062378
+1211,amazon,2,4.0,Rating: 4,True,1.2255380153656006
+1212,amazon,5,4.0,Rating: 4.5,True,1.4363737106323242
+1213,amazon,5,5.0,Rating: 5,True,1.6177818775177002
+1214,amazon,5,4.0,Rating: 4,True,1.2276761531829834
+1215,amazon,5,5.0,Rating: 5,True,1.2582008838653564
+1216,amazon,5,4.0,Rating: 4.5,True,1.4233300685882568
+1217,amazon,2,2.0,"Rating: 2 or 3 (The user seems to have experienced issues with their orders, such as missing items and damaged products, which suggests a lower rating.)",True,3.826181411743164
+1218,amazon,5,4.0,Rating: 4,True,1.2479462623596191
+1219,amazon,5,5.0,Rating: 5,True,1.229858636856079
+1220,amazon,5,5.0,Rating: 5,True,4.134018421173096
+1221,amazon,5,5.0,Rating: 5,True,1.216299533843994
+1222,amazon,5,5.0,Rating: 5,True,1.22599458694458
+1223,amazon,5,4.0,Rating: 4.5,True,1.4140853881835938
+1224,amazon,1,1.0,Rating: 1 or 2 (indicating dissatisfaction with the update and the lack of resolution to their complaint),True,3.1084742546081543
+1225,amazon,1,1.0,Rating: 1,True,1.6149356365203855
+1226,amazon,1,2.0,Rating: 2,True,1.219773769378662
+1227,amazon,5,4.0,Rating: 4,True,1.230849027633667
+1228,amazon,5,4.0,Rating: 4.5,True,3.9605207443237305
+1229,amazon,5,4.0,Rating: 4,True,1.2259573936462402
+1230,amazon,3,3.0,"Rating: 3.5 (Assuming the user rates based on the overall enjoyment of the music, acknowledging the quality issues with the disc)",True,3.679234743118286
+1231,amazon,5,4.0,Rating: 4.5,True,1.415992259979248
+1232,amazon,5,4.0,Rating: 4.5,True,1.4181149005889893
+1233,amazon,5,5.0,Rating: 5,True,1.231433629989624
+1234,amazon,5,5.0,Rating: 5,True,2.0930182933807373
+1235,amazon,4,5.0,Rating: 5,True,4.1578404903411865
+1236,amazon,5,5.0,Rating: 5,True,1.241945505142212
+1237,amazon,1,1.0,Rating: 1,True,1.2230889797210691
+1238,amazon,5,4.0,Rating: 4,True,1.2285585403442385
+1239,amazon,5,5.0,Rating: 5,True,1.2175683975219729
+1240,amazon,4,4.0,Rating: 4.5,True,1.450902223587036
+1241,amazon,3,3.0,Rating: 3.5,True,1.843312740325928
+1242,amazon,5,4.0,Rating: 4.5,True,1.438948392868042
+1243,amazon,5,5.0,Rating: 5,True,1.6549313068389893
+1244,amazon,4,4.0,Rating: 4,True,1.24932599067688
+1245,amazon,5,5.0,Rating: 5,True,1.2564795017242432
+1246,amazon,5,5.0,Rating: 5,True,1.66131854057312
+1247,amazon,5,4.0,Rating: 4,True,1.2254161834716797
+1248,amazon,5,5.0,"Rating: 5 (assuming the user is expressing positive sentiment towards the game they are currently playing, and expressing hope for future installments)",True,3.615347862243652
+1249,amazon,5,4.0,Rating: 4,True,1.594071388244629
+1250,amazon,4,4.0,Rating: 4,True,1.2391023635864258
+1251,amazon,5,4.0,Rating: 4.5,True,1.409271001815796
+1252,amazon,5,5.0,Rating: 5,True,1.2591464519500732
+1253,amazon,4,4.0,Rating: 4,True,1.2637825012207031
+1254,amazon,1,2.0,Rating: 2,True,2.469943046569824
+1255,amazon,5,5.0,Rating: 5,True,1.6151535511016846
+1256,amazon,5,4.0,Rating: 4.5,True,1.463670015335083
+1257,amazon,1,1.0,Rating: 1 or 2,True,1.4916377067565918
+1258,amazon,5,4.0,Rating: 4,True,1.2205431461334229
+1259,amazon,4,4.0,Rating: 4.5,True,1.4119031429290771
+1260,amazon,4,3.0,Rating: 3.5,True,1.441362380981445
+1261,amazon,5,5.0,Rating: 5,True,1.2574408054351809
+1262,amazon,5,4.0,Rating: 4,True,1.648606777191162
+1263,amazon,4,4.0,"Rating: 4 (Assuming ""sasy to use"" indicates ease of use and ""small"" is a positive, but ""congenital"" is ambiguous and could be interpreted as a negative, so the overall sentiment seems positive but not",True,5.199199199676514
+1264,amazon,5,4.0,Rating: 4.5,True,1.421111822128296
+1265,amazon,2,2.0,Rating: 2,True,1.2448151111602783
+1266,amazon,3,3.0,Rating: 3.5,True,1.7791831493377686
+1267,amazon,5,4.0,Rating: 4,True,1.2200987339019775
+1268,amazon,5,4.0,Rating: 4.5,True,1.4590520858764648
+1269,amazon,5,4.0,Rating: 4.5,True,1.435037612915039
+1270,amazon,5,3.0,Rating: 3,True,1.224174976348877
+1271,amazon,1,1.0,Rating: 1,True,1.2476365566253662
+1272,amazon,5,5.0,Rating: 5,True,1.2197957038879397
+1273,amazon,5,5.0,Rating: 5,True,1.2621333599090576
+1274,amazon,4,4.0,Rating: 4,True,2.5074002742767334
+1275,amazon,4,4.0,Rating: 4,True,1.2364821434020996
+1276,amazon,4,3.0,Rating: 3.5,True,2.611187219619751
+1277,amazon,1,1.0,Rating: 1,True,1.2822599411010742
+1278,amazon,5,5.0,Rating: 5,True,1.2611682415008545
+1279,amazon,4,2.0,Rating: 2,True,1.2339389324188232
+1280,amazon,5,4.0,Rating: 4,True,1.2202463150024414
+1281,amazon,4,4.0,Rating: 4,True,1.2354307174682615
+1282,amazon,1,1.0,"Rating: 1 or 2 (The review suggests a significant issue with the product's condition upon arrival, which is likely to result in a low rating.)",True,3.799582481384277
+1283,amazon,3,4.0,Rating: 4,True,1.2430222034454346
+1284,amazon,5,4.0,Rating: 4.5,True,1.4335854053497314
+1285,amazon,5,1.0,Rating: 1,True,1.598799228668213
+1286,amazon,5,4.0,Rating: 4.5,True,1.4045586585998535
+1287,amazon,5,4.0,Rating: 4.5 (Assuming the user is satisfied with expanding their language-diverse collection),True,2.8545238971710205
+1288,amazon,5,5.0,Rating: 5,True,1.6485862731933594
+1289,amazon,1,1.0,Rating: 1,True,1.2501964569091797
+1290,amazon,5,5.0,Rating: 5,True,1.274444341659546
+1291,amazon,5,5.0,Rating: 5,True,1.6632282733917236
+1292,amazon,4,4.0,Rating: 4.5,True,2.185001373291016
+1293,amazon,5,4.0,Rating: 4,True,1.2306301593780518
+1294,amazon,5,4.0,Rating: 4,True,1.2396628856658936
+1295,amazon,5,5.0,Rating: 5,True,1.2239975929260254
+1296,amazon,1,1.0,Rating: 1,True,1.2511463165283203
+1297,amazon,1,2.0,Rating: 2 or 3 (indicating dissatisfaction with the product due to the issue mentioned),True,2.8201887607574463
+1298,amazon,5,4.0,Rating: 4,True,1.2203483581542969
+1299,amazon,4,4.0,Rating: 4,True,1.2166640758514404
+1300,amazon,5,4.0,Rating: 4.5,True,1.4606707096099854
+1301,amazon,5,4.0,Rating: 4.5 (Assuming the user is satisfied with the ability to cast from their Android device to FireTV),True,3.170591115951538
+1302,amazon,1,1.0,Rating: 1,True,1.6144535541534424
+1303,amazon,1,1.0,Rating: 1,True,1.281031370162964
+1304,amazon,5,4.0,Rating: 4,True,1.262209415435791
+1305,amazon,4,3.0,Rating: 3.5,True,1.8258001804351809
+1306,amazon,5,4.0,Rating: 4.5,True,1.4336912631988523
+1307,amazon,5,5.0,Rating: 5,True,1.2400553226470947
+1308,amazon,5,5.0,Rating: 5,True,1.5970985889434814
+1309,amazon,5,4.0,Rating: 4,True,1.2207927703857422
+1310,amazon,4,3.0,Rating: 3,True,1.2489914894104004
+1311,amazon,5,5.0,Rating: 5,True,3.6960816383361816
+1312,amazon,4,4.0,"Rating: 4 or 5 (The reviewer seems to have had a positive experience, but the exact rating isn't specified in the text)",True,3.648754596710205
+1313,amazon,1,1.0,Rating: 1,True,2.9579198360443115
+1314,amazon,1,1.0,Rating: 1,True,1.2320313453674316
+1315,amazon,4,5.0,Rating: 5,True,2.4676413536071777
+1316,amazon,5,4.0,"Rating: 4 (Assuming the user is satisfied with the color being the same as in the picture, but the review does not provide specific details about other aspects of the product, so a 4 is a general posi",True,5.021787405014038
+1317,amazon,5,4.0,Rating: 4,True,1.2190229892730713
+1318,amazon,1,1.0,"Rating: 1 or 2 (The review suggests that the user found the game unengaging, easy, and not particularly enjoyable, which indicates a low rating.)",True,3.969697952270508
+1319,amazon,5,4.0,"Rating: 4 (Assuming the review indicates a positive experience with good practice, but the language used is somewhat neutral, so a 4 seems appropriate.)",True,3.697432279586792
+1320,amazon,5,5.0,Rating: 5,True,1.6653437614440918
+1321,amazon,5,4.0,Rating: 4.5,True,1.4389870166778564
+1322,amazon,3,3.0,Rating: 3,True,1.2420217990875244
+1323,amazon,4,4.0,Rating: 4,True,1.221954107284546
+1324,amazon,5,4.0,"Rating: 4.5 (The user seems to have a strong emotional connection with the album, indicating a high level of enjoyment and appreciation, which suggests a rating of 4.5 or higher.)",True,5.060273170471191
+1325,amazon,5,4.0,Rating: 4.5,True,1.4210031032562256
+1326,amazon,4,4.0,Rating: 4,True,1.230999231338501
+1327,amazon,5,5.0,Rating: 5,True,1.6540193557739258
+1328,amazon,5,5.0,"Rating: 5 (The user seems to express positive sentiment towards the product, but the specifics are not detailed enough to determine an exact rating. A 5 is an assumption based on the positive tone and",True,5.225336790084839
+1329,amazon,4,3.0,"Rating: 3.5 (The user seems to appreciate the fast shipping and intact packaging, but expresses dissatisfaction with the quality of narration by Jim Broadbent compared to Stephen Fry, and mentions iss",True,5.650312900543213
+1330,amazon,4,4.0,Rating: 4,True,1.2623510360717771
+1331,amazon,3,4.0,Rating: 4,True,1.244296312332153
+1332,amazon,2,2.0,"Rating: 2 or 3 (The user seems to have a significant issue with the app functionality, which may have led to a lower rating. However, the love for the puzzles could potentially push the rating slightl",True,5.432401418685913
+1333,amazon,3,3.0,Rating: 3,True,1.2328860759735107
+1334,amazon,3,2.0,Rating: 2,True,1.2785394191741943
+1335,amazon,5,4.0,"Rating: 4 or 5 (since the user seems to have enjoyed the album, implying a positive rating)",True,2.9824814796447754
+1336,amazon,5,5.0,Rating: 5,True,1.2810020446777344
+1337,amazon,5,5.0,Rating: 5,True,1.2691428661346436
+1338,amazon,5,4.0,Rating: 4.5,True,1.4277658462524414
+1339,amazon,4,3.0,Rating: 3,True,1.247725486755371
+1340,amazon,5,5.0,Rating: 5,True,1.260702133178711
+1341,amazon,4,4.0,"Rating: 4 or 5 (The review mentions enjoyment, recommendation, and finding it challenging, which are generally positive indicators of a high rating.)",True,3.8113863468170166
+1342,amazon,5,5.0,Rating: 5,True,1.2180609703063965
+1343,amazon,5,4.0,Rating: 4,True,1.2242929935455322
+1344,amazon,5,5.0,Rating: 5,True,1.2412419319152832
+1345,amazon,5,4.0,Rating: 4,True,1.2179253101348877
+1346,amazon,5,5.0,Rating: 5,True,2.095339775085449
+1347,amazon,5,4.0,Rating: 4.5,True,1.443454027175903
+1348,amazon,5,4.0,Rating: 4,True,1.2188434600830078
+1349,amazon,5,5.0,Rating: 5,True,1.2623329162597656
+1350,amazon,5,4.0,"Rating: 4.5 (Assuming the user is generally positive about the product, but the review does not provide specific numerical values for comfort or price, so a precise rating cannot be determined.)",True,4.397872686386108
+1351,amazon,5,,"It is difficult to predict a specific rating based solely on the statement ""I want to try the whole line of Lume."" This statement suggests that the user is interested in the product and intends to pur",False,5.199487447738648
+1352,amazon,5,5.0,Rating: 5,True,1.2898383140563965
+1353,amazon,5,5.0,Rating: 5,True,2.0130279064178467
+1354,amazon,1,1.0,Rating: 1 or 2,True,1.5077173709869385
+1355,amazon,5,4.0,Rating: 4,True,1.2451965808868408
+1356,amazon,5,4.0,Rating: 4.5,True,1.414780855178833
+1357,amazon,3,4.0,Rating: 4,True,1.2625908851623535
+1358,amazon,1,1.0,Rating: 1,True,1.2219488620758057
+1359,amazon,4,4.0,Rating: 4,True,1.2333590984344482
+1360,amazon,5,5.0,Rating: 5,True,2.09551739692688
+1361,amazon,5,5.0,Rating: 5,True,2.431900978088379
+1362,amazon,5,5.0,Rating: 5,True,1.223588228225708
+1363,amazon,1,1.0,"Rating: 1 or 2 (The user seems very dissatisfied with the product due to issues with quality, fit, and misrepresentation in the photo)",True,4.322394847869873
+1364,amazon,5,5.0,Rating: 5,True,1.609504222869873
+1365,amazon,1,1.0,Rating: 1,True,1.2778503894805908
+1366,amazon,3,3.0,"Rating: 3 or 4 (since the user didn't play the game themselves, but their grandson seemed to enjoy it, suggesting a positive experience for the intended audience)",True,4.171094179153442
+1367,amazon,5,2.0,Rating: 2,True,1.2536003589630127
+1368,amazon,5,5.0,Rating: 5,True,1.281461477279663
+1369,amazon,5,4.0,Rating: 4.5,True,1.8332006931304927
+1370,amazon,5,5.0,Rating: 5,True,1.6709465980529783
+1371,amazon,5,4.0,Rating: 4.5,True,1.4281442165374756
+1372,amazon,5,5.0,Rating: 5,True,1.2724401950836182
+1373,amazon,5,5.0,Rating: 5,True,1.2401113510131836
+1374,amazon,5,5.0,Rating: 5,True,1.6058542728424072
+1375,amazon,1,2.0,Rating: 2,True,2.02457046508789
+1376,amazon,5,5.0,Rating: 5,True,1.2396836280822754
+1377,amazon,5,4.0,Rating: 4.5,True,1.4142248630523682
+1378,amazon,4,4.0,Rating: 4.5,True,1.423485279083252
+1379,amazon,5,4.0,"Rating: 4 or 5 (since the user mentions they like all the songs and enjoy listening to it, suggesting a positive experience)",True,3.436656951904297
+1380,amazon,4,3.0,Rating: 3,True,2.9603171348571777
+1381,amazon,1,1.0,Rating: 1,True,1.2416794300079346
+1382,amazon,5,5.0,Rating: 5,True,1.2416810989379885
+1383,amazon,5,3.0,Rating: 3,True,1.2207045555114746
+1384,amazon,5,4.0,Rating: 4.5,True,1.411168336868286
+1385,amazon,5,4.0,Rating: 4,True,1.2206809520721436
+1386,amazon,2,1.0,Rating: 1 or 2 (very poor),True,2.692085266113281
+1387,amazon,3,3.0,Rating: 3,True,1.239412546157837
+1388,amazon,5,4.0,Rating: 4.5,True,1.8316094875335691
+1389,amazon,5,4.0,Rating: 4,True,1.2339036464691162
+1390,amazon,5,5.0,Rating: 5,True,1.2391324043273926
+1391,amazon,5,5.0,Rating: 5,True,4.581344127655029
+1392,amazon,3,2.0,"Rating: 2.5 (The user mentions that the game is fun but not the best, and they only bought it because it was free. They also mention difficulties finding letters, which suggests frustration. However, ",True,5.70215368270874
+1393,amazon,4,4.0,Rating: 4,True,1.2175707817077637
+1394,amazon,5,2.0,"Rating: 2 or 3 (The review seems somewhat negative, but it's not clear if the user disliked the product or was just expressing frustration with the review system, so a rating of 2 or 3 seems most",True,5.235172986984253
+1395,amazon,4,3.0,Rating: 3.5,True,1.3989965915679932
+1396,amazon,5,5.0,Rating: 5,True,1.2628848552703855
+1397,amazon,5,4.0,Rating: 4.5,True,1.397153615951538
+1398,amazon,1,1.0,Rating: 1,True,1.292717218399048
+1399,amazon,5,5.0,Rating: 5,True,2.87888765335083
+1400,amazon,5,4.0,"Rating: 4.8 (The user seems to be very enthusiastic about the game, praising its free aspects, graphics, and customization options. However, they also mention that the game can be easy and hard at tim",True,5.697239875793457
+1401,amazon,1,1.0,Rating: 1 or 2 (indicating dissatisfaction with the app's requirement for a cable TV account),True,3.538397789001465
+1402,amazon,5,4.0,Rating: 4,True,1.2259316444396973
+1403,amazon,2,1.0,"Rating: 1 or 2 (The user seems very dissatisfied with the product's performance and durability, and expresses a strong intention not to buy it again, which suggests a low rating.)",True,5.146305561065674
+1404,amazon,1,1.0,Rating: 1,True,1.2362651824951172
+1405,amazon,5,5.0,Rating: 5,True,3.2943930625915527
+1406,amazon,5,5.0,Rating: 5,True,1.2186508178710938
+1407,amazon,5,5.0,Rating: 5,True,1.620934247970581
+1408,amazon,5,5.0,Rating: 5,True,1.2305161952972412
+1409,amazon,5,4.0,Rating: 4,True,1.2182772159576416
+1410,amazon,5,5.0,Rating: 5,True,1.2648110389709473
+1411,amazon,5,4.0,Rating: 4.5,True,1.417841911315918
+1412,amazon,2,1.0,Rating: 1 or 2,True,1.5420408248901367
+1413,amazon,5,5.0,Rating: 5,True,1.2476541996002195
+1414,amazon,4,3.0,Rating: 3.5,True,1.395249366760254
+1415,amazon,1,1.0,Rating: 1 or 2,True,1.5326483249664309
+1416,amazon,2,1.0,"Rating: 1 or 2 (The user expresses frustration and dissatisfaction due to the app crashing frequently, which negatively impacts their experience and causes tears, indicating a low rating.)",True,5.259692907333374
+1417,amazon,5,4.0,Rating: 4,True,1.6723685264587402
+1418,amazon,5,5.0,Rating: 5,True,1.2695984840393066
+1419,amazon,4,4.0,"Rating: 4 (The user seems to appreciate the CD, but is disappointed that it doesn't contain the full film score they were expecting, which suggests a slightly lower rating than if they were completely",True,4.970319271087647
+1420,amazon,2,3.0,Rating: 3,True,1.2519657611846924
+1421,amazon,5,4.0,Rating: 4,True,1.2219252586364746
+1422,amazon,5,,"It is difficult to accurately predict a rating based solely on this review, as it does not provide specific feedback about the quality of the CD itself. However, the user seems to be satisfied with th",False,5.268332958221436
+1423,amazon,5,5.0,Rating: 5,True,1.2418818473815918
+1424,amazon,5,4.0,Rating: 4.5,True,8.812618255615234
+1425,amazon,1,1.0,"Rating: 1 or 2 (The user seems very dissatisfied with the game crashing every time they try to play, indicating a low rating)",True,3.7476675510406494
+1426,amazon,4,4.0,Rating: 4.5,True,1.814562559127808
+1427,amazon,5,4.0,Rating: 4,True,1.2886042594909668
+1428,amazon,3,2.0,Rating: 2,True,2.866097211837769
+1429,amazon,5,4.0,Rating: 4.5,True,1.4322540760040283
+1430,amazon,5,4.0,Rating: 4,True,1.2204060554504397
+1431,amazon,4,5.0,Rating: 5,True,1.2679295539855957
+1432,amazon,5,4.0,Rating: 4.5,True,1.4348206520080566
+1433,amazon,5,4.0,Rating: 4,True,1.22124981880188
+1434,amazon,5,5.0,Rating: 5,True,1.238011121749878
+1435,amazon,5,5.0,Rating: 5,True,1.282600164413452
+1436,amazon,5,5.0,Rating: 5,True,1.2356512546539309
+1437,amazon,5,4.0,Rating: 4,True,3.342857599258423
+1438,amazon,3,4.0,Rating: 4,True,1.2437262535095217
+1439,amazon,5,4.0,Rating: 4,True,1.2279179096221924
+1440,amazon,4,4.0,Rating: 4,True,6.3402793407440186
+1441,amazon,5,4.0,Rating: 4.5,True,1.3984756469726562
+1442,amazon,2,1.0,Rating: 1,True,1.2900657653808594
+1443,amazon,5,5.0,Rating: 5,True,1.2681639194488523
+1444,amazon,4,4.0,"Rating: 4.5 (Assuming a scale of 1 to 5, the user seems to be satisfied with the ""beautiful colors"" and ""shipped quickly"", indicating a positive experience, but the review is brief, so",True,5.20018458366394
+1445,amazon,2,3.0,Rating: 3,True,1.2701737880706787
+1446,amazon,5,4.0,Rating: 4.5,True,1.4190995693206787
+1447,amazon,5,5.0,Rating: 5,True,1.257072925567627
+1448,amazon,1,1.0,Rating: 1 or 2,True,1.5044987201690674
+1449,amazon,4,3.0,Rating: 3.5,True,1.414944410324097
+1450,amazon,3,3.0,Rating: 3,True,1.6213881969451904
+1451,amazon,5,5.0,Rating: 5,True,1.2908272743225098
+1452,amazon,5,4.0,Rating: 4,True,1.652517557144165
+1453,amazon,5,5.0,Rating: 5,True,2.429570198059082
+1454,amazon,5,4.0,Rating: 4.5,True,1.4411563873291016
+1455,amazon,5,4.0,Rating: 4.5,True,2.268509864807129
+1456,amazon,5,5.0,Rating: 5,True,1.257920265197754
+1457,amazon,3,3.0,Rating: 3.5,True,11.224740743637083
+1458,amazon,3,3.0,Rating: 3,True,1.282867670059204
+1459,amazon,5,5.0,Rating: 5,True,1.6168427467346191
+1460,amazon,5,5.0,Rating: 5,True,1.67223858833313
+1461,amazon,5,5.0,Rating: 5,True,1.2140870094299316
+1462,amazon,5,4.0,Rating: 4,True,1.2361516952514648
+1463,amazon,5,5.0,Rating: 5,True,1.2308063507080078
+1464,amazon,5,5.0,Rating: 5,True,1.2377843856811523
+1465,amazon,5,4.0,Rating: 4,True,1.223841905593872
+1466,amazon,5,4.0,"Rating: 4 or 5 (The user seems optimistic and positive about the product based on their comments, indicating a high likelihood of a positive rating.)",True,3.7541327476501465
+1467,amazon,5,5.0,Rating: 5,True,1.240473747253418
+1468,amazon,5,5.0,Rating: 5,True,1.2351350784301758
+1469,amazon,5,4.0,Rating: 4,True,1.245758056640625
+1470,amazon,4,4.0,Rating: 4,True,1.2298672199249268
+1471,amazon,5,4.0,"Rating: 4 or 5 (The phrase ""spend many hours"" suggests a positive experience and engagement with the app, but the exact rating can't be definitively determined from this single sentence.)",True,4.5780415534973145
+1472,amazon,4,4.0,"Rating: 4 (Assuming the user generally rates positively when their son likes a product, but the review does not provide specific details about the product's quality or performance, so a 5 is not certa",True,4.855125904083252
+1473,amazon,5,4.0,Rating: 4,True,1.222604751586914
+1474,amazon,5,4.0,Rating: 4,True,1.2296605110168457
+1475,amazon,5,4.0,Rating: 4,True,1.2241852283477783
+1476,amazon,5,5.0,Rating: 5,True,1.2362241744995115
+1477,amazon,2,1.0,Rating: 1 or 2,True,1.5165388584136963
+1478,amazon,5,4.0,Rating: 4,True,2.020018577575684
+1479,amazon,4,,"I'm unable to predict the exact rating as I don't have the context of the user's personal preferences or the specific product or service being reviewed. However, the use of phrases like ""great"" and th",False,5.227613925933838
+1480,amazon,5,5.0,Rating: 5,True,1.6703104972839355
+1481,amazon,4,4.0,Rating: 4,True,2.094146013259888
+1482,amazon,5,4.0,Rating: 4,True,1.2223219871520996
+1483,amazon,5,,"I'm unable to predict the rating as the review does not provide specific feedback about the product's quality, performance, or personal experience. The user has only mentioned that they haven't used t",False,5.209657669067383
+1484,amazon,5,5.0,Rating: 5,True,6.4022276401519775
+1485,amazon,4,4.0,Rating: 4,True,1.2513325214385986
+1486,amazon,4,4.0,Rating: 4,True,1.2730810642242432
+1487,amazon,5,5.0,Rating: 5,True,1.263960599899292
+1488,amazon,1,3.0,"Rating: 3 (The user seems to be satisfied with the product but frustrated with the customer service, which could indicate a mixed review)",True,3.3551583290100098
+1489,amazon,5,3.0,Rating: 3,True,1.288644552230835
+1490,amazon,1,1.0,Rating: 1,True,1.251795768737793
+1491,amazon,5,5.0,Rating: 5,True,1.6533422470092771
+1492,amazon,5,5.0,Rating: 5,True,1.284961462020874
+1493,amazon,3,2.0,Rating: 2,True,1.6565356254577637
+1494,amazon,3,3.0,Rating: 3,True,1.603968620300293
+1495,amazon,5,5.0,Rating: 5,True,1.264530897140503
+1496,amazon,5,5.0,Rating: 5,True,1.614818096160889
+1497,amazon,3,5.0,Rating: 5,True,1.6602251529693604
+1498,amazon,5,4.0,Rating: 4.5,True,1.4264521598815918
+1499,amazon,4,3.0,Rating: 3,True,1.2345049381256104
