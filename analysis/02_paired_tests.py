@@ -48,14 +48,20 @@ def paired_row(a, b, label_a, label_b, mode):
 
 
 # ---------- within-domain: text-rich vs masked, identical items ----------
+# Final paper rule: text-rich = P1->P2, masked = bracket-then-P1 (no P2 fallback).
+# The two legacy rows are kept so the parser-sensitivity story remains auditable.
 rows = []
 for label, slug in MODELS.items():
     for dom in ["amazon", "yelp"]:
-        for mode in ["p1_then_p2", "strict_p1"]:
-            a = load(dom, slug, mode)
-            b = load(dom + "_masked", slug, mode)
-            rows.append(dict(model=label, domain=dom, parser=mode,
-                             **paired_row(a, b, "text-rich", "masked", mode)))
+        for parser, mode_text, mode_masked in [
+            ("bracket_then_p1", "p1_then_p2", "bracket_then_p1"),
+            ("strict_p1", "strict_p1", "strict_p1"),
+            ("p1_then_p2_legacy", "p1_then_p2", "p1_then_p2"),
+        ]:
+            a = load(dom, slug, mode_text)
+            b = load(dom + "_masked", slug, mode_masked)
+            rows.append(dict(model=label, domain=dom, parser=parser,
+                             **paired_row(a, b, "text-rich", "masked", mode_masked)))
 within = pd.DataFrame(rows)
 within.to_csv(os.path.join(OUT, "paired_within.csv"), index=False)
 
@@ -93,8 +99,8 @@ cross.to_csv(os.path.join(OUT, "cross_domain.csv"), index=False)
 
 pd.set_option("display.width", 220)
 pd.set_option("display.max_rows", 100)
-print("=== within-domain: paired Wilcoxon (p1_then_p2) vs MWU ===")
-w = within[within.parser == "p1_then_p2"]
+print("=== within-domain: paired Wilcoxon (bracket_then_p1, final rule) vs MWU ===")
+w = within[within.parser == "bracket_then_p1"]
 print(w[["model", "domain", "n", "mae_a", "mae_b", "d_mae", "d_lo", "d_hi",
          "w_p", "r_rb", "mwu_p"]].round(4).to_string(index=False))
 print("\n=== within-domain under strict P1 (as published) ===")

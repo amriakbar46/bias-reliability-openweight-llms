@@ -1,0 +1,16 @@
+model,domain,stored_ok,reparsed_ok,mismatch_on_both
+Qwen2.5-7B,amazon,1500,1500,0
+Qwen2.5-7B,yelp,1500,1500,0
+Qwen2.5-7B,movielens,1500,1500,0
+Llama-3.1-8B,amazon,1500,1500,0
+Llama-3.1-8B,yelp,1500,1500,0
+Llama-3.1-8B,movielens,1500,1500,0
+Mistral-7B,amazon,1491,1490,0
+Mistral-7B,yelp,1499,1499,0
+Mistral-7B,movielens,1494,1494,0
+Qwen2.5-14B,amazon,1500,1500,0
+Qwen2.5-14B,yelp,1500,1500,0
+Qwen2.5-14B,movielens,1500,1500,0
+Dolphin3.0-8B,amazon,1500,1500,0
+Dolphin3.0-8B,yelp,1500,1500,0
+Dolphin3.0-8B,movielens,1500,1500,0

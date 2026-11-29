@@ -1,14 +1,14 @@
 family,contrast,p,p_holm,p_bh,bonf_alpha,sig_bonf,sig_holm,sig_bh
-F1_within_10,Qwen2.5-7B | amazon text vs masked (Wilcoxon),2.881360509625884e-94,1.440680254812942e-93,4.80226751604314e-94,0.005,True,True,True
-F1_within_10,Qwen2.5-7B | yelp text vs masked (Wilcoxon),1.5426183654905367e-206,1.5426183654905368e-205,1.5426183654905368e-205,0.005,True,True,True
-F1_within_10,Llama-3.1-8B | amazon text vs masked (Wilcoxon),5.54817799200028e-109,3.328906795200168e-108,1.109635598400056e-108,0.005,True,True,True
-F1_within_10,Llama-3.1-8B | yelp text vs masked (Wilcoxon),6.577080526408695e-174,5.261664421126956e-173,2.1923601754695652e-173,0.005,True,True,True
-F1_within_10,Mistral-7B | amazon text vs masked (Wilcoxon),1.7436889346977643e-51,6.974755738791057e-51,2.4909841924253776e-51,0.005,True,True,True
-F1_within_10,Mistral-7B | yelp text vs masked (Wilcoxon),0.0128643085430256,0.015625,0.0128643085430256,0.005,False,True,True
-F1_within_10,Qwen2.5-14B | amazon text vs masked (Wilcoxon),5.0255133527387016e-43,1.5076540058216105e-42,6.281891690923377e-43,0.005,True,True,True
-F1_within_10,Qwen2.5-14B | yelp text vs masked (Wilcoxon),0.0078125,0.015625,0.008680555555555556,0.005,False,True,True
-F1_within_10,Dolphin3.0-8B | amazon text vs masked (Wilcoxon),5.920598684781421e-110,4.144419079346995e-109,1.4801496711953552e-109,0.005,True,True,True
-F1_within_10,Dolphin3.0-8B | yelp text vs masked (Wilcoxon),2.487055630595412e-180,2.2383500675358708e-179,1.2435278152977061e-179,0.005,True,True,True
+F1_within_10,Qwen2.5-7B | amazon text vs masked (Wilcoxon),2.881360509625884e-94,8.644081528877653e-94,3.601700637032355e-94,0.005,True,True,True
+F1_within_10,Qwen2.5-7B | yelp text vs masked (Wilcoxon),1.5426183654905367e-206,1.388356528941483e-205,7.713091827452684e-206,0.005,True,True,True
+F1_within_10,Llama-3.1-8B | amazon text vs masked (Wilcoxon),5.54817799200028e-109,2.219271196800112e-108,7.9259685600004e-109,0.005,True,True,True
+F1_within_10,Llama-3.1-8B | yelp text vs masked (Wilcoxon),6.577080526408695e-174,4.6039563684860864e-173,1.6442701316021736e-173,0.005,True,True,True
+F1_within_10,Mistral-7B | amazon text vs masked (Wilcoxon),1.7436889346977643e-51,3.4873778693955286e-51,1.9374321496641828e-51,0.005,True,True,True
+F1_within_10,Mistral-7B | yelp text vs masked (Wilcoxon),0.0128643085430256,0.0128643085430256,0.0128643085430256,0.005,False,True,True
+F1_within_10,Qwen2.5-14B | amazon text vs masked (Wilcoxon),1.3429064106860019e-145,8.057438464116012e-145,2.6858128213720038e-145,0.005,True,True,True
+F1_within_10,Qwen2.5-14B | yelp text vs masked (Wilcoxon),5.539295764916736e-225,5.539295764916736e-224,5.539295764916736e-224,0.005,True,True,True
+F1_within_10,Dolphin3.0-8B | amazon text vs masked (Wilcoxon),5.920598684781421e-110,2.9602993423907104e-109,9.867664474635702e-110,0.005,True,True,True
+F1_within_10,Dolphin3.0-8B | yelp text vs masked (Wilcoxon),2.487055630595412e-180,1.9896445044763297e-179,8.29018543531804e-180,0.005,True,True,True
 F2_between_model_30,amazon | Qwen2.5-7B vs Llama-3.1-8B (Wilcoxon),1.0181536937454224e-55,3.0544610812362674e-54,3.0544610812362674e-54,0.0016666666666666668,True,True,True
 F2_between_model_30,amazon | Qwen2.5-7B vs Mistral-7B (Wilcoxon),4.744948750835944e-15,1.186237187708986e-13,2.372474375417972e-14,0.0016666666666666668,True,True,True
 F2_between_model_30,amazon | Qwen2.5-7B vs Qwen2.5-14B (Wilcoxon),3.4579018366197856e-33,1.0027915326197378e-31,5.186852754929678e-32,0.0016666666666666668,True,True,True

@@ -1,9 +1,11 @@
 """Shared parsing + metric helpers for the revision re-analysis.
 
 Parser variants (all applied to the stored `raw` model output):
-  strict_p1     : explicit "Rating: N" only            (what the masked run used)
-  p1_then_p2    : explicit, else first standalone 1-5   (what the main run used)
-  bracket       : bracket-aware "Rating: [N]", then p1, then p2
+  strict_p1     : explicit "Rating: N" only
+  p1_then_p2    : explicit, else first standalone 1-5   (main text-rich runs)
+  bracket_then_p1 : bracket-aware "Rating: [N]", then p1, no p2
+                    (final masked-condition rule; rejects numbered-list digits)
+  bracket       : bracket-aware "Rating: [N]", then p1, then p2 (lenient legacy)
   conservative  : bracket, then p1, then p2 only if exactly one distinct 1-5
 """
 import re
@@ -32,6 +34,12 @@ def parse(txt, mode):
         if m:
             return int(m.group(1))
         return _first_digit(txt)
+    if mode == "bracket_then_p1":
+        m = BR.search(txt)
+        if m:
+            return int(m.group(1))
+        m = P1.search(txt)
+        return int(m.group(1)) if m else None
     if mode == "bracket":
         m = BR.search(txt)
         if m:

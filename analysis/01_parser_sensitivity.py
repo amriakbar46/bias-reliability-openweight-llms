@@ -17,7 +17,7 @@ MODELS = {
     "Qwen2.5-14B": "qwen25_14b_instruct",
     "Dolphin3.0-8B": "dolphin30_llama31_8b",
 }
-MODES = ["strict_p1", "p1_then_p2", "bracket", "conservative"]
+MODES = ["strict_p1", "p1_then_p2", "bracket_then_p1", "bracket", "conservative"]
 
 rows, reasons, valid = [], [], []
 
@@ -37,7 +37,7 @@ for label, slug in MODELS.items():
         reasons.append({**base, **{f"fail_{k}": int(v) for k, v in rc.items()}})
         # recovered by each relaxed parser
         strict = d.raw.map(lambda t: parse(t, "strict_p1"))
-        for m in ["p1_then_p2", "bracket", "conservative"]:
+        for m in ["p1_then_p2", "bracket_then_p1", "bracket", "conservative"]:
             pred = d.raw.map(lambda t: parse(t, m))
             valid.append({**base, "parser": m,
                           "recovered": int(((strict.isna()) & (pred.notna())).sum())})

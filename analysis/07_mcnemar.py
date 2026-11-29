@@ -4,7 +4,8 @@ Answer added to review question S3: is the mid-scale compression ({3,4} share)
 statistically distinguishable between the text-rich and masked conditions, or only
 descriptively larger? McNemar over identical items, exact binomial on the discordants:
   b = text in {3,4} & masked out, c = masked in {3,4} & text out.
-Primary parser pairing = strict_p1 (mirrors Table 12); p1_then_p2 kept as sensitivity.
+Final parser pairing = text-rich p1_then_p2, masked bracket_then_p1 (mirrors Table 10);
+strict_p1 and p1_then_p2 are kept as sensitivity.
 """
 import os
 import sys
@@ -36,11 +37,15 @@ def load(dom, slug, mode):
 
 
 rows = []
-for mode in ["strict_p1", "p1_then_p2"]:
+for parser, mode_text, mode_masked in [
+    ("bracket_then_p1", "p1_then_p2", "bracket_then_p1"),
+    ("strict_p1", "strict_p1", "strict_p1"),
+    ("p1_then_p2_legacy", "p1_then_p2", "p1_then_p2"),
+]:
     for label, slug in MODELS.items():
         for dom in ["amazon", "yelp"]:
-            a = load(dom, slug, mode)  # text-rich
-            b = load(dom + "_masked", slug, mode)  # masked
+            a = load(dom, slug, mode_text)  # text-rich
+            b = load(dom + "_masked", slug, mode_masked)  # masked
             m = a.merge(b, on="index", suffixes=("_t", "_m"))
             assert np.array_equal(m.true_rating_t.to_numpy(),
                                   m.true_rating_m.to_numpy()), f"row mismatch {dom} {label}"
@@ -54,7 +59,7 @@ for mode in ["strict_p1", "p1_then_p2"]:
                                           0.5, alternative="two-sided").pvalue)
             else:
                 p = 1.0
-            rows.append(dict(parser=mode, model=label, domain=dom, n=len(m),
+            rows.append(dict(parser=parser, model=label, domain=dom, n=len(m),
                              in34_text=float(in_t.mean()), in34_masked=float(in_m.mean()),
                              disc_text_only=disc_text_only,
                              disc_masked_only=disc_masked_only, p_exact=p))
@@ -64,9 +69,9 @@ df["sig_bonf"] = df.p_exact < FAM_ALPHA
 df.to_csv(os.path.join(OUT, "mcnemar_share34.csv"), index=False)
 
 pd.set_option("display.width", 220)
-for mode in ["strict_p1", "p1_then_p2"]:
-    sel = df[df.parser == mode]
-    print(f"\n=== McNemar exact, {mode} (family alpha = 0.05/10 = {FAM_ALPHA}) ===")
+for parser in ["bracket_then_p1", "strict_p1", "p1_then_p2_legacy"]:
+    sel = df[df.parser == parser]
+    print(f"\n=== McNemar exact, {parser} (family alpha = 0.05/10 = {FAM_ALPHA}) ===")
     print(sel[["model", "domain", "n", "in34_text", "in34_masked", "disc_text_only",
                "disc_masked_only", "p_exact", "sig_bonf"]]
           .round(4).to_string(index=False))

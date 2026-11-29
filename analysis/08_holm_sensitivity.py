@@ -2,11 +2,11 @@
 
 Question: does any published "significant" claim flip under Holm (FWER, stronger
 than Bonferroni under dependence) or BH (FDR)? Families mirror the paper:
-  F1 within-domain text vs masked, 10 tests, Wilcoxon, strict_p1 (Table 12)
+  F1 within-domain text vs masked, 10 tests, Wilcoxon, bracket_then_p1 (Table 10)
   F2 between-model per dataset, 30 tests, Wilcoxon (15 reported as significant)
   F3 cross-domain pooled, 5 tests, MWU
   F4 within-model between-dataset, 15 tests, MWU unpaired (recomputed here -
-     matches the anchor in Section V-D: weakest contrast Llama Amazon vs Yelp,
+     matches the anchor in Section V-C: weakest contrast Llama Amazon vs Yelp,
      p ~ 1.3e-11)
 """
 import os
@@ -57,7 +57,7 @@ def bh_adj(p):
 
 def family_rows():
     w = pd.read_csv(os.path.join(OUT, "paired_within.csv"))
-    w = w[w.parser == "strict_p1"]
+    w = w[w.parser == "bracket_then_p1"]
     for r in w.itertuples():
         yield "F1_within_10", f"{r.model} | {r.domain} text vs masked (Wilcoxon)", r.w_p
     bt = pd.read_csv(os.path.join(OUT, "paired_between_model.csv"))

@@ -1,0 +1,11 @@
+model,domain,n_total,n_stored_ok,fail_ok,fail_no_digit,fail_other_digit,fail_bracket_only
+Qwen2.5-7B,amazon,1500,1500,1500,0.0,0.0,0.0
+Qwen2.5-7B,yelp,1500,1500,1500,0.0,0.0,0.0
+Llama-3.1-8B,amazon,1500,1489,1489,11.0,0.0,0.0
+Llama-3.1-8B,yelp,1500,1500,1500,0.0,0.0,0.0
+Mistral-7B,amazon,1500,759,759,708.0,33.0,0.0
+Mistral-7B,yelp,1500,16,16,1355.0,129.0,0.0
+Qwen2.5-14B,amazon,1500,611,611,79.0,3.0,807.0
+Qwen2.5-14B,yelp,1500,10,10,3.0,0.0,1487.0
+Dolphin3.0-8B,amazon,1500,1500,1500,0.0,0.0,0.0
+Dolphin3.0-8B,yelp,1500,1500,1500,0.0,0.0,0.0
