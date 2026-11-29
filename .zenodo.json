@@ -1,6 +1,6 @@
 {
   "title": "Bias and Reliability of Open-Weight LLMs in Rating Prediction Across Domains Using Text-Rich and Metadata-Only Inputs",
-  "description": "Reproducible benchmark for five open-weight instruction-tuned LLMs (Qwen2.5-7B/14B, Llama-3.1-8B, Mistral-7B-v0.3, Dolphin3.0-8B) on zero-shot 1-5 rating prediction across text-rich (Amazon Reviews 2023, Yelp Open) and metadata-only (MovieLens 1M) inputs. The release contains the manuscript PDF, inference notebooks, stored predictions for 25 main/masked cells and 40 Fase B prompt-variant cells, analysis scripts, and all CSV outputs behind the paper tables (37,500 main + 60,000 variant inferences).",
+  "description": "Reproducible benchmark for five open-weight instruction-tuned LLMs (Qwen2.5-7B/14B, Llama-3.1-8B, Mistral-7B-v0.3, Dolphin3.0-8B) on zero-shot 1-5 rating prediction across text-rich (Amazon Reviews 2023, Yelp Open) and metadata-only (MovieLens 1M) inputs. The release contains the manuscript PDF, inference notebooks, stored predictions for 25 main/masked cells and 40 Fase B prompt-variant cells, analysis scripts, and all CSV outputs behind the paper tables (37,500 main + 60,000 variant inferences). The preprocessed evaluation sets (including Amazon/Yelp review text) are not redistributed; they are available from the corresponding author on reasonable request for academic research.",
   "creators": [
     {
       "name": "Fithri, Kafiyatul",
@@ -44,5 +44,5 @@
       "scheme": "url"
     }
   ],
-  "notes": "Code is released under the MIT License; the manuscript and documentation are released under CC BY 4.0. Raw source datasets are not redistributed; see README for data-availability notes."
+  "notes": "Code is released under the MIT License; the manuscript and documentation are released under CC BY 4.0. Raw source datasets are not redistributed; see README for data-availability notes. The preprocessed evaluation sets and third-party review text are not included; request them from the corresponding author. The MIT/CC BY 4.0 licenses do not apply to third-party review text."
 }
